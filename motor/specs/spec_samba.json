@@ -1,0 +1,154 @@
+{
+ "name": "samba",
+ "theme": "generic",
+ "mkind": "samba",
+ "label": "DIA NACIONAL DO SAMBA",
+ "theme_cfg": {
+  "acc": [
+   255,
+   200,
+   60
+  ],
+  "kick": [
+   255,
+   255,
+   255
+  ],
+  "panel": [
+   25,
+   18,
+   6,
+   232
+  ],
+  "border": [
+   255,
+   200,
+   60
+  ],
+  "mascot": [
+   230,
+   190,
+   150
+  ],
+  "accessory": "none",
+  "bpm": 104,
+  "ped": [
+   100,
+   140,
+   60
+  ],
+  "brand": [
+   255,
+   255,
+   255
+  ],
+  "sky_top": [
+   30,
+   60,
+   40
+  ],
+  "sky_bot": [
+   240,
+   170,
+   60
+  ],
+  "stars": false,
+  "hills": [
+   60,
+   100,
+   60
+  ],
+  "ground": [
+   110,
+   150,
+   70
+  ],
+  "cloud": [
+   255,
+   230,
+   170
+  ]
+ },
+ "cards": [
+  [
+   "O dia do samba nasceu na Bahia por causa de um compositor que nunca tinha ido lá! Hoje, dois de dezembro, é o Dia Nacional do Samba.",
+   [
+    [
+     "hook",
+     "Ele *nunca foi* à Bahia..."
+    ],
+    [
+     "kicker",
+     "2 DE DEZEMBRO"
+    ],
+    [
+     "kicker",
+     "HOJE É O"
+    ],
+    [
+     "title",
+     "DIA DO SAMBA"
+    ]
+   ]
+  ],
+  [
+   "A data homenageia Ary Barroso, que compôs Na Baixa do Sapateiro, sobre a Bahia, sem nunca ter pisado lá.",
+   [
+    [
+     "text",
+     "Homenagem a *Ary Barroso*."
+    ],
+    [
+     "text",
+     "Música sobre a Bahia, *sem nunca ir*."
+    ],
+    [
+     "icons",
+     [
+      "🎶"
+     ]
+    ]
+   ]
+  ],
+  [
+   "O primeiro samba gravado no Brasil foi Pelo Telefone, em mil novecentos e dezesseis. E o samba de roda do Recôncavo Baiano é Patrimônio da Humanidade pela Unesco.",
+   [
+    [
+     "text",
+     "*Pelo Telefone*, 1916."
+    ],
+    [
+     "title",
+     "PATRIMÔNIO!"
+    ],
+    [
+     "text",
+     "*Samba de roda*: Unesco."
+    ]
+   ]
+  ],
+  [
+   "Samba é a cara do Brasil. Qual é o seu samba favorito? Comenta e manda pra quem ama uma roda de samba! Segue pra saber o que se comemora amanhã!",
+   [
+    [
+     "text",
+     "Qual seu *samba favorito*?"
+    ],
+    [
+     "icons",
+     [
+      "🥁"
+     ]
+    ],
+    [
+     "text",
+     "*Manda* pro bamba da turma!"
+    ],
+    [
+     "text",
+     "Segue pra saber *o que se comemora amanhã*!"
+    ]
+   ]
+  ]
+ ]
+}

@@ -1,0 +1,152 @@
+{
+ "name": "juliette",
+ "theme": "generic",
+ "mkind": "cacto",
+ "label": "JULIETTE",
+ "theme_cfg": {
+  "acc": [
+   255,
+   170,
+   200
+  ],
+  "kick": [
+   255,
+   255,
+   255
+  ],
+  "panel": [
+   30,
+   12,
+   22,
+   232
+  ],
+  "border": [
+   255,
+   170,
+   200
+  ],
+  "mascot": [
+   230,
+   190,
+   150
+  ],
+  "accessory": "none",
+  "bpm": 104,
+  "ped": [
+   110,
+   80,
+   70
+  ],
+  "brand": [
+   255,
+   255,
+   255
+  ],
+  "sky_top": [
+   40,
+   25,
+   70
+  ],
+  "sky_bot": [
+   240,
+   130,
+   110
+  ],
+  "stars": true,
+  "hills": [
+   110,
+   60,
+   90
+  ],
+  "ground": [
+   120,
+   90,
+   80
+  ],
+  "cloud": [
+   255,
+   200,
+   200
+  ]
+ },
+ "cards": [
+  [
+   "Ela entrou no BBB como advogada e saiu como a campeã mais amada da edição! Hoje, três de dezembro, Juliette faz trinta e sete anos.",
+   [
+    [
+     "hook",
+     "A campeã *mais amada*!"
+    ],
+    [
+     "kicker",
+     "3 DE DEZEMBRO DE 1989"
+    ],
+    [
+     "kicker",
+     "FAZ ANOS"
+    ],
+    [
+     "title",
+     "JULIETTE"
+    ]
+   ]
+  ],
+  [
+   "Nascida em Campina Grande, na Paraíba, ela venceu o BBB vinte e um com noventa vírgula quinze por cento dos votos, uma das maiores votações do programa.",
+   [
+    [
+     "text",
+     "Nasceu em *Campina Grande*."
+    ],
+    [
+     "text",
+     "Venceu o *BBB 21*."
+    ],
+    [
+     "text",
+     "*90,15%* dos votos!"
+    ]
+   ]
+  ],
+  [
+   "Depois do reality, virou cantora e lançou o álbum Juliette. Do BBB ao palco, mostrou que o Nordeste tem voz!",
+   [
+    [
+     "text",
+     "Virou *cantora*."
+    ],
+    [
+     "title",
+     "DO BBB AO PALCO"
+    ],
+    [
+     "text",
+     "Nordeste *com voz*!"
+    ]
+   ]
+  ],
+  [
+   "Você torceu pela Juliette no BBB? Comenta e manda pra um amigo cactiano! Segue pra saber o que se comemora amanhã!",
+   [
+    [
+     "text",
+     "Você *torceu* por ela?"
+    ],
+    [
+     "icons",
+     [
+      "🌵"
+     ]
+    ],
+    [
+     "text",
+     "*Manda* pro amigo fã!"
+    ],
+    [
+     "text",
+     "Segue pra saber *o que se comemora amanhã*!"
+    ]
+   ]
+  ]
+ ]
+}

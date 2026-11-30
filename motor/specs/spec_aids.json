@@ -1,0 +1,154 @@
+{
+ "name": "aids",
+ "theme": "generic",
+ "mkind": "laco",
+ "label": "DIA MUNDIAL DE COMBATE À AIDS",
+ "theme_cfg": {
+  "acc": [
+   255,
+   80,
+   100
+  ],
+  "kick": [
+   255,
+   255,
+   255
+  ],
+  "panel": [
+   30,
+   6,
+   12,
+   232
+  ],
+  "border": [
+   255,
+   80,
+   100
+  ],
+  "mascot": [
+   230,
+   190,
+   150
+  ],
+  "accessory": "none",
+  "bpm": 88,
+  "ped": [
+   60,
+   35,
+   55
+  ],
+  "brand": [
+   255,
+   255,
+   255
+  ],
+  "sky_top": [
+   20,
+   8,
+   20
+  ],
+  "sky_bot": [
+   90,
+   30,
+   60
+  ],
+  "stars": true,
+  "hills": [
+   50,
+   20,
+   45
+  ],
+  "ground": [
+   70,
+   45,
+   65
+  ],
+  "cloud": [
+   200,
+   150,
+   180
+  ]
+ },
+ "cards": [
+  [
+   "Um abraço não transmite HIV! Hoje, primeiro de dezembro, é o Dia Mundial de Combate à Aids.",
+   [
+    [
+     "hook",
+     "Abraço *não* passa HIV!"
+    ],
+    [
+     "kicker",
+     "1 DE DEZEMBRO"
+    ],
+    [
+     "kicker",
+     "DIA MUNDIAL DE COMBATE À"
+    ],
+    [
+     "title",
+     "AIDS"
+    ]
+   ]
+  ],
+  [
+   "O laço vermelho é o símbolo da luta. O HIV é transmitido por sangue, relações sem proteção e da mãe para o bebê.",
+   [
+    [
+     "text",
+     "*Laço vermelho*: símbolo da luta."
+    ],
+    [
+     "text",
+     "Abraço, beijo e talher: *não* transmitem."
+    ],
+    [
+     "icons",
+     [
+      "❤️"
+     ]
+    ]
+   ]
+  ],
+  [
+   "Hoje existe tratamento gratuito pelo SUS. Quem trata direito pode ter carga viral indetectável e não transmite o vírus nas relações.",
+   [
+    [
+     "text",
+     "Tratamento *gratuito* no SUS."
+    ],
+    [
+     "title",
+     "INDETECTÁVEL"
+    ],
+    [
+     "text",
+     "Indetectável = *não transmite*."
+    ]
+   ]
+  ],
+  [
+   "Fazer o teste é rápido e sigiloso. Salva e manda pra alguém que precisa saber disso. Segue pra saber o que se comemora amanhã!",
+   [
+    [
+     "text",
+     "Teste *rápido* e sigiloso."
+    ],
+    [
+     "icons",
+     [
+      "🎗️"
+     ]
+    ],
+    [
+     "text",
+     "*Manda* pra quem precisa saber!"
+    ],
+    [
+     "text",
+     "Segue pra saber *o que se comemora amanhã*!"
+    ]
+   ]
+  ]
+ ]
+}

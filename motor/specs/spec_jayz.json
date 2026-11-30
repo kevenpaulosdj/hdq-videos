@@ -1,0 +1,152 @@
+{
+ "name": "jayz",
+ "theme": "generic",
+ "mkind": "jayz",
+ "label": "JAY-Z",
+ "theme_cfg": {
+  "acc": [
+   255,
+   210,
+   70
+  ],
+  "kick": [
+   255,
+   255,
+   255
+  ],
+  "panel": [
+   18,
+   12,
+   4,
+   232
+  ],
+  "border": [
+   255,
+   210,
+   70
+  ],
+  "mascot": [
+   230,
+   190,
+   150
+  ],
+  "accessory": "none",
+  "bpm": 90,
+  "ped": [
+   45,
+   35,
+   60
+  ],
+  "brand": [
+   255,
+   255,
+   255
+  ],
+  "sky_top": [
+   15,
+   10,
+   30
+  ],
+  "sky_bot": [
+   70,
+   45,
+   90
+  ],
+  "stars": true,
+  "hills": [
+   40,
+   30,
+   60
+  ],
+  "ground": [
+   55,
+   45,
+   70
+  ],
+  "cloud": [
+   170,
+   150,
+   200
+  ]
+ },
+ "cards": [
+  [
+   "Ele saiu dos conjuntos habitacionais do Brooklyn e virou o primeiro rapper bilionário da história. Hoje, quatro de dezembro, Jay-Z faz cinquenta e sete anos.",
+   [
+    [
+     "hook",
+     "Do Brooklyn ao *bilhão*!"
+    ],
+    [
+     "kicker",
+     "4 DE DEZEMBRO DE 1969"
+    ],
+    [
+     "kicker",
+     "FAZ ANOS"
+    ],
+    [
+     "title",
+     "JAY-Z"
+    ]
+   ]
+  ],
+  [
+   "Shawn Carter lançou o primeiro álbum, Reasonable Doubt, em noventa e seis, e fundou a gravadora Roc-A-Fella.",
+   [
+    [
+     "text",
+     "Nome real: *Shawn Carter*."
+    ],
+    [
+     "text",
+     "*Reasonable Doubt*, 1996."
+    ],
+    [
+     "text",
+     "Fundou a *Roc-A-Fella*."
+    ]
+   ]
+  ],
+  [
+   "Ele ganhou mais de vinte Grammys e, em dois mil e dezenove, a Forbes o apontou como o primeiro bilionário do hip hop. É casado com a Beyoncé.",
+   [
+    [
+     "text",
+     "Mais de *20 Grammys*."
+    ],
+    [
+     "title",
+     "BILIONÁRIO"
+    ],
+    [
+     "text",
+     "Casado com a *Beyoncé*."
+    ]
+   ]
+  ],
+  [
+   "Qual é a sua música favorita dele? Comenta e manda pra um amigo fã de hip hop! Segue pra saber o que se comemora amanhã!",
+   [
+    [
+     "text",
+     "Sua *música favorita*?"
+    ],
+    [
+     "icons",
+     [
+      "🎤"
+     ]
+    ],
+    [
+     "text",
+     "*Manda* pro amigo do rap!"
+    ],
+    [
+     "text",
+     "Segue pra saber *o que se comemora amanhã*!"
+    ]
+   ]
+  ]
+ ]
+}

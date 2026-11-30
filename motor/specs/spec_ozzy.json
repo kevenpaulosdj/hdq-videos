@@ -1,0 +1,152 @@
+{
+ "name": "ozzy",
+ "theme": "generic",
+ "mkind": "ozzy",
+ "label": "OZZY OSBOURNE",
+ "theme_cfg": {
+  "acc": [
+   255,
+   70,
+   70
+  ],
+  "kick": [
+   255,
+   255,
+   255
+  ],
+  "panel": [
+   22,
+   6,
+   6,
+   232
+  ],
+  "border": [
+   255,
+   70,
+   70
+  ],
+  "mascot": [
+   230,
+   190,
+   150
+  ],
+  "accessory": "none",
+  "bpm": 100,
+  "ped": [
+   40,
+   25,
+   35
+  ],
+  "brand": [
+   255,
+   255,
+   255
+  ],
+  "sky_top": [
+   10,
+   5,
+   15
+  ],
+  "sky_bot": [
+   70,
+   15,
+   30
+  ],
+  "stars": true,
+  "hills": [
+   40,
+   15,
+   30
+  ],
+  "ground": [
+   50,
+   35,
+   45
+  ],
+  "cloud": [
+   150,
+   110,
+   130
+  ]
+ },
+ "cards": [
+  [
+   "Ele fez o último show da vida e morreu poucas semanas depois. Hoje, três de dezembro, Ozzy Osbourne faria setenta e oito anos.",
+   [
+    [
+     "hook",
+     "O último show *do Madman*."
+    ],
+    [
+     "kicker",
+     "3 DE DEZEMBRO DE 1948"
+    ],
+    [
+     "kicker",
+     "NASCIA"
+    ],
+    [
+     "title",
+     "OZZY"
+    ]
+   ]
+  ],
+  [
+   "Nascido em Birmingham, na Inglaterra, ele foi o vocalista do Black Sabbath, banda que ajudou a criar o heavy metal. Ficou conhecido como Príncipe das Trevas.",
+   [
+    [
+     "text",
+     "Nasceu em *Birmingham*."
+    ],
+    [
+     "text",
+     "Vocalista do *Black Sabbath*."
+    ],
+    [
+     "text",
+     "*Príncipe das Trevas*."
+    ]
+   ]
+  ],
+  [
+   "Em cinco de julho de dois mil e vinte e cinco, ele se despediu dos palcos em Birmingham, sentado num trono. Dezessete dias depois, morreu aos setenta e seis anos.",
+   [
+    [
+     "text",
+     "Despedida: *5/7/2025*."
+    ],
+    [
+     "title",
+     "O TRONO"
+    ],
+    [
+     "text",
+     "Partiu *17 dias depois*."
+    ]
+   ]
+  ],
+  [
+   "Qual é a sua música favorita do Ozzy? Comenta e manda pra um amigo roqueiro! Segue pra saber o que se comemora amanhã!",
+   [
+    [
+     "text",
+     "Sua *música favorita*?"
+    ],
+    [
+     "icons",
+     [
+      "🤘"
+     ]
+    ],
+    [
+     "text",
+     "*Manda* pro amigo roqueiro!"
+    ],
+    [
+     "text",
+     "Segue pra saber *o que se comemora amanhã*!"
+    ]
+   ]
+  ]
+ ]
+}

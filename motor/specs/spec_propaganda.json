@@ -1,0 +1,154 @@
+{
+ "name": "propaganda",
+ "theme": "generic",
+ "mkind": "outdoor",
+ "label": "DIA DA PROPAGANDA",
+ "theme_cfg": {
+  "acc": [
+   255,
+   200,
+   70
+  ],
+  "kick": [
+   255,
+   255,
+   255
+  ],
+  "panel": [
+   24,
+   16,
+   4,
+   232
+  ],
+  "border": [
+   255,
+   200,
+   70
+  ],
+  "mascot": [
+   230,
+   190,
+   150
+  ],
+  "accessory": "none",
+  "bpm": 108,
+  "ped": [
+   80,
+   70,
+   70
+  ],
+  "brand": [
+   255,
+   255,
+   255
+  ],
+  "sky_top": [
+   20,
+   20,
+   45
+  ],
+  "sky_bot": [
+   200,
+   110,
+   90
+  ],
+  "stars": true,
+  "hills": [
+   70,
+   60,
+   90
+  ],
+  "ground": [
+   90,
+   80,
+   80
+  ],
+  "cloud": [
+   240,
+   180,
+   170
+  ]
+ },
+ "cards": [
+  [
+   "O primeiro comercial de TV da história tinha só dez segundos! Hoje, quatro de dezembro, é o Dia da Propaganda.",
+   [
+    [
+     "hook",
+     "Só *dez segundos* de TV!"
+    ],
+    [
+     "kicker",
+     "4 DE DEZEMBRO"
+    ],
+    [
+     "kicker",
+     "DIA DA"
+    ],
+    [
+     "title",
+     "PROPAGANDA"
+    ]
+   ]
+  ],
+  [
+   "Foi ao ar nos Estados Unidos em mil novecentos e quarenta e um, antes de um jogo de beisebol, e era de uma marca de relógios.",
+   [
+    [
+     "text",
+     "Primeiro comercial: *1941*."
+    ],
+    [
+     "text",
+     "Antes de um *jogo de beisebol*."
+    ],
+    [
+     "icons",
+     [
+      "⌚"
+     ]
+    ]
+   ]
+  ],
+  [
+   "Antes da TV, já havia anúncios impressos. Um dos mais antigos em inglês é de mil quatrocentos e setenta e dois, do impressor William Caxton.",
+   [
+    [
+     "text",
+     "Anúncio impresso: *1472*."
+    ],
+    [
+     "title",
+     "DESDE 1472"
+    ],
+    [
+     "text",
+     "Pra vender *livros*."
+    ]
+   ]
+  ],
+  [
+   "Qual comercial você nunca esqueceu? Comenta e manda pra um amigo publicitário! Segue pra saber o que se comemora amanhã!",
+   [
+    [
+     "text",
+     "Qual comercial *marcou você*?"
+    ],
+    [
+     "icons",
+     [
+      "📺"
+     ]
+    ],
+    [
+     "text",
+     "*Manda* pro amigo publicitário!"
+    ],
+    [
+     "text",
+     "Segue pra saber *o que se comemora amanhã*!"
+    ]
+   ]
+  ]
+ ]
+}

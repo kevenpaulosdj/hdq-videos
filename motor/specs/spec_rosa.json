@@ -1,0 +1,146 @@
+{
+ "name": "rosa",
+ "theme": "generic",
+ "mkind": "montgomery",
+ "label": "ROSA PARKS",
+ "theme_cfg": {
+  "acc": [
+   255,
+   210,
+   90
+  ],
+  "kick": [
+   255,
+   255,
+   255
+  ],
+  "panel": [
+   25,
+   18,
+   8,
+   232
+  ],
+  "border": [
+   255,
+   210,
+   90
+  ],
+  "mascot": [
+   230,
+   190,
+   150
+  ],
+  "accessory": "none",
+  "bpm": 92,
+  "ped": [
+   70,
+   55,
+   50
+  ],
+  "brand": [
+   255,
+   255,
+   255
+  ],
+  "sky_top": [
+   25,
+   25,
+   50
+  ],
+  "sky_bot": [
+   120,
+   90,
+   90
+  ],
+  "stars": true,
+  "hills": [
+   60,
+   50,
+   70
+  ],
+  "ground": [
+   80,
+   65,
+   60
+  ],
+  "cloud": [
+   200,
+   170,
+   170
+  ]
+ },
+ "cards": [
+  [
+   "Um simples não mudou a história dos Estados Unidos. Em primeiro de dezembro de mil novecentos e cinquenta e cinco, Rosa Parks se recusou a dar o lugar no ônibus.",
+   [
+    [
+     "hook",
+     "Um *não* mudou um país."
+    ],
+    [
+     "kicker",
+     "1 DE DEZEMBRO DE 1955"
+    ],
+    [
+     "kicker",
+     "O ÔNIBUS DE"
+    ],
+    [
+     "title",
+     "ROSA PARKS"
+    ]
+   ]
+  ],
+  [
+   "Em Montgomery, no Alabama, a lei mandava os negros darem lugar aos brancos. Ao ser mandada levantar, Rosa, costureira de quarenta e dois anos, disse não. Foi presa.",
+   [
+    [
+     "text",
+     "*Montgomery*, Alabama."
+    ],
+    [
+     "text",
+     "Costureira de *42 anos*."
+    ],
+    [
+     "text",
+     "Disse *não* e foi presa."
+    ]
+   ]
+  ],
+  [
+   "A prisão provocou um boicote aos ônibus que durou trezentos e oitenta e um dias, liderado por Martin Luther King, e a Suprema Corte acabou com a segregação nos ônibus.",
+   [
+    [
+     "text",
+     "Boicote de *381 dias*."
+    ],
+    [
+     "title",
+     "VITÓRIA!"
+    ],
+    [
+     "text",
+     "Segregação nos ônibus *proibida*."
+    ]
+   ]
+  ],
+  [
+   "Rosa ficou conhecida como a mãe do movimento pelos direitos civis. Você teria coragem? Manda pra um amigo! Segue pra saber o que se comemora amanhã!",
+   [
+    [
+     "text",
+     "*Mãe* dos direitos civis."
+    ],
+    [
+     "text",
+     "Você teria *coragem*?"
+    ],
+    [
+     "text",
+     "Segue pra saber *o que se comemora amanhã*!"
+    ]
+   ]
+  ]
+ ]
+}

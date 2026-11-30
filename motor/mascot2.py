@@ -1977,3 +1977,191 @@ def _str_mascot(cv, d, base, th, t, talking, jump, ci, ctx, md=None):
     place(cv, d, spr, MX, y0)
 
 KINDS.update({'thriller': (wrap(_thr_mascot), thr_setup), 'memorial': (wrap(_mem_mascot), mem_setup), 'vila': (wrap(_vila_mascot), vila_setup), 'quantum': (wrap(_qua_mascot), qua_setup), 'street': (wrap(_str_mascot), str_setup)})
+
+# ---------- 1-4/12: LACO, MONTGOMERY, MEDELLIN, SAMBA, IMPERIO, DISCO, OZZY, CACTO, CD, JAYZ, ASTRO, OUTDOOR ----------
+def _hopv(ctx, t, a=16):
+    hop = 0
+    for h in ctx['hits']:
+        if 0 <= t - h < 0.9: hop = q(-abs(math.sin((t - h)*math.pi*3.3))*a)
+    return hop
+
+def _beat_setup(names, snd, bpm=100, k_snd='tick'):
+    def s(ctx):
+        ctx['hits'] = _title_times(ctx, names)
+        for tt in ctx['hits']: ev(snd, tt)
+        P = 60/bpm; k = 0
+        while k*P < ctx['total'] - 1: ev(k_snd, k*P, k=k); k += 1
+    return s
+
+def _std_place(cv, d, base, th, t, talking, jump, ci, ctx, a=16):
+    beat = t*th['bpm']/60
+    spr = face_sprite(base, t, talking)
+    y0 = G - 80 + _hopv(ctx, t, a) + jumpoff(jump) + (2 if int(beat) % 2 else 0)
+    place(cv, d, spr, MX, y0)
+    return y0
+
+# --- 1/12 AIDS: laco vermelho pulsando, coracoes subindo, maos de apoio
+def _laco_mascot(cv, d, base, th, t, talking, jump, ci, ctx, md=None):
+    pul = 1 if int(t*2) % 2 else 0
+    cx, cy = 206, G - 150
+    red = (230, 40, 60)
+    d.ellipse((cx - 14 - pul, cy - 14 - pul, cx + 14 + pul, cy + 14 + pul), outline=red, width=6)
+    d.line([(cx, cy + 12), (cx - 22, cy + 70)], fill=red, width=7); d.line([(cx, cy + 12), (cx + 22, cy + 70)], fill=red, width=7)
+    d.line([(cx - 10, cy + 30), (cx + 10, cy + 46)], fill=dark(red, .75), width=2)
+    for k in range(4):
+        hx = 150 + k*34 + int(math.sin(t*2 + k)*4); hy = G - 20 - int((t*22 + k*40) % 150)
+        d.rectangle((hx, hy, hx + 3, hy + 3), fill=(255, 120, 140)); d.rectangle((hx + 5, hy, hx + 8, hy + 3), fill=(255, 120, 140)); d.rectangle((hx, hy + 3, hx + 8, hy + 5), fill=(255, 120, 140)); d.rectangle((hx + 2, hy + 5, hx + 6, hy + 7), fill=(255, 120, 140))
+    for k in range(3):
+        vx = 160 + k*30; d.rectangle((vx, G - 18, vx + 6, G), fill=(245, 240, 225))
+        fl = 1 if int(t*7 + k) % 2 else 0; d.ellipse((vx, G - 27 - fl, vx + 6, G - 19), fill=(255, 180, 60))
+    y0 = _std_place(cv, d, base, th, t, talking, jump, ci, ctx)
+    d.polygon([(MX + 30, y0 + 58), (MX + 36, y0 + 58), (MX + 40, y0 + 70), (MX + 33, y0 + 64), (MX + 26, y0 + 70)], fill=red)
+
+# --- 1/12 Rosa Parks: interior de onibus, janela com cidade passando, banco destacado
+def _mont_mascot(cv, d, base, th, t, talking, jump, ci, ctx, md=None):
+    wx0, wy0 = 138, G - 150
+    d.rectangle((wx0 - 4, wy0 - 4, wx0 + 124, wy0 + 64), fill=(70, 80, 70)); d.rectangle((wx0, wy0, wx0 + 120, wy0 + 60), fill=(150, 190, 220))
+    for k in range(5):
+        bx = int((k*44 - t*28) % 200) - 40
+        h = 20 + (k*13) % 28
+        x1, x2 = max(wx0, wx0 + bx), min(wx0 + 120, wx0 + bx + 34)
+        if x2 > x1: d.rectangle((x1, wy0 + 60 - h, x2, wy0 + 60), fill=(110 + k*12, 100, 100 - k*8))
+    for k in range(2):
+        sx = 144 + k*66
+        d.rectangle((sx, G - 70, sx + 14, G - 22), fill=(150, 60, 50)); d.rectangle((sx, G - 30, sx + 56, G - 18), fill=(170, 70, 55)); d.rectangle((sx + 4, G - 18, sx + 8, G), fill=(60, 60, 65)); d.rectangle((sx + 48, G - 18, sx + 52, G), fill=(60, 60, 65))
+    glow = 1 if int(t*3) % 2 else 0
+    sx = 210
+    d.rectangle((sx - 3, G - 74, sx + 17, G - 66), fill=(255, 225, 120) if glow else (230, 190, 90))
+    d.rectangle((sx, G - 66, sx + 14, G - 22), fill=(60, 120, 180)); d.rectangle((sx, G - 30, sx + 56, G - 18), fill=(70, 130, 190))
+    d.line([(138, G - 82), (262, G - 82)], fill=(190, 190, 195), width=2)
+    for k in range(4): d.line([(150 + k*30, G - 82), (150 + k*30, G - 74)], fill=(190, 190, 195), width=1)
+    _std_place(cv, d, base, th, t, talking, jump, ci, ctx)
+
+# --- 1/12 Medellin: montanhas com casinhas, teleferico andando no cabo
+def _med_mascot(cv, d, base, th, t, talking, jump, ci, ctx, md=None):
+    d.polygon([(120, G), (170, G - 90), (210, G - 60), (250, G - 120), (270, G - 100), (270, G)], fill=(70, 110, 80))
+    pal = [(230, 120, 90), (240, 200, 90), (120, 170, 220), (235, 235, 230), (200, 90, 110)]
+    for r in range(5):
+        for c in range(8):
+            hx = 134 + c*15 + r*3; hy = G - 14 - r*14 - c*2
+            if hx < 262: d.rectangle((hx, hy, hx + 10, hy + 8), fill=pal[(r*3 + c) % 5]); d.rectangle((hx, hy - 2, hx + 10, hy), fill=dark(pal[(r*3 + c) % 5], .7))
+    d.line([(130, G - 150), (266, G - 110)], fill=(60, 60, 66), width=1)
+    p = (t*0.12) % 1; px = int(130 + 136*p); py = int(G - 150 + 40*p)
+    d.line([(px, py), (px, py + 8)], fill=(60, 60, 66), width=1)
+    d.rectangle((px - 8, py + 8, px + 8, py + 22), fill=(230, 60, 60)); d.rectangle((px - 5, py + 11, px + 5, py + 16), fill=(180, 220, 240))
+    for k in range(3):
+        cxx = int((k*100 + t*6) % 330) - 40; d.ellipse((cxx, G - 190 + k*8, cxx + 40, G - 176 + k*8), fill=(235, 238, 245))
+    _std_place(cv, d, base, th, t, talking, jump, ci, ctx)
+
+# --- 2/12 Dom Pedro II: cortina, camera de daguerreotipo com flash, coroa e livros
+def _imp_mascot(cv, d, base, th, t, talking, jump, ci, ctx, md=None):
+    d.rectangle((126, G - 170, 270, G - 120), fill=(140, 20, 40))
+    for k in range(8): d.rectangle((126 + k*18, G - 170, 128 + k*18, G - 120), fill=(110, 12, 30))
+    d.rectangle((126, G - 124, 270, G - 120), fill=(230, 190, 70))
+    cx = 200
+    d.rectangle((cx, G - 70, cx + 40, G - 36), fill=(110, 80, 50)); d.rectangle((cx + 40, G - 62, cx + 52, G - 44), fill=(60, 60, 66)); d.ellipse((cx + 44, G - 58, cx + 54, G - 48), fill=(150, 200, 230))
+    d.line([(cx + 8, G - 36), (cx - 2, G), ], fill=(80, 60, 40), width=2); d.line([(cx + 32, G - 36), (cx + 42, G)], fill=(80, 60, 40), width=2)
+    if int(t*1.4) % 4 == 0 and (t*1.4) % 1 < 0.18: d.rectangle((cx + 50, G - 66, cx + 80, G - 40), fill=(255, 255, 230))
+    for k in range(3): d.rectangle((150, G - 10 - k*9, 186 - k*4, G - 2 - k*9), fill=[(60, 90, 160), (160, 70, 70), (70, 130, 80)][k])
+    bob = int(math.sin(t*3)*2)
+    d.polygon([(154, G - 98 + bob), (158, G - 112 + bob), (164, G - 102 + bob), (170, G - 114 + bob), (176, G - 102 + bob), (182, G - 112 + bob), (186, G - 98 + bob)], fill=(250, 210, 70))
+    d.rectangle((154, G - 98 + bob, 186, G - 92 + bob), fill=(230, 180, 50))
+    _std_place(cv, d, base, th, t, talking, jump, ci, ctx)
+
+# --- 2/12 Samba: reaproveita o palco de percussao do timbal com outras batidas
+# --- 2/12 Britney (pop generico): bola de espelhos, microfone, luzes
+def _disc_mascot(cv, d, base, th, t, talking, jump, ci, ctx, md=None):
+    bx, by = 206, G - 150
+    d.line([(bx, G - 200), (bx, by - 20)], fill=(150, 150, 160), width=1)
+    d.ellipse((bx - 20, by - 20, bx + 20, by + 20), fill=(200, 205, 220))
+    for k in range(16):
+        a = k*0.5 + t*1.6; px = bx + int(math.cos(a)*16); py = by + int(math.sin(a*1.3)*14)
+        d.rectangle((px, py, px + 3, py + 3), fill=(255, 255, 255) if k % 2 else (255, 150, 220))
+    for k in range(10):
+        a = k*0.63 + t*0.8; r = 50 + (k % 3)*14
+        sx = bx + int(math.cos(a)*r); sy = G - 40 + int(math.sin(a)*(r*0.35))
+        if (int(t*5) + k) % 3: d.rectangle((sx, sy, sx + 2, sy + 2), fill=(255, 190, 240))
+    d.rectangle((250, G - 60, 252, G), fill=(170, 170, 175)); d.ellipse((246, G - 72, 256, G - 60), fill=(40, 40, 46))
+    cols = [(255, 80, 190), (120, 90, 255), (80, 220, 255)]
+    for k in range(3):
+        if (int(t*3) + k) % 3 != 0:
+            for j in range(0, 60, 4): d.line([(140 + k*48 - j//3, G - 190 + j*2), (146 + k*48 + j//3, G - 190 + j*2)], fill=cols[k], width=1)
+    _std_place(cv, d, base, th, t, talking, jump, ci, ctx)
+
+# --- 3/12 Juliette (generico): cacto florido, barra de votos enchendo, confete
+def _cac_mascot(cv, d, base, th, t, talking, jump, ci, ctx, md=None):
+    px, py = 214, G - 50
+    d.rectangle((px, py + 30, px + 36, G), fill=(200, 110, 70)); d.rectangle((px - 3, py + 26, px + 39, py + 32), fill=(170, 90, 55))
+    d.rectangle((px + 12, py - 26, px + 24, py + 26), fill=(60, 160, 90)); d.rectangle((px - 2, py - 6, px + 12, py + 2), fill=(60, 160, 90)); d.rectangle((px - 2, py - 18, px + 4, py - 6), fill=(60, 160, 90))
+    d.rectangle((px + 24, py - 12, px + 38, py - 4), fill=(60, 160, 90)); d.rectangle((px + 32, py - 24, px + 38, py - 12), fill=(60, 160, 90))
+    nb = min(3, ci + 1)
+    for k in range(nb):
+        fx, fy = [(px + 16, py - 34), (px - 2, py - 24), (px + 34, py - 30)][k]
+        d.ellipse((fx - 4, fy - 4, fx + 4, fy + 4), fill=(255, 130, 190)); d.rectangle((fx - 1, fy - 1, fx + 1, fy + 1), fill=(255, 230, 120))
+    s0 = ctx['cards'][min(ci, len(ctx['cards']) - 1)][0]
+    fill = clamp((t - s0)/2.0) if ci >= 2 else 0.1
+    d.rectangle((140, G - 150, 264, G - 138), fill=(50, 40, 70)); d.rectangle((142, G - 148, 142 + int(120*fill*0.9), G - 140), fill=(255, 200, 80))
+    for k in range(10):
+        cx_ = 140 + (k*29 + int(t*20)) % 124; cy_ = G - 130 + int((t*30 + k*17) % 90)
+        d.rectangle((cx_, cy_, cx_ + 2, cy_ + 3), fill=[(255, 90, 140), (255, 210, 70), (90, 200, 255)][k % 3])
+    _std_place(cv, d, base, th, t, talking, jump, ci, ctx)
+
+# --- 3/12 PlayStation (console generico): disco girando, cartuchos saindo de cena
+def _cd_mascot(cv, d, base, th, t, talking, jump, ci, ctx, md=None):
+    bx, by = 160, G - 50
+    d.rectangle((bx, by, bx + 90, by + 40), fill=(160, 162, 170)); d.rectangle((bx + 4, by + 4, bx + 86, by + 20), fill=(120, 122, 130))
+    d.ellipse((bx + 26, by - 8, bx + 64, by + 10), fill=(220, 225, 235)); d.ellipse((bx + 41, by - 1, bx + 49, by + 4), fill=(90, 90, 100))
+    ang = t*6
+    d.line([(bx + 45, by - 2), (bx + 45 + int(math.cos(ang)*16), by - 2 + int(math.sin(ang)*5))], fill=(120, 200, 255), width=2)
+    d.rectangle((bx + 8, by + 28, bx + 24, by + 32), fill=(70, 70, 76)); d.rectangle((bx + 70, by + 26, bx + 76, by + 30), fill=(90, 220, 120) if int(t*2) % 2 else (40, 100, 55))
+    for k in range(3):
+        kx = 266 - int((t*40 + k*45) % 170); ky = G - 160 + k*10 - int(((t*40 + k*45) % 170)*0.15)
+        d.rectangle((kx, ky, kx + 16, ky + 12), fill=(90, 90, 98)); d.rectangle((kx + 3, ky + 3, kx + 13, ky + 7), fill=(200, 200, 70))
+    px, py = 200, G - 110
+    d.rectangle((px, py, px + 44, py + 18), fill=(80, 82, 90)); d.rectangle((px + 6, py + 6, px + 16, py + 10), fill=(170, 172, 180)); d.rectangle((px + 9, py + 3, px + 13, py + 13), fill=(170, 172, 180))
+    d.ellipse((px + 28, py + 4, px + 34, py + 10), fill=(120, 190, 255)); d.ellipse((px + 36, py + 4, px + 42, py + 10), fill=(255, 130, 130))
+    _std_place(cv, d, base, th, t, talking, jump, ci, ctx)
+
+# --- 4/12 Astronauta (Jin): lua, foguete, estrelas piscando, capacete flutuando
+def _ast_mascot(cv, d, base, th, t, talking, jump, ci, ctx, md=None):
+    for k in range(16):
+        sx = (k*47) % 130 + 134; sy = (k*29) % 150 + G - 190
+        if (int(t*4) + k) % 4: d.rectangle((sx, sy, sx + 1, sy + 1), fill=(255, 255, 255))
+    d.ellipse((190, G - 168, 250, G - 108), fill=(235, 230, 215)); d.ellipse((204, G - 154, 214, G - 144), fill=(205, 200, 185)); d.ellipse((226, G - 130, 238, G - 118), fill=(205, 200, 185))
+    p = (t*0.07) % 1; rx = int(140 + 120*p); ry = int(G - 20 - 150*p)
+    d.rectangle((rx, ry, rx + 8, ry + 20), fill=(235, 235, 240)); d.polygon([(rx, ry), (rx + 8, ry), (rx + 4, ry - 8)], fill=(230, 60, 80)); d.polygon([(rx - 4, ry + 20), (rx, ry + 12), (rx, ry + 20)], fill=(230, 60, 80)); d.polygon([(rx + 12, ry + 20), (rx + 8, ry + 12), (rx + 8, ry + 20)], fill=(230, 60, 80))
+    if int(t*12) % 2: d.polygon([(rx + 1, ry + 20), (rx + 7, ry + 20), (rx + 4, ry + 32)], fill=(255, 190, 60))
+    hy = G - 40 + int(math.sin(t*2)*4)
+    d.ellipse((150, hy - 18, 184, hy + 14), fill=(235, 240, 250)); d.ellipse((156, hy - 12, 178, hy + 6), fill=(60, 80, 140)); d.rectangle((160, hy - 9, 166, hy - 5), fill=(150, 190, 255))
+    _std_place(cv, d, base, th, t, talking, jump, ci, ctx)
+
+# --- 4/12 Propaganda: outdoor, megafone, lampada
+def _out_mascot(cv, d, base, th, t, talking, jump, ci, ctx, md=None):
+    d.rectangle((160, G - 72, 164, G), fill=(90, 90, 96)); d.rectangle((240, G - 72, 244, G), fill=(90, 90, 96))
+    d.rectangle((140, G - 150, 264, G - 72), fill=(40, 40, 46))
+    cols = [(255, 90, 90), (255, 210, 70), (90, 200, 255), (120, 230, 140)]
+    sel = int(t*1.2) % 4
+    d.rectangle((144, G - 146, 260, G - 76), fill=cols[sel])
+    d.ellipse((190, G - 130, 214, G - 106), fill=(255, 255, 255)); d.rectangle((150, G - 96, 250, G - 90), fill=(255, 255, 255)); d.rectangle((150, G - 86, 220, G - 82), fill=(255, 255, 255))
+    for k in range(5): d.rectangle((146 + k*24, G - 150, 154 + k*24, G - 146), fill=(255, 245, 190) if (int(t*4) + k) % 2 else (120, 110, 70))
+    mx, my = 250, G - 30
+    d.polygon([(mx, my), (mx + 18, my - 12), (mx + 18, my + 12)], fill=(240, 200, 60)); d.rectangle((mx - 8, my - 4, mx, my + 4), fill=(80, 80, 90))
+    for k in range(3):
+        if (int(t*5) + k) % 3: d.arc((mx + 14 + k*9, my - 10 - k*3, mx + 26 + k*9, my + 10 + k*3), -60, 60, fill=(255, 255, 255), width=1)
+    _std_place(cv, d, base, th, t, talking, jump, ci, ctx)
+
+def _mk(names, snd, bpm=100): return _beat_setup(names, snd, bpm)
+KINDS.update({
+ 'laco': (wrap(_laco_mascot), _mk(('DEZEMBRO VERMELHO', '1º DE DEZEMBRO'), 'chime', 88)),
+ 'montgomery': (wrap(_mont_mascot), _mk(('ROSA PARKS', 'NÃO!'), 'ding', 92)),
+ 'medellin': (wrap(_med_mascot), _mk(('MEDELLÍN', 'O FIM'), 'ding', 90)),
+ 'samba': (wrap(_tim_mascot), _mk(('DIA DO SAMBA', 'ARY BARROSO'), 'applause', 104)),
+ 'imperio': (wrap(_imp_mascot), _mk(('DOM PEDRO II', '49 ANOS'), 'chime', 96)),
+ 'disco': (wrap(_disc_mascot), _mk(('BRITNEY', 'PRINCESA DO POP'), 'applause', 112)),
+ 'ozzy': (wrap(_rock_mascot), _mk(('OZZY', 'PRÍNCIPE DAS TREVAS'), 'applause', 100)),
+ 'cacto': (wrap(_cac_mascot), _mk(('JULIETTE', '90,15%'), 'applause', 104)),
+ 'cd': (wrap(_cd_mascot), _mk(('PLAYSTATION', 'O CD VENCEU'), 'blip', 112)),
+ 'jayz': (wrap(_hiphop_mascot), _mk(('JAY-Z', 'BILIONÁRIO'), 'applause', 90)),
+ 'astro': (wrap(_ast_mascot), _mk(('JIN', 'THE ASTRONAUT'), 'chime', 96)),
+ 'outdoor': (wrap(_out_mascot), _mk(('PROPAGANDA', 'DESDE 1936'), 'ding', 108)),
+})

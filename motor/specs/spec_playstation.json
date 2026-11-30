@@ -1,0 +1,152 @@
+{
+ "name": "playstation",
+ "theme": "generic",
+ "mkind": "cd",
+ "label": "PLAYSTATION",
+ "theme_cfg": {
+  "acc": [
+   120,
+   170,
+   255
+  ],
+  "kick": [
+   255,
+   255,
+   255
+  ],
+  "panel": [
+   8,
+   12,
+   32,
+   232
+  ],
+  "border": [
+   120,
+   170,
+   255
+  ],
+  "mascot": [
+   230,
+   190,
+   150
+  ],
+  "accessory": "none",
+  "bpm": 112,
+  "ped": [
+   35,
+   40,
+   80
+  ],
+  "brand": [
+   255,
+   255,
+   255
+  ],
+  "sky_top": [
+   10,
+   15,
+   40
+  ],
+  "sky_bot": [
+   50,
+   60,
+   120
+  ],
+  "stars": true,
+  "hills": [
+   30,
+   35,
+   80
+  ],
+  "ground": [
+   45,
+   50,
+   90
+  ],
+  "cloud": [
+   150,
+   160,
+   220
+  ]
+ },
+ "cards": [
+  [
+   "O PlayStation só existe porque deu errado com a Nintendo! Há trinta e dois anos, em três de dezembro de mil novecentos e noventa e quatro, o primeiro console da Sony chegava ao Japão.",
+   [
+    [
+     "hook",
+     "Nasceu de um *racha* com a Nintendo!"
+    ],
+    [
+     "kicker",
+     "3 DE DEZEMBRO DE 1994"
+    ],
+    [
+     "kicker",
+     "CHEGAVA O"
+    ],
+    [
+     "title",
+     "PLAYSTATION"
+    ]
+   ]
+  ],
+  [
+   "A Sony ia fazer um leitor de CD pro Super Nintendo, mas a parceria acabou. Aí o engenheiro Ken Kutaragi liderou o próprio console.",
+   [
+    [
+     "text",
+     "Ia ser *leitor de CD* da Nintendo."
+    ],
+    [
+     "text",
+     "A parceria *acabou*."
+    ],
+    [
+     "text",
+     "*Ken Kutaragi* no comando."
+    ]
+   ]
+  ],
+  [
+   "Ele apostou no CD, que cabia muito mais que um cartucho, e vendeu mais de cem milhões de unidades.",
+   [
+    [
+     "text",
+     "Aposta no *CD*."
+    ],
+    [
+     "title",
+     "O CD VENCEU"
+    ],
+    [
+     "text",
+     "*100 milhões* de unidades."
+    ]
+   ]
+  ],
+  [
+   "Qual foi o seu primeiro jogo de PlayStation? Comenta e manda pro amigo de infância! Segue pra saber o que se comemora amanhã!",
+   [
+    [
+     "text",
+     "Seu *primeiro jogo*?"
+    ],
+    [
+     "icons",
+     [
+      "🎮"
+     ]
+    ],
+    [
+     "text",
+     "*Manda* pro amigo gamer!"
+    ],
+    [
+     "text",
+     "Segue pra saber *o que se comemora amanhã*!"
+    ]
+   ]
+  ]
+ ]
+}

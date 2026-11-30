@@ -1,0 +1,152 @@
+{
+ "name": "jin",
+ "theme": "generic",
+ "mkind": "astro",
+ "label": "JIN DO BTS",
+ "theme_cfg": {
+  "acc": [
+   140,
+   200,
+   255
+  ],
+  "kick": [
+   255,
+   255,
+   255
+  ],
+  "panel": [
+   8,
+   10,
+   30,
+   232
+  ],
+  "border": [
+   140,
+   200,
+   255
+  ],
+  "mascot": [
+   230,
+   190,
+   150
+  ],
+  "accessory": "none",
+  "bpm": 96,
+  "ped": [
+   30,
+   30,
+   80
+  ],
+  "brand": [
+   255,
+   255,
+   255
+  ],
+  "sky_top": [
+   5,
+   8,
+   30
+  ],
+  "sky_bot": [
+   40,
+   40,
+   100
+  ],
+  "stars": true,
+  "hills": [
+   25,
+   25,
+   70
+  ],
+  "ground": [
+   40,
+   40,
+   90
+  ],
+  "cloud": [
+   140,
+   150,
+   220
+  ]
+ },
+ "cards": [
+  [
+   "Ele foi descoberto andando na rua e hoje é um dos maiores astros do K-pop! Em quatro de dezembro, Jin, do BTS, faz trinta e quatro anos.",
+   [
+    [
+     "hook",
+     "Descoberto *andando na rua*!"
+    ],
+    [
+     "kicker",
+     "4 DE DEZEMBRO DE 1992"
+    ],
+    [
+     "kicker",
+     "FAZ ANOS"
+    ],
+    [
+     "title",
+     "JIN"
+    ]
+   ]
+  ],
+  [
+   "Kim Seok-jin é o integrante mais velho do BTS. Um olheiro da agência o viu na rua, quando ele era universitário, e o chamou pra um teste.",
+   [
+    [
+     "text",
+     "Nome: *Kim Seok-jin*."
+    ],
+    [
+     "text",
+     "O *mais velho* do BTS."
+    ],
+    [
+     "text",
+     "Visto *na rua* por um olheiro."
+    ]
+   ]
+  ],
+  [
+   "Em dois mil e vinte e dois, lançou The Astronaut, escrita com o Coldplay. Depois cumpriu o serviço militar e foi dispensado em dois mil e vinte e quatro.",
+   [
+    [
+     "text",
+     "*The Astronaut* com o Coldplay."
+    ],
+    [
+     "title",
+     "THE ASTRONAUT"
+    ],
+    [
+     "text",
+     "Serviço militar *cumprido*."
+    ]
+   ]
+  ],
+  [
+   "Qual sua música favorita do Jin? Comenta e manda pra um ARMY! Segue pra saber o que se comemora amanhã!",
+   [
+    [
+     "text",
+     "Sua *música favorita*?"
+    ],
+    [
+     "icons",
+     [
+      "🚀"
+     ]
+    ],
+    [
+     "text",
+     "*Manda* pra um ARMY!"
+    ],
+    [
+     "text",
+     "Segue pra saber *o que se comemora amanhã*!"
+    ]
+   ]
+  ]
+ ]
+}

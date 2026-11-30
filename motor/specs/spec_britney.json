@@ -1,0 +1,152 @@
+{
+ "name": "britney",
+ "theme": "generic",
+ "mkind": "disco",
+ "label": "BRITNEY SPEARS",
+ "theme_cfg": {
+  "acc": [
+   255,
+   120,
+   210
+  ],
+  "kick": [
+   255,
+   255,
+   255
+  ],
+  "panel": [
+   30,
+   8,
+   28,
+   232
+  ],
+  "border": [
+   255,
+   120,
+   210
+  ],
+  "mascot": [
+   230,
+   190,
+   150
+  ],
+  "accessory": "none",
+  "bpm": 112,
+  "ped": [
+   80,
+   40,
+   85
+  ],
+  "brand": [
+   255,
+   255,
+   255
+  ],
+  "sky_top": [
+   25,
+   8,
+   45
+  ],
+  "sky_bot": [
+   110,
+   40,
+   120
+  ],
+  "stars": true,
+  "hills": [
+   60,
+   25,
+   75
+  ],
+  "ground": [
+   90,
+   50,
+   95
+  ],
+  "cloud": [
+   220,
+   170,
+   230
+  ]
+ },
+ "cards": [
+  [
+   "Ela virou a princesa do pop com um único hit de estreia. Hoje, dois de dezembro, Britney Spears completa quarenta e cinco anos!",
+   [
+    [
+     "hook",
+     "A *princesa do pop* faz anos!"
+    ],
+    [
+     "kicker",
+     "2 DE DEZEMBRO DE 1981"
+    ],
+    [
+     "kicker",
+     "NASCIA"
+    ],
+    [
+     "title",
+     "BRITNEY"
+    ]
+   ]
+  ],
+  [
+   "Ela começou cedo, no Clube do Mickey, e em noventa e oito lançou Baby One More Time, um sucesso mundial.",
+   [
+    [
+     "text",
+     "Nasceu no *Mississippi*."
+    ],
+    [
+     "text",
+     "Começou no *Clube do Mickey*."
+    ],
+    [
+     "text",
+     "*Baby One More Time*, 1998."
+    ]
+   ]
+  ],
+  [
+   "Ela já vendeu mais de cem milhões de discos e em dois mil e vinte e um o mundo acompanhou o fim da tutela e o movimento Free Britney.",
+   [
+    [
+     "text",
+     "*100 milhões* de discos."
+    ],
+    [
+     "title",
+     "FREE BRITNEY"
+    ],
+    [
+     "text",
+     "Tutela *encerrada* em 2021."
+    ]
+   ]
+  ],
+  [
+   "Qual é o seu hit favorito da Britney? Comenta e manda pra aquele amigo fã! Segue pra saber o que se comemora amanhã!",
+   [
+    [
+     "text",
+     "Seu *hit favorito*?"
+    ],
+    [
+     "icons",
+     [
+      "🎤"
+     ]
+    ],
+    [
+     "text",
+     "*Manda* pro amigo fã!"
+    ],
+    [
+     "text",
+     "Segue pra saber *o que se comemora amanhã*!"
+    ]
+   ]
+  ]
+ ]
+}

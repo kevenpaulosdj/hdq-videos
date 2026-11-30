@@ -1,0 +1,148 @@
+{
+ "name": "pedro",
+ "theme": "generic",
+ "mkind": "imperio",
+ "label": "DOM PEDRO II",
+ "theme_cfg": {
+  "acc": [
+   250,
+   210,
+   70
+  ],
+  "kick": [
+   255,
+   255,
+   255
+  ],
+  "panel": [
+   28,
+   8,
+   12,
+   232
+  ],
+  "border": [
+   250,
+   210,
+   70
+  ],
+  "mascot": [
+   230,
+   190,
+   150
+  ],
+  "accessory": "none",
+  "bpm": 96,
+  "ped": [
+   100,
+   70,
+   50
+  ],
+  "brand": [
+   255,
+   255,
+   255
+  ],
+  "sky_top": [
+   40,
+   15,
+   30
+  ],
+  "sky_bot": [
+   140,
+   60,
+   60
+  ],
+  "stars": true,
+  "hills": [
+   90,
+   40,
+   50
+  ],
+  "ground": [
+   110,
+   80,
+   60
+  ],
+  "cloud": [
+   230,
+   180,
+   170
+  ]
+ },
+ "cards": [
+  [
+   "O último imperador do Brasil era apaixonado por fotografia e ciência! Hoje, Dom Pedro Segundo faria duzentos e um anos.",
+   [
+    [
+     "hook",
+     "O imperador *fotógrafo*!"
+    ],
+    [
+     "kicker",
+     "2 DE DEZEMBRO DE 1825"
+    ],
+    [
+     "kicker",
+     "NASCIA"
+    ],
+    [
+     "title",
+     "DOM PEDRO II"
+    ]
+   ]
+  ],
+  [
+   "Assumiu o trono criança e reinou por cinquenta e oito anos. Foi um dos primeiros fotógrafos do país.",
+   [
+    [
+     "text",
+     "Imperador por *58 anos*."
+    ],
+    [
+     "text",
+     "Assumiu ainda *criança*."
+    ],
+    [
+     "icons",
+     [
+      "📷"
+     ]
+    ]
+   ]
+  ],
+  [
+   "Falava vários idiomas e incentivava a ciência. Em mil oitocentos e oitenta e nove, a República foi proclamada e ele partiu pro exílio.",
+   [
+    [
+     "text",
+     "Falava *vários idiomas*."
+    ],
+    [
+     "title",
+     "REPÚBLICA!"
+    ],
+    [
+     "text",
+     "Exílio na *Europa*."
+    ]
+   ]
+  ],
+  [
+   "Ele morreu em Paris, em mil oitocentos e noventa e um. Monarquia ou república? Comenta e manda pra um amigo! Segue pra saber o que se comemora amanhã!",
+   [
+    [
+     "text",
+     "Morreu em *Paris*, 1891."
+    ],
+    [
+     "text",
+     "Monarquia *ou* república?"
+    ],
+    [
+     "text",
+     "Segue pra saber *o que se comemora amanhã*!"
+    ]
+   ]
+  ]
+ ]
+}

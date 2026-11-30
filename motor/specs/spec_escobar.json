@@ -1,0 +1,148 @@
+{
+ "name": "escobar",
+ "theme": "generic",
+ "mkind": "medellin",
+ "label": "PABLO ESCOBAR",
+ "theme_cfg": {
+  "acc": [
+   255,
+   170,
+   70
+  ],
+  "kick": [
+   255,
+   255,
+   255
+  ],
+  "panel": [
+   22,
+   14,
+   8,
+   232
+  ],
+  "border": [
+   255,
+   170,
+   70
+  ],
+  "mascot": [
+   230,
+   190,
+   150
+  ],
+  "accessory": "none",
+  "bpm": 90,
+  "ped": [
+   45,
+   65,
+   50
+  ],
+  "brand": [
+   255,
+   255,
+   255
+  ],
+  "sky_top": [
+   15,
+   20,
+   35
+  ],
+  "sky_bot": [
+   60,
+   70,
+   90
+  ],
+  "stars": true,
+  "hills": [
+   40,
+   55,
+   55
+  ],
+  "ground": [
+   55,
+   75,
+   60
+  ],
+  "cloud": [
+   170,
+   180,
+   200
+  ]
+ },
+ "cards": [
+  [
+   "Ele virou bilionário, mas deixou um rastro de violência. Pablo Escobar nasceu em primeiro de dezembro de mil novecentos e quarenta e nove.",
+   [
+    [
+     "hook",
+     "Bilionário, mas *muito violento*."
+    ],
+    [
+     "kicker",
+     "NASCIA EM 1949"
+    ],
+    [
+     "kicker",
+     "A VERDADEIRA HISTÓRIA DE"
+    ],
+    [
+     "title",
+     "PABLO ESCOBAR"
+    ]
+   ]
+  ],
+  [
+   "Na Colômbia, ele chefiou o cartel de Medellín, do tráfico de cocaína, responsável por atentados e pela morte de milhares de pessoas.",
+   [
+    [
+     "text",
+     "Chefe do *cartel de Medellín*."
+    ],
+    [
+     "text",
+     "Milhares de *vítimas*."
+    ],
+    [
+     "icons",
+     [
+      "⚠️"
+     ]
+    ]
+   ]
+  ],
+  [
+   "Em oitenta e nove, o cartel foi ligado à explosão de um avião com cento e sete mortos. Escobar foi morto em dois de dezembro de noventa e três, um dia depois de fazer quarenta e quatro anos.",
+   [
+    [
+     "text",
+     "Avião explodido: *107 mortos*."
+    ],
+    [
+     "text",
+     "Morto em *2/12/1993*."
+    ],
+    [
+     "text",
+     "Um dia após os *44 anos*."
+    ]
+   ]
+  ],
+  [
+   "Essa é a história real, sem glamour: violência e dor. Séries exageram o mito? Comenta e manda pra um amigo! Segue pra saber o que se comemora amanhã!",
+   [
+    [
+     "text",
+     "História real: *sem glamour*."
+    ],
+    [
+     "text",
+     "Séries *exageram* o mito?"
+    ],
+    [
+     "text",
+     "Segue pra saber *o que se comemora amanhã*!"
+    ]
+   ]
+  ]
+ ]
+}
