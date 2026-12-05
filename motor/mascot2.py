@@ -1,18 +1,67 @@
 import sys, os; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from engine import *
 
+FACE = 'happy'   # 'happy' | 'sad'  (definido pelo spec: "face")
+DRESS = ()       # caracterização do boneco (spec: "dress": [...])
+
+def _px_line(d, x0, y0, x1, y1, fill):
+    n = max(abs(x1-x0), abs(y1-y0), 1)
+    for i in range(n+1):
+        x = x0 + (x1-x0)*i//n; y = y0 + (y1-y0)*i//n; d.rectangle((x, y, x+1, y+1), fill=fill)
+
+def _dress(d, names, t):
+    """Itens desenhados sobre o cubo. Cubo: frente x10-66,y22-78; topo y10-22 (x10-78)."""
+    for nm in names:
+        if nm == 'beret':      # boina de artista + lápis
+            d.rectangle((16, 6, 70, 15), fill=(190, 40, 55)); d.rectangle((22, 3, 64, 6), fill=(215, 70, 80)); d.rectangle((41, 0, 45, 3), fill=(120, 20, 35))
+            d.rectangle((70, 30, 73, 52), fill=(250, 200, 40)); d.rectangle((70, 52, 73, 56), fill=(240, 190, 160)); d.rectangle((70, 26, 73, 30), fill=(230, 90, 100))
+        elif nm == 'grayhair': # cabelo grisalho curto
+            d.rectangle((10, 18, 66, 26), fill=(205, 205, 212)); d.polygon([(10, 22), (22, 10), (78, 10), (66, 22)], fill=(225, 225, 232))
+            d.rectangle((10, 22, 14, 34), fill=(190, 190, 198)); d.rectangle((62, 22, 66, 32), fill=(190, 190, 198))
+        elif nm == 'batik':    # camisa estampada (faixa inferior)
+            cols = [(230, 120, 30), (40, 150, 80), (240, 200, 50), (150, 50, 40)]
+            d.rectangle((10, 70, 66, 78), fill=(80, 40, 20))
+            for i in range(0, 56, 7): d.rectangle((10+i, 71, 15+i, 77), fill=cols[(i//7) % 4])
+        elif nm == 'glasses':
+            for ex in (32, 54): d.rectangle((ex-2, 36, ex+11, 53), outline=(20, 16, 30), width=2)
+            d.rectangle((43, 41, 52, 43), fill=(20, 16, 30))
+        elif nm == 'crown':
+            d.rectangle((16, 4, 70, 14), fill=(245, 200, 50))
+            for x0 in (16, 34, 52): d.polygon([(x0, 4), (x0+8, 0), (x0+16, 4)], fill=(245, 200, 50))
+            d.rectangle((40, 7, 46, 12), fill=(220, 40, 60))
+        elif nm == 'tophat':
+            d.rectangle((14, 12, 72, 16), fill=(25, 25, 30)); d.rectangle((26, 0, 60, 12), fill=(35, 35, 42)); d.rectangle((26, 4, 60, 8), fill=(190, 40, 55))
+        elif nm == 'scarf':
+            d.rectangle((10, 66, 66, 73), fill=(200, 50, 60)); d.rectangle((52, 66, 60, 88), fill=(200, 50, 60))
+            for i in range(0, 56, 8): d.rectangle((10+i, 68, 13+i, 71), fill=(240, 240, 240))
+        elif nm == 'helmet':
+            d.rectangle((12, 8, 72, 18), fill=(240, 190, 40)); d.rectangle((10, 18, 66, 24), fill=(215, 160, 30))
+
 def face_sprite(base, t, talking):
     im = base.copy(); d = ImageDraw.Draw(im)
     fx, fy = 20, 44
+    sad = (FACE == 'sad')
     blink = (t % 3.3) < 0.12 and t > 1   # olhos abertos no quadro 0 (capa)
     for ex in (fx+12, fx+34):
         if blink: d.rectangle((ex, fy+2, ex+9, fy+4), fill=(20,16,30))
+        elif sad:   # olhos caídos, olhando pra baixo
+            d.rectangle((ex, fy-4, ex+9, fy+8), fill=(255,255,255)); d.rectangle((ex+3, fy+1, ex+8, fy+8), fill=(20,16,30))
         else: d.rectangle((ex, fy-6, ex+9, fy+7), fill=(255,255,255)); d.rectangle((ex+4, fy-4, ex+9, fy+3), fill=(20,16,30))
-    if talking and int(t*11) % 2 == 0:
+    if sad:
+        k = (20,16,30)
+        _px_line(d, fx+12, fy-8, fx+21, fy-13, k); _px_line(d, fx+34, fy-13, fx+43, fy-8, k)   # sobrancelhas tristes
+        ty = fy + 9 + int((t*9) % 14); tc = (120, 190, 255)                                      # lágrima
+        d.rectangle((fx+14, ty, fx+16, ty+3), fill=tc); d.rectangle((fx+15, ty-2, fx+15, ty-1), fill=tc)
+        if talking and int(t*11) % 2 == 0:
+            d.rectangle((fx+22, fy+16, fx+33, fy+22), fill=(40,10,20)); d.rectangle((fx+25, fy+19, fx+30, fy+22), fill=(200,70,80))
+        else:
+            d.rectangle((fx+22, fy+18, fx+33, fy+20), fill=k); d.rectangle((fx+19, fy+20, fx+22, fy+22), fill=k); d.rectangle((fx+33, fy+20, fx+36, fy+22), fill=k)
+    elif talking and int(t*11) % 2 == 0:
         d.rectangle((fx+20, fy+14, fx+35, fy+23), fill=(40,10,20)); d.rectangle((fx+23, fy+20, fx+32, fy+23), fill=(230,80,90))
     elif talking: d.rectangle((fx+20, fy+16, fx+35, fy+19), fill=(40,10,20))
     else:
         d.rectangle((fx+20, fy+16, fx+35, fy+18), fill=(40,10,20)); d.rectangle((fx+18, fy+14, fx+20, fy+16), fill=(40,10,20)); d.rectangle((fx+35, fy+14, fx+37, fy+16), fill=(40,10,20))
+    _dress(d, DRESS, t)
     return im
 
 MX = 22
@@ -2164,4 +2213,47 @@ KINDS.update({
  'jayz': (wrap(_hiphop_mascot), _mk(('JAY-Z', 'BILIONÁRIO'), 'applause', 90)),
  'astro': (wrap(_ast_mascot), _mk(('JIN', 'THE ASTRONAUT'), 'chime', 96)),
  'outdoor': (wrap(_out_mascot), _mk(('PROPAGANDA', 'DESDE 1936'), 'ding', 108)),
+})
+
+
+# --- 5/12 Disney: bancada de animação (folhas de papel virando, lápis, estrelas) + castelo genérico ao fundo
+def _anim_mascot(cv, d, base, th, t, talking, jump, ci, ctx, md=None):
+    for k, (x0, h) in enumerate(((150, 60), (176, 90), (204, 70), (232, 100), (258, 56))):   # castelo de conto de fadas (genérico)
+        d.rectangle((x0, G - h, x0 + 20, G), fill=(95, 105, 170)); d.polygon([(x0 - 2, G - h), (x0 + 10, G - h - 22), (x0 + 22, G - h)], fill=(190, 60, 90))
+        d.rectangle((x0 + 7, G - 16, x0 + 13, G), fill=(40, 40, 80))
+    fr = int(t*6) % 4
+    px, py = 140, G - 70
+    d.rectangle((px, py, px + 70, py + 50), fill=(245, 240, 225), outline=(60, 50, 40))
+    # desenho animado: bolinha quicando em 4 quadros
+    ox = [10, 26, 42, 56][fr]; oy = [30, 12, 24, 8][fr]
+    d.ellipse((px + ox, py + oy, px + ox + 10, py + oy + 10), fill=(230, 60, 70))
+    for k in range(4): d.rectangle((px + 4 + k*16, py + 54, px + 14 + k*16, py + 60), fill=(245, 200, 60) if k == fr else (90, 80, 70))
+    for k in range(5):   # estrelinhas de ideia
+        sx = 130 + k*30 + int(math.sin(t*2 + k)*3); sy = G - 120 - int((t*20 + k*28) % 70)
+        d.rectangle((sx, sy, sx + 4, sy + 4), fill=(255, 235, 120)); d.rectangle((sx + 1, sy - 2, sx + 3, sy + 6), fill=(255, 235, 120))
+    _std_place(cv, d, base, th, t, talking, jump, ci, ctx)
+
+# --- 5/12 Mandela: janela de cela com grades que se abrem no meio do vídeo, pomba da paz, urna
+def _esp_mascot(cv, d, base, th, t, talking, jump, ci, ctx, md=None):
+    free = ci >= 2
+    wx, wy = 150, G - 150
+    d.rectangle((wx - 6, wy - 6, wx + 96, wy + 86), fill=(60, 60, 70)); d.rectangle((wx, wy, wx + 90, wy + 80), fill=(250, 200, 120) if free else (90, 100, 130))
+    if free: d.ellipse((wx + 30, wy + 40, wx + 62, wy + 72), fill=(255, 240, 170))
+    gap = min(1.0, max(0.0, (t - ctx['cards'][2][0]) / 1.2)) if free else 0.0
+    for k in range(5):
+        bx = wx + 8 + k*18
+        if free: bx += (-1 if k < 2 else (1 if k > 2 else 0)) * int(gap*30)
+        if free and k == 2: continue
+        d.rectangle((bx, wy, bx + 4, wy + 80), fill=(40, 40, 50))
+    if free:   # pomba voando
+        dx = 250 + int(math.sin(t*1.5)*10); dy = G - 140 + int(math.sin(t*3)*6); wing = 1 if int(t*6) % 2 else -1
+        d.rectangle((dx, dy, dx + 14, dy + 6), fill=(250, 250, 250)); d.rectangle((dx + 12, dy - 2, dx + 18, dy + 2), fill=(250, 250, 250))
+        d.polygon([(dx + 4, dy), (dx + 10, dy - 12*wing), (dx + 12, dy)], fill=(235, 235, 245))
+    ux = 270; d.rectangle((ux, G - 30, ux + 28, G), fill=(70, 100, 160)); d.rectangle((ux + 8, G - 34, ux + 20, G - 30), fill=(30, 30, 50))
+    d.rectangle((ux + 6, G - 46 + int(math.sin(t*3)*2), ux + 22, G - 36), fill=(245, 245, 250))
+    _std_place(cv, d, base, th, t, talking, jump, ci, ctx, a=6)
+
+KINDS.update({
+ 'anim': (wrap(_anim_mascot), _mk(('DISNEY', '125 ANOS'), 'chime', 100)),
+ 'esperanca': (wrap(_esp_mascot), _mk(('MANDELA', '27 ANOS'), 'chime', 72)),
 })

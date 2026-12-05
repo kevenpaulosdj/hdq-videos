@@ -1,0 +1,143 @@
+{
+ "name": "disney",
+ "theme": "generic",
+ "mkind": "anim",
+ "face": "happy",
+ "dress": [
+  "beret"
+ ],
+ "label": "ANIVERSÁRIO DE WALT DISNEY",
+ "theme_cfg": {
+  "acc": [
+   255,
+   210,
+   90
+  ],
+  "kick": [
+   255,
+   255,
+   255
+  ],
+  "panel": [
+   10,
+   14,
+   40,
+   232
+  ],
+  "border": [
+   255,
+   210,
+   90
+  ],
+  "mascot": [
+   230,
+   190,
+   150
+  ],
+  "accessory": "none",
+  "bpm": 100,
+  "ped": [
+   60,
+   140,
+   80
+  ],
+  "brand": [
+   255,
+   255,
+   255
+  ],
+  "sky_top": [
+   30,
+   40,
+   110
+  ],
+  "sky_bot": [
+   250,
+   170,
+   120
+  ],
+  "stars": true,
+  "hills": [
+   60,
+   70,
+   130
+  ],
+  "ground": [
+   70,
+   150,
+   90
+  ],
+  "cloud": [
+   255,
+   220,
+   200
+  ]
+ },
+ "cards": [
+  [
+   "Ele ganhou mais Oscars do que qualquer pessoa na história! Hoje, cinco de dezembro, Walt Disney faria cento e vinte e cinco anos.",
+   [
+    [
+     "hook",
+     "Recorde de *Oscars*!"
+    ],
+    [
+     "kicker",
+     "5 DE DEZEMBRO DE 1901"
+    ],
+    [
+     "kicker",
+     "FAZ ANOS"
+    ],
+    [
+     "title",
+     "DISNEY"
+    ]
+   ]
+  ],
+  [
+   "Ele nasceu em Chicago, largou a escola aos dezesseis anos e, aos dezoito, já trabalhava como ilustrador.",
+   [
+    [
+     "text",
+     "Nasceu em *Chicago*."
+    ],
+    [
+     "text",
+     "Largou a escola aos *16*."
+    ],
+    [
+     "text",
+     "Ilustrador aos *18*."
+    ],
+    [
+     "title",
+     "125 ANOS"
+    ]
+   ]
+  ],
+  [
+   "Ganhou mais de vinte Oscars, um recorde que ninguém superou. Salva e manda pra um amigo que ama animação! Segue pra saber o que se comemora amanhã!",
+   [
+    [
+     "text",
+     "Mais de *20 Oscars*."
+    ],
+    [
+     "icons",
+     [
+      "🏆"
+     ]
+    ],
+    [
+     "text",
+     "*Salva* e manda pro amigo!"
+    ],
+    [
+     "text",
+     "Segue pra saber *o que se comemora amanhã*!"
+    ]
+   ]
+  ]
+ ]
+}

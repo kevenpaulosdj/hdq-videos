@@ -21,6 +21,8 @@ else:
     th = dict(THEMES[theme]); th['bg'] = BG[theme]()
     th['mascot_fn'], th['setup'] = {'hiphop': (hiphop_mascot, hiphop_setup), 'flu': (flu_mascot, flu_setup), 'inventor': (inv_mascot, inv_setup)}[theme]
 th['label'] = spec.get('label', th.get('label', ''))
+import mascot2
+mascot2.FACE = spec.get('face', 'happy'); mascot2.DRESS = tuple(spec.get('dress', ()))
 cards = []; t = 0
 for nar, items in spec['cards']:
     d = max(4.0, round(len(nar.split())/WPS + 0.7, 1)); cards.append(dict(start=round(t, 1), dur=d, nar=nar)); t += d
