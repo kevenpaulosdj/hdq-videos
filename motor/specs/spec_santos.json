@@ -1,0 +1,196 @@
+{
+ "name": "santos",
+ "theme": "generic",
+ "mkind": "queda",
+ "face": "sad",
+ "dress": [
+  "scarf"
+ ],
+ "label": "REBAIXAMENTO DO SANTOS",
+ "theme_cfg": {
+  "acc": [
+   232,
+   64,
+   76
+  ],
+  "kick": [
+   255,
+   255,
+   255
+  ],
+  "panel": [
+   12,
+   12,
+   20,
+   232
+  ],
+  "border": [
+   232,
+   64,
+   76
+  ],
+  "mascot": [
+   230,
+   190,
+   150
+  ],
+  "accessory": "none",
+  "bpm": 84,
+  "ped": [
+   30,
+   85,
+   45
+  ],
+  "brand": [
+   255,
+   255,
+   255
+  ],
+  "sky_top": [
+   10,
+   12,
+   28
+  ],
+  "sky_bot": [
+   70,
+   70,
+   95
+  ],
+  "stars": true,
+  "hills": [
+   35,
+   38,
+   60
+  ],
+  "ground": [
+   40,
+   95,
+   55
+  ],
+  "cloud": [
+   150,
+   150,
+   175
+  ]
+ },
+ "cards": [
+  [
+   "Cento e onze anos na elite, e caiu em uma só noite! Hoje faz três anos que o Santos foi rebaixado. São cinco fatos, e o último é o mais cruel.",
+   [
+    [
+     "hook",
+     "*111 anos* e caiu!"
+    ],
+    [
+     "kicker",
+     "6 DE DEZEMBRO DE 2023"
+    ],
+    [
+     "kicker",
+     "REBAIXADO"
+    ],
+    [
+     "title",
+     "SANTOS"
+    ]
+   ]
+  ],
+  [
+   "Um: nunca tinha caído. Em cento e onze anos, foi a primeira vez do Peixe na Série B.",
+   [
+    [
+     "text",
+     "Fato *1*: nunca tinha caído."
+    ],
+    [
+     "text",
+     "Primeira vez na *Série B*."
+    ],
+    [
+     "icons",
+     [
+      "🐟"
+     ]
+    ],
+    [
+     "title",
+     "111 ANOS"
+    ]
+   ]
+  ],
+  [
+   "Dois: dependia só de si. Bastava vencer o Fortaleza, em casa, na Vila Belmiro.",
+   [
+    [
+     "text",
+     "Fato *2*: dependia só de si."
+    ],
+    [
+     "text",
+     "Bastava *vencer* o Fortaleza."
+    ],
+    [
+     "icons",
+     [
+      "⚽"
+     ]
+    ]
+   ]
+  ],
+  [
+   "Três: a cinco rodadas do fim, estava em décimo terceiro, com quarenta e um pontos. Aí vieram cinco rodadas ruins.",
+   [
+    [
+     "text",
+     "Fato *3*: era o *13º*."
+    ],
+    [
+     "text",
+     "Com *41 pontos*."
+    ],
+    [
+     "text",
+     "Aí vieram *5 rodadas* ruins."
+    ]
+   ]
+  ],
+  [
+   "Quatro: perdeu de dois a um, com gol do Fortaleza nos acréscimos. Vasco e Bahia venceram na mesma hora. Terminou com quarenta e três pontos, igual ao Bahia, mas atrás no saldo de gols.",
+   [
+    [
+     "text",
+     "Fato *4*: perdeu de *2 a 1*."
+    ],
+    [
+     "text",
+     "Gol nos *acréscimos*."
+    ],
+    [
+     "text",
+     "Atrás no *saldo de gols*."
+    ]
+   ]
+  ],
+  [
+   "Cinco, o mais cruel: foi menos de um ano depois da morte do Pelé, e aquele Brasileirão homenageava o Rei. Salva e manda pra um amigo santista! Segue pra saber o que se comemora amanhã! Cento e onze anos na elite, e caiu em uma só noite!",
+   [
+    [
+     "text",
+     "Fato *5*: o mais cruel."
+    ],
+    [
+     "text",
+     "Menos de *1 ano* após o *Pelé*."
+    ],
+    [
+     "text",
+     "*Salva* e manda pro amigo!"
+    ],
+    [
+     "text",
+     "Segue pra saber *o que se comemora amanhã*!"
+    ]
+   ]
+  ]
+ ]
+}

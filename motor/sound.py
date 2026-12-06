@@ -53,6 +53,7 @@ CH = {'hiphop': (90, [(55.0,[220,261.63,329.63]),(43.65,[174.61,220,261.63]),(65
 CH.update({k:CH['thriller'] for k in ['laco','montgomery','medellin','samba','imperio','disco','ozzy','cacto','cd','jayz','astro','outdoor']})
 CH['laco']=CH['memorial']; CH['montgomery']=CH['onibus']; CH['medellin']=CH['quantum']; CH['samba']=CH['timbal']; CH['ozzy']=CH['rock']; CH['jayz']=CH['hiphop']; CH['astro']=CH['apollo']; CH['cd']=CH['snes']
 CH['anim']=CH['thriller']; CH['esperanca']=CH['memorial']
+CH['queda']=CH['memorial']
 def build(name, theme, bpm=None):
     tl = json.load(open(f'{WORK}/tl_{name}.json')); TOT = tl['dur']; N = int(SR*TOT)
     M = np.zeros(N); X = np.zeros(N)

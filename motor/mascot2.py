@@ -2253,7 +2253,34 @@ def _esp_mascot(cv, d, base, th, t, talking, jump, ci, ctx, md=None):
     d.rectangle((ux + 6, G - 46 + int(math.sin(t*3)*2), ux + 22, G - 36), fill=(245, 245, 250))
     _std_place(cv, d, base, th, t, talking, jump, ci, ctx, a=6)
 
+# --- 6/12 Santos rebaixado: placar, gol com rede, tabela com zona de rebaixamento e marcador que cai
+def _queda_mascot(cv, d, base, th, t, talking, jump, ci, ctx, md=None):
+    tg = [1, 1, 3, 4, 7, 7]
+    def row(i): return tg[min(i, len(tg) - 1)]
+    k0 = ctx['cards'][ci][0]; pr = row(ci - 1) if ci > 0 else row(0)
+    pos = pr + (row(ci) - pr) * min(1.0, max(0.0, (t - k0) / 0.9))
+    tx, ty, rh = 222, G - 140, 10
+    for i in range(8):
+        red = i >= 4
+        d.rectangle((tx, ty + i*rh, tx + 32, ty + i*rh + rh - 2), fill=(170, 40, 50) if red else (60, 70, 100))
+    fall = ci >= 4
+    mx = tx - 6 + (int(math.sin(t*14)*2) if fall else 0); my = ty + int(pos*rh) - 1
+    d.rectangle((mx, my, mx + 44, my + rh), fill=(245, 245, 250), outline=(20, 20, 30))
+    f0 = font(PS2, 8); d.text((tx + 6, ty + 4*rh + 1), 'Z4', font=f0, fill=(255, 220, 220))
+    bx, by = 84, G - 140
+    d.rectangle((bx, by, bx + 100, by + 32), fill=(22, 22, 32), outline=(235, 235, 240))
+    f1 = font(PS2, 14); sc = '1 X 2' if ci >= 4 else '0 X 0'
+    d.text((bx + 50 - f1.getlength(sc)/2, by + 8), sc, font=f1, fill=(255, 90, 90) if (ci >= 4 and int(t*3) % 2) else (255, 255, 255))
+    gx, gy = 96, G - 62
+    d.rectangle((gx, gy, gx + 6, G), fill=(245, 245, 245)); d.rectangle((gx + 84, gy, gx + 90, G), fill=(245, 245, 245)); d.rectangle((gx, gy, gx + 90, gy + 6), fill=(245, 245, 245))
+    for k in range(1, 6): d.line([(gx + 6 + k*14, gy + 6), (gx + 6 + k*14, G)], fill=(150, 150, 165), width=1)
+    for k in range(1, 4): d.line([(gx + 6, gy + 6 + k*15), (gx + 84, gy + 6 + k*15)], fill=(150, 150, 165), width=1)
+    bxp = 176 if ci < 4 else 128 + int(math.sin(t*2)*3); byp = G - 12 - (int(abs(math.sin(t*3))*8) if ci < 4 else 0)
+    d.ellipse((bxp, byp, bxp + 12, byp + 12), fill=(250, 250, 250), outline=(30, 30, 40))
+    _std_place(cv, d, base, th, t, talking, jump, ci, ctx, a=4)
+
 KINDS.update({
+ 'queda': (wrap(_queda_mascot), _mk(('SANTOS', '111 ANOS'), 'whistle', 84)),
  'anim': (wrap(_anim_mascot), _mk(('DISNEY', '125 ANOS'), 'chime', 100)),
  'esperanca': (wrap(_esp_mascot), _mk(('MANDELA', '27 ANOS'), 'chime', 72)),
 })
