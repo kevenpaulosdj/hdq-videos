@@ -1,0 +1,222 @@
+{
+ "name": "urss",
+ "theme": "generic",
+ "mkind": "uniao",
+ "face": "happy",
+ "dress": [
+  "ushanka"
+ ],
+ "label": "FIM DA URSS",
+ "theme_cfg": {
+  "acc": [
+   235,
+   60,
+   60
+  ],
+  "kick": [
+   255,
+   255,
+   255
+  ],
+  "panel": [
+   30,
+   12,
+   16,
+   232
+  ],
+  "border": [
+   235,
+   60,
+   60
+  ],
+  "mascot": [
+   230,
+   190,
+   150
+  ],
+  "accessory": "none",
+  "bpm": 80,
+  "ped": [
+   60,
+   30,
+   40
+  ],
+  "brand": [
+   255,
+   255,
+   255
+  ],
+  "sky_top": [
+   60,
+   20,
+   30
+  ],
+  "sky_bot": [
+   200,
+   70,
+   60
+  ],
+  "stars": true,
+  "hills": [
+   90,
+   30,
+   40
+  ],
+  "ground": [
+   70,
+   40,
+   50
+  ],
+  "cloud": [
+   240,
+   200,
+   190
+  ]
+ },
+ "cards": [
+  [
+   "o maior país do mundo deixou de existir em uma assinatura! Hoje faz trinta e cinco anos do acordo que acabou com a União Soviética. São sete fatos, e o último fechou a história.",
+   [
+    [
+     "hook",
+     "O maior país *deixou de existir*!"
+    ],
+    [
+     "kicker",
+     "8 DE DEZEMBRO DE 1991"
+    ],
+    [
+     "kicker",
+     "O FIM DA"
+    ],
+    [
+     "title",
+     "URSS"
+    ]
+   ]
+  ],
+  [
+   "Um: o acordo foi assinado em oito de dezembro de mil novecentos e noventa e um, pelos líderes da Rússia, da Bielorrússia e da Ucrânia.",
+   [
+    [
+     "text",
+     "Fato *1*: *8/12/1991*."
+    ],
+    [
+     "text",
+     "Líderes de *3* países."
+    ],
+    [
+     "text",
+     "Rússia, Bielorrússia e *Ucrânia*."
+    ]
+   ]
+  ],
+  [
+   "Dois: eles declararam que a União Soviética não existia mais, e criaram a Comunidade de Estados Independentes.",
+   [
+    [
+     "text",
+     "Fato *2*: a URSS *não existia mais*."
+    ],
+    [
+     "text",
+     "Nasceu a *CEI*."
+    ],
+    [
+     "text",
+     "Tudo em *um papel*."
+    ]
+   ]
+  ],
+  [
+   "Três: a União Soviética tinha vinte e dois milhões e quatrocentos mil quilômetros quadrados. Era o maior país do mundo, com um sexto das terras do planeta.",
+   [
+    [
+     "text",
+     "Fato *3*: *22,4 milhões* de km²."
+    ],
+    [
+     "text",
+     "O *maior* país do mundo."
+    ],
+    [
+     "text",
+     "*1/6* das terras do planeta."
+    ]
+   ]
+  ],
+  [
+   "Quatro: viviam ali mais de duzentos e noventa milhões de pessoas, em quinze repúblicas.",
+   [
+    [
+     "text",
+     "Fato *4*: *290 milhões* de pessoas."
+    ],
+    [
+     "text",
+     "Em *15* repúblicas."
+    ],
+    [
+     "text",
+     "Um país *gigante*."
+    ]
+   ]
+  ],
+  [
+   "Cinco: ela existia desde trinta de dezembro de mil novecentos e vinte e dois. Durou menos de setenta anos.",
+   [
+    [
+     "text",
+     "Fato *5*: criada em *1922*."
+    ],
+    [
+     "text",
+     "Durou menos de *70 anos*."
+    ],
+    [
+     "text",
+     "Caiu em *1991*."
+    ]
+   ]
+  ],
+  [
+   "Seis: em vinte e cinco de dezembro, Gorbachev renunciou, e entregou o controle dos códigos nucleares a Boris Iéltsin. A bandeira soviética foi baixada do Kremlin pela última vez.",
+   [
+    [
+     "text",
+     "Fato *6*: *25/12/1991*."
+    ],
+    [
+     "text",
+     "Gorbachev *renunciou*."
+    ],
+    [
+     "text",
+     "A bandeira *desceu* do Kremlin."
+    ]
+   ]
+  ],
+  [
+   "Sete: no dia vinte e seis, o parlamento soviético se dissolveu, e o fim ficou oficial. Salva e manda pra um amigo que ama história! Segue pra saber o que se comemora amanhã! E a Guerra Fria acabou porque, em apenas um dia,",
+   [
+    [
+     "text",
+     "Fato *7*: *26/12/1991*."
+    ],
+    [
+     "text",
+     "O fim ficou *oficial*."
+    ],
+    [
+     "text",
+     "*Salva* e manda pro amigo!"
+    ],
+    [
+     "text",
+     "Segue pra saber *o que se comemora amanhã*!"
+    ]
+   ]
+  ]
+ ]
+}
