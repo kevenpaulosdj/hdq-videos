@@ -1,0 +1,222 @@
+{
+ "name": "lennon",
+ "theme": "generic",
+ "mkind": "dakota",
+ "face": "sad",
+ "dress": [
+  "scarf"
+ ],
+ "label": "MORTE DE JOHN LENNON",
+ "theme_cfg": {
+  "acc": [
+   240,
+   215,
+   150
+  ],
+  "kick": [
+   255,
+   255,
+   255
+  ],
+  "panel": [
+   16,
+   14,
+   30,
+   232
+  ],
+  "border": [
+   240,
+   215,
+   150
+  ],
+  "mascot": [
+   230,
+   190,
+   150
+  ],
+  "accessory": "none",
+  "bpm": 72,
+  "ped": [
+   30,
+   28,
+   60
+  ],
+  "brand": [
+   255,
+   255,
+   255
+  ],
+  "sky_top": [
+   18,
+   20,
+   50
+  ],
+  "sky_bot": [
+   70,
+   50,
+   90
+  ],
+  "stars": true,
+  "hills": [
+   30,
+   28,
+   60
+  ],
+  "ground": [
+   40,
+   38,
+   70
+  ],
+  "cloud": [
+   200,
+   200,
+   230
+  ]
+ },
+ "cards": [
+  [
+   "o cantor mais famoso do mundo foi morto na porta de casa, em Nova York! Hoje faz quarenta e seis anos da morte de John Lennon. São sete fatos, e o último ainda acontece todo ano.",
+   [
+    [
+     "hook",
+     "Morto na *porta de casa*!"
+    ],
+    [
+     "kicker",
+     "8 DE DEZEMBRO DE 1980"
+    ],
+    [
+     "kicker",
+     "A MORTE DE"
+    ],
+    [
+     "title",
+     "JOHN LENNON"
+    ]
+   ]
+  ],
+  [
+   "Um: foi às dez e cinquenta da noite, em frente ao edifício Dakota, em Nova York. Lennon tinha quarenta anos.",
+   [
+    [
+     "text",
+     "Fato *1*: *22h50*."
+    ],
+    [
+     "text",
+     "Na porta do *Dakota*."
+    ],
+    [
+     "text",
+     "Ele tinha *40* anos."
+    ]
+   ]
+  ],
+  [
+   "Dois: foram cinco tiros, e quatro acertaram suas costas. Tudo a poucos metros da entrada.",
+   [
+    [
+     "text",
+     "Fato *2*: *5* tiros."
+    ],
+    [
+     "text",
+     "*4* acertaram."
+    ],
+    [
+     "text",
+     "A poucos metros da *entrada*."
+    ]
+   ]
+  ],
+  [
+   "Três: horas antes, ele tinha dado um autógrafo no disco Double Fantasy para o próprio assassino. Depois foi ao estúdio mixar uma música com a Yoko Ono.",
+   [
+    [
+     "text",
+     "Fato *3*: horas antes."
+    ],
+    [
+     "text",
+     "Autografou o disco *Double Fantasy*."
+    ],
+    [
+     "text",
+     "Foi ao *estúdio* com a Yoko."
+    ]
+   ]
+  ],
+  [
+   "Quatro: ele chegou ao hospital Roosevelt sem vida, e a morte foi declarada às onze e quinze da noite.",
+   [
+    [
+     "text",
+     "Fato *4*: hospital *Roosevelt*."
+    ],
+    [
+     "text",
+     "Morte às *23h15*."
+    ],
+    [
+     "text",
+     "Chegou *sem vida*."
+    ]
+   ]
+  ],
+  [
+   "Cinco: o mundo soube pela televisão, quando o narrador Howard Cosell anunciou a notícia durante uma partida de futebol americano ao vivo.",
+   [
+    [
+     "text",
+     "Fato *5*: *ao vivo* na TV."
+    ],
+    [
+     "text",
+     "Anunciada em uma *partida*."
+    ],
+    [
+     "text",
+     "O mundo *parou*."
+    ]
+   ]
+  ],
+  [
+   "Seis: seis dias depois, milhões de pessoas fizeram dez minutos de silêncio. Mais de cem mil se reuniram no Central Park.",
+   [
+    [
+     "text",
+     "Fato *6*: *10 minutos* de silêncio."
+    ],
+    [
+     "text",
+     "*Milhões* de pessoas."
+    ],
+    [
+     "text",
+     "*100 mil* no Central Park."
+    ]
+   ]
+  ],
+  [
+   "Sete: até hoje, todo dia oito de dezembro, a Yoko acende uma vela na janela do Dakota. E o assassino já teve a liberdade negada catorze vezes. Salva e manda pra um amigo que ama música! Segue pra saber o que se comemora amanhã! E aquela noite mudou a história porque, às dez e cinquenta,",
+   [
+    [
+     "text",
+     "Fato *7*: toda *8/12*."
+    ],
+    [
+     "text",
+     "Uma *vela* na janela."
+    ],
+    [
+     "text",
+     "*Salva* e manda pro amigo!"
+    ],
+    [
+     "text",
+     "Segue pra saber *o que se comemora amanhã*!"
+    ]
+   ]
+  ]
+ ]
+}

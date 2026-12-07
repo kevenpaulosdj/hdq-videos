@@ -1,0 +1,222 @@
+{
+ "name": "jobim",
+ "theme": "generic",
+ "mkind": "bossa",
+ "face": "sad",
+ "dress": [
+  "panama"
+ ],
+ "label": "MORTE DE TOM JOBIM",
+ "theme_cfg": {
+  "acc": [
+   245,
+   200,
+   110
+  ],
+  "kick": [
+   255,
+   255,
+   255
+  ],
+  "panel": [
+   16,
+   30,
+   44,
+   232
+  ],
+  "border": [
+   245,
+   200,
+   110
+  ],
+  "mascot": [
+   230,
+   190,
+   150
+  ],
+  "accessory": "none",
+  "bpm": 76,
+  "ped": [
+   30,
+   100,
+   140
+  ],
+  "brand": [
+   255,
+   255,
+   255
+  ],
+  "sky_top": [
+   250,
+   170,
+   110
+  ],
+  "sky_bot": [
+   250,
+   225,
+   160
+  ],
+  "stars": false,
+  "hills": [
+   60,
+   130,
+   110
+  ],
+  "ground": [
+   40,
+   110,
+   150
+  ],
+  "cloud": [
+   255,
+   235,
+   210
+  ]
+ },
+ "cards": [
+  [
+   "e o homem que fez o mundo inteiro cantar o Brasil morreu longe de casa! Hoje faz trinta e dois anos da morte de Tom Jobim. São sete fatos, e o último é o mais brasileiro.",
+   [
+    [
+     "hook",
+     "O Brasil *chorou* o Tom!"
+    ],
+    [
+     "kicker",
+     "8 DE DEZEMBRO DE 1994"
+    ],
+    [
+     "kicker",
+     "A MORTE DE"
+    ],
+    [
+     "title",
+     "TOM JOBIM"
+    ]
+   ]
+  ],
+  [
+   "Um: Antônio Carlos Jobim nasceu na Tijuca, no Rio de Janeiro, em vinte e cinco de janeiro de mil novecentos e vinte e sete.",
+   [
+    [
+     "text",
+     "Fato *1*: nasceu na *Tijuca*."
+    ],
+    [
+     "text",
+     "*25/1/1927*."
+    ],
+    [
+     "text",
+     "No *Rio de Janeiro*."
+    ]
+   ]
+  ],
+  [
+   "Dois: ele morreu em Nova York, aos sessenta e sete anos, de parada cardíaca, depois de uma cirurgia de câncer na bexiga.",
+   [
+    [
+     "text",
+     "Fato *2*: morreu em *Nova York*."
+    ],
+    [
+     "text",
+     "Aos *67* anos."
+    ],
+    [
+     "text",
+     "Depois de uma *cirurgia*."
+    ]
+   ]
+  ],
+  [
+   "Três: Garota de Ipanema é uma das músicas mais gravadas da história, com mais de duzentas e quarenta versões.",
+   [
+    [
+     "text",
+     "Fato *3*: *Garota de Ipanema*."
+    ],
+    [
+     "text",
+     "Mais de *240* versões."
+    ],
+    [
+     "text",
+     "Uma das *mais gravadas* do mundo."
+    ]
+   ]
+  ],
+  [
+   "Quatro: em mil novecentos e sessenta e cinco, a gravação com Stan Getz e João Gilberto ganhou o Grammy de gravação do ano. O disco levou também o de álbum do ano.",
+   [
+    [
+     "text",
+     "Fato *4*: *Grammy* de 1965."
+    ],
+    [
+     "text",
+     "*Gravação* do ano."
+    ],
+    [
+     "text",
+     "E *álbum* do ano."
+    ]
+   ]
+  ],
+  [
+   "Cinco: ele também escreveu Águas de Março, uma das músicas mais amadas do Brasil.",
+   [
+    [
+     "text",
+     "Fato *5*: *Águas de Março*."
+    ],
+    [
+     "text",
+     "Obra do *Tom*."
+    ],
+    [
+     "text",
+     "Amada por *todo* o Brasil."
+    ]
+   ]
+  ],
+  [
+   "Seis: foi enterrado no Rio, no cemitério São João Batista, doze dias depois, em vinte de dezembro.",
+   [
+    [
+     "text",
+     "Fato *6*: enterrado no *Rio*."
+    ],
+    [
+     "text",
+     "Cemitério *São João Batista*."
+    ],
+    [
+     "text",
+     "Em *20/12/1994*."
+    ]
+   ]
+  ],
+  [
+   "Sete: o aeroporto do Galeão, no Rio, foi rebatizado com o nome dele em cinco de janeiro de mil novecentos e noventa e nove. Salva e manda pra um amigo que ama bossa nova! Segue pra saber o que se comemora amanhã! E o mundo ouviu o Brasil porque, de um apartamento no Rio,",
+   [
+    [
+     "text",
+     "Fato *7*: o *Galeão*."
+    ],
+    [
+     "text",
+     "Tem o nome do *Tom*."
+    ],
+    [
+     "text",
+     "*Salva* e manda pro amigo!"
+    ],
+    [
+     "text",
+     "Segue pra saber *o que se comemora amanhã*!"
+    ]
+   ]
+  ]
+ ]
+}

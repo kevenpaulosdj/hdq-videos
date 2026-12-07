@@ -34,6 +34,10 @@ def _dress(d, names, t):
         elif nm == 'scarf':
             d.rectangle((10, 66, 66, 73), fill=(200, 50, 60)); d.rectangle((52, 66, 60, 88), fill=(200, 50, 60))
             for i in range(0, 56, 8): d.rectangle((10+i, 68, 13+i, 71), fill=(240, 240, 240))
+        elif nm == 'panama':   # chapeu panama de bossa nova
+            d.rectangle((4, 16, 74, 23), fill=(238, 224, 180)); d.rectangle((18, 4, 62, 16), fill=(245, 232, 190)); d.rectangle((18, 12, 62, 16), fill=(60, 50, 40))
+        elif nm == 'ushanka':  # gorro de pele
+            d.rectangle((8, 8, 70, 20), fill=(110, 85, 65)); d.rectangle((8, 20, 16, 36), fill=(90, 68, 50)); d.rectangle((62, 20, 70, 36), fill=(90, 68, 50)); d.rectangle((30, 4, 48, 8), fill=(130, 100, 78))
         elif nm == 'helmet':
             d.rectangle((12, 8, 72, 18), fill=(240, 190, 40)); d.rectangle((10, 18, 66, 24), fill=(215, 160, 30))
 
@@ -2307,7 +2311,65 @@ def _porto_mascot(cv, d, base, th, t, talking, jump, ci, ctx, md=None):
         d.rectangle((226, G - 40, 246, G - 28), fill=(240, 240, 245)); d.rectangle((226, G - 40, 234, G - 34), fill=(60, 70, 150))
     _std_place(cv, d, base, th, t, talking, jump, ci, ctx, a=4)
 
+# --- 8/12 Lennon: edificio com janelas, vela acesa na janela no fim, notas subindo
+def _dakota_mascot(cv, d, base, th, t, talking, jump, ci, ctx, md=None):
+    bx = 168; by = G - 124
+    d.rectangle((bx, by, bx + 84, G), fill=(70, 56, 52)); d.polygon([(bx - 4, by), (bx + 20, by - 14), (bx + 64, by - 14), (bx + 88, by)], fill=(95, 76, 68))
+    for r in range(4):
+        for c in range(3):
+            wx, wy = bx + 8 + c*26, by + 10 + r*26
+            lit = (r*3 + c*2 + int(t*0.4)) % 5 == 0
+            d.rectangle((wx, wy, wx + 14, wy + 16), fill=(250, 215, 120) if lit else (36, 34, 48))
+    if ci >= 7:
+        wx, wy = bx + 8 + 26, by + 10 + 26*3
+        d.rectangle((wx, wy, wx + 14, wy + 16), fill=(255, 235, 170)); d.rectangle((wx + 5, wy + 8, wx + 9, wy + 16), fill=(245, 245, 245))
+        fl = 1 if int(t*8) % 2 else 0; d.ellipse((wx + 4, wy + 1 - fl, wx + 10, wy + 9), fill=(255, 190, 60))
+    for k in range(4):
+        nx = 100 + k*22 + int(math.sin(t*2 + k)*4); ny = G - 20 - int((t*18 + k*30) % 100)
+        d.ellipse((nx, ny + 4, nx + 6, ny + 9), fill=(240, 240, 250)); d.rectangle((nx + 5, ny - 6, nx + 6, ny + 6), fill=(240, 240, 250))
+    cx, cy = 118, G - 18
+    d.ellipse((cx - 14, cy - 5, cx + 14, cy + 5), outline=(235, 235, 240), width=2)
+    _std_place(cv, d, base, th, t, talking, jump, ci, ctx, a=4)
+
+# --- 8/12 Tom Jobim: Pao de Acucar, mar, palmeira, notas subindo, aviao no fim
+def _bossa_mascot(cv, d, base, th, t, talking, jump, ci, ctx, md=None):
+    d.ellipse((150, G - 96, 214, G - 20), fill=(78, 92, 100)); d.rectangle((150, G - 58, 214, G), fill=(78, 92, 100))
+    d.ellipse((190, G - 70, 246, G - 20), fill=(96, 110, 118)); d.rectangle((190, G - 46, 246, G), fill=(96, 110, 118))
+    d.rectangle((226, G - 86, 228, G - 60), fill=(60, 60, 70)); d.rectangle((222, G - 88, 232, G - 84), fill=(200, 60, 60))
+    d.rectangle((82, G - 70, 86, G), fill=(110, 80, 50))
+    for k, (dx, dy) in enumerate(((-14, -4), (-8, -12), (4, -12), (12, -4), (0, -6))):
+        d.line([(84, G - 70), (84 + dx*2, G - 70 + dy*2)], fill=(50, 150, 70), width=4)
+    d.rectangle((70, G - 24, 270, G), fill=(40, 110, 170))
+    for k in range(8):
+        wx = 74 + k*26 + int((t*10 + k*7) % 12); d.rectangle((wx, G - 18 + (k % 2)*8, wx + 10, G - 16 + (k % 2)*8), fill=(110, 170, 220))
+    for k in range(4):
+        nx = 100 + k*34 + int(math.sin(t*2 + k)*4); ny = G - 30 - int((t*18 + k*28) % 90)
+        d.ellipse((nx, ny + 4, nx + 6, ny + 9), fill=(250, 240, 200)); d.rectangle((nx + 5, ny - 6, nx + 6, ny + 6), fill=(250, 240, 200))
+    if ci >= 7:
+        ax = 280 - int((t*40) % 330); ay = G - 124
+        d.rectangle((ax, ay, ax + 26, ay + 6), fill=(240, 240, 245)); d.polygon([(ax + 4, ay), (ax + 12, ay - 10), (ax + 16, ay - 10), (ax + 14, ay)], fill=(200, 205, 215)); d.rectangle((ax + 20, ay - 6, ax + 22, ay), fill=(60, 120, 190))
+    _std_place(cv, d, base, th, t, talking, jump, ci, ctx, a=4)
+
+# --- 8/12 URSS: 15 blocos que se afastam a cada fato; bandeira baixada no fim
+def _uniao_mascot(cv, d, base, th, t, talking, jump, ci, ctx, md=None):
+    sp = min(1.0, max(0, ci - 1)/6.0)
+    ox, oy = 96, G - 124
+    for r in range(3):
+        for c in range(5):
+            dx = int((c - 2)*sp*10 + math.sin(t*2 + r*5 + c)*sp*2); dy = int((r - 1)*sp*8)
+            x = ox + c*30 + dx; y = oy + r*15 + dy
+            d.rectangle((x, y, x + 26, y + 11), fill=(190 - r*10, 40 + c*4, 44), outline=(90, 20, 24))
+    if ci >= 7:
+        d.rectangle((240, G - 70, 242, G), fill=(210, 210, 220))
+        fy = G - 22; d.rectangle((222, fy, 240, fy + 12), fill=(200, 40, 44)); d.rectangle((226, fy + 3, 230, fy + 7), fill=(245, 205, 60))
+    else:
+        d.rectangle((240, G - 70, 242, G), fill=(210, 210, 220)); d.rectangle((222, G - 70, 240, G - 58), fill=(200, 40, 44)); d.rectangle((226, G - 67, 230, G - 63), fill=(245, 205, 60))
+    _std_place(cv, d, base, th, t, talking, jump, ci, ctx, a=4)
+
 KINDS.update({
+ 'dakota': (wrap(_dakota_mascot), _mk(('JOHN LENNON', '1980'), 'chime', 72)),
+ 'bossa': (wrap(_bossa_mascot), _mk(('TOM JOBIM', '1994'), 'chime', 76)),
+ 'uniao': (wrap(_uniao_mascot), _mk(('URSS', '1991'), 'ding', 80)),
  'porto': (wrap(_porto_mascot), _mk(('PEARL HARBOR', '1941'), 'chime', 72)),
  'queda': (wrap(_queda_mascot), _mk(('SANTOS', '111 ANOS'), 'whistle', 84)),
  'anim': (wrap(_anim_mascot), _mk(('DISNEY', '125 ANOS'), 'chime', 100)),
