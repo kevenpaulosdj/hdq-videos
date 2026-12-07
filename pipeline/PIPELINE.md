@@ -7,6 +7,6 @@ Scripts de referência (copie para uma pasta de trabalho, ex. /home/claude/dNN, 
 5. QA de quadros, copiar para videos/AAAA-MM-DD/ e motor/specs/, commit e push.
 Regras: tudo em LISTA; gancho chocante; fim em loop (narração de abertura começa no meio da frase; último card = CTA + 1ª metade dessa frase); sem rostos reais (só mascote e objetos); fatos confirmados em 2 fontes; sem ordinais.
 Novos tipos de mascote: motor/mascot2.py (KINDS.update) e sons em motor/sound.py.
-Legenda: gancho + "Salva e manda pra um amigo…! Segue pra saber o que se comemora amanhã." + "Busca: <palavras>." + "Vídeo feito com IA." + hashtags.
-Buffer: org 6afa219be98b15041079c510; IG 6afa3dffece6dfde5fda764c (reel, shouldShareToFeed, isAiGenerated), TikTok 6afa21d0ece6dfde5fd8c128 (isAiGenerated), YouTube 6afa22cdece6dfde5fd8cbab (short, categoryId 22, public, madeForKids false, isAiGenerated). customScheduled + dueAt em -03:00. Limite 10 agendados por canal; ~1 YouTube/24 h.
+Legenda: gancho + "Salva e manda pra um amigo…! Segue pra saber o que se comemora amanhã." + hashtags. NÃO incluir linha "Busca:" nem "Vídeo feito com IA" e NÃO marcar isAiGenerated (pedido do dono do canal).
+Buffer: org 6afa219be98b15041079c510; IG 6afa3dffece6dfde5fda764c (reel, shouldShareToFeed, isAiGenerated false), TikTok 6afa21d0ece6dfde5fd8c128 (isAiGenerated false), YouTube 6afa22cdece6dfde5fd8cbab (short, categoryId 22, public, madeForKids false, isAiGenerated false). customScheduled + dueAt em -03:00. Limite 10 agendados por canal; ~1 YouTube/24 h.
 URL da mídia: https://raw.githubusercontent.com/kevenpaulosdj/hdq-videos/<commit>/videos/<data>/<arquivo>.mp4
