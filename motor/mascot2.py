@@ -2279,7 +2279,36 @@ def _queda_mascot(cv, d, base, th, t, talking, jump, ci, ctx, md=None):
     d.ellipse((bxp, byp, bxp + 12, byp + 12), fill=(250, 250, 250), outline=(30, 30, 40))
     _std_place(cv, d, base, th, t, talking, jump, ci, ctx, a=4)
 
+# --- 7/12 Pearl Harbor: porto ao amanhecer, navios cinza, avioes cruzando, fumaca depois, bandeira a meio-mastro no fim
+def _porto_mascot(cv, d, base, th, t, talking, jump, ci, ctx, md=None):
+    wy = G - 30
+    d.rectangle((70, wy, 270, G), fill=(30, 70, 120))
+    for k in range(7):
+        wx = 74 + k*28 + int((t*10 + k*9) % 14)
+        d.rectangle((wx, wy + 8 + (k % 2)*8, wx + 10, wy + 10 + (k % 2)*8), fill=(70, 120, 170))
+    for sx, sh in ((84, 0), (168, 1)):
+        d.rectangle((sx, wy - 12, sx + 72, wy), fill=(110, 118, 132))
+        d.polygon([(sx - 8, wy - 12), (sx, wy), (sx, wy - 12)], fill=(110, 118, 132))
+        d.rectangle((sx + 16, wy - 26, sx + 44, wy - 12), fill=(130, 138, 152)); d.rectangle((sx + 28, wy - 40 - sh*4, sx + 34, wy - 26), fill=(95, 100, 115))
+        d.rectangle((sx + 52, wy - 22, sx + 60, wy - 12), fill=(95, 100, 115))
+        for gk in range(2): d.rectangle((sx + 6 + gk*50, wy - 18, sx + 14 + gk*50, wy - 15), fill=(60, 64, 76))
+        if ci >= 3:
+            for pk in range(4):
+                px = sx + 36 + int(math.sin(t*1.3 + pk + sx)*5); py = wy - 44 - int((t*16 + pk*18) % 70)
+                r = 4 + pk; g0 = 90 - pk*8
+                d.ellipse((px - r, py - r, px + r, py + r), fill=(g0, g0, g0 + 6))
+    if 2 <= ci <= 6:
+        for pk in range(3):
+            ax = 280 - int(((t*46 + pk*95) % 360)); ay = G - 128 + pk*10
+            d.polygon([(ax, ay), (ax + 14, ay - 3), (ax + 20, ay), (ax + 14, ay + 3)], fill=(60, 62, 70))
+            d.rectangle((ax + 4, ay - 8, ax + 7, ay + 8), fill=(70, 72, 80)); d.rectangle((ax + 18, ay - 4, ax + 20, ay + 4), fill=(70, 72, 80))
+    if ci >= 7:
+        d.rectangle((246, G - 112, 248, wy), fill=(200, 200, 210))
+        d.rectangle((226, G - 40, 246, G - 28), fill=(240, 240, 245)); d.rectangle((226, G - 40, 234, G - 34), fill=(60, 70, 150))
+    _std_place(cv, d, base, th, t, talking, jump, ci, ctx, a=4)
+
 KINDS.update({
+ 'porto': (wrap(_porto_mascot), _mk(('PEARL HARBOR', '1941'), 'chime', 72)),
  'queda': (wrap(_queda_mascot), _mk(('SANTOS', '111 ANOS'), 'whistle', 84)),
  'anim': (wrap(_anim_mascot), _mk(('DISNEY', '125 ANOS'), 'chime', 100)),
  'esperanca': (wrap(_esp_mascot), _mk(('MANDELA', '27 ANOS'), 'chime', 72)),

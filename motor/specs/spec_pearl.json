@@ -1,0 +1,222 @@
+{
+ "name": "pearl",
+ "theme": "generic",
+ "mkind": "porto",
+ "face": "sad",
+ "dress": [
+  "helmet"
+ ],
+ "label": "ATAQUE A PEARL HARBOR",
+ "theme_cfg": {
+  "acc": [
+   240,
+   190,
+   110
+  ],
+  "kick": [
+   255,
+   255,
+   255
+  ],
+  "panel": [
+   14,
+   16,
+   28,
+   232
+  ],
+  "border": [
+   240,
+   190,
+   110
+  ],
+  "mascot": [
+   230,
+   190,
+   150
+  ],
+  "accessory": "none",
+  "bpm": 72,
+  "ped": [
+   20,
+   65,
+   110
+  ],
+  "brand": [
+   255,
+   255,
+   255
+  ],
+  "sky_top": [
+   35,
+   45,
+   100
+  ],
+  "sky_bot": [
+   245,
+   150,
+   100
+  ],
+  "stars": false,
+  "hills": [
+   40,
+   55,
+   110
+  ],
+  "ground": [
+   30,
+   75,
+   120
+  ],
+  "cloud": [
+   250,
+   200,
+   190
+  ]
+ },
+ "cards": [
+  [
+   "o Japão atingiu a frota americana e matou mais de dois mil e quatrocentos americanos! Hoje faz oitenta e cinco anos do ataque a Pearl Harbor. São sete fatos, e o último explica tudo o que veio depois.",
+   [
+    [
+     "hook",
+     "*2.400 mortos* em 2 horas!"
+    ],
+    [
+     "kicker",
+     "7 DE DEZEMBRO DE 1941"
+    ],
+    [
+     "kicker",
+     "O ATAQUE A"
+    ],
+    [
+     "title",
+     "PEARL HARBOR"
+    ]
+   ]
+  ],
+  [
+   "Um: foi numa manhã de domingo, sete de dezembro de mil novecentos e quarenta e um, por volta das oito horas, no Havaí. Era um ataque surpresa.",
+   [
+    [
+     "text",
+     "Fato *1*: manhã de *domingo*."
+    ],
+    [
+     "text",
+     "*7/12/1941*, no Havaí."
+    ],
+    [
+     "text",
+     "Um ataque *surpresa*."
+    ]
+   ]
+  ],
+  [
+   "Dois: foram trezentos e cinquenta e três aviões japoneses, que decolaram de seis porta-aviões, em duas ondas de ataque.",
+   [
+    [
+     "text",
+     "Fato *2*: *353* aviões."
+    ],
+    [
+     "text",
+     "Vindos de *6* porta-aviões."
+    ],
+    [
+     "text",
+     "Em *2 ondas*."
+    ]
+   ]
+  ],
+  [
+   "Três: todos os oito encouraçados americanos no porto foram atingidos, e quatro afundaram. Tudo em cerca de uma hora e meia.",
+   [
+    [
+     "text",
+     "Fato *3*: *8* encouraçados atingidos."
+    ],
+    [
+     "text",
+     "*4* afundaram."
+    ],
+    [
+     "text",
+     "Tudo em *90 minutos*."
+    ]
+   ]
+  ],
+  [
+   "Quatro: só o encouraçado Arizona perdeu mil cento e setenta e sete homens, quase metade de todas as mortes do dia. Até hoje ele está no fundo da baía, como memorial.",
+   [
+    [
+     "text",
+     "Fato *4*: o *Arizona*."
+    ],
+    [
+     "text",
+     "*1.177* homens mortos."
+    ],
+    [
+     "text",
+     "Hoje é um *memorial*."
+    ]
+   ]
+  ],
+  [
+   "Cinco: no chão, cento e oitenta e oito aviões americanos foram destruídos, de quatrocentos e dois que estavam no Havaí.",
+   [
+    [
+     "text",
+     "Fato *5*: no chão."
+    ],
+    [
+     "text",
+     "*188* aviões destruídos."
+    ],
+    [
+     "text",
+     "De *402* no Havaí."
+    ]
+   ]
+  ],
+  [
+   "Seis: os três porta-aviões americanos estavam no mar e escaparam. E o Japão perdeu só vinte e nove aviões.",
+   [
+    [
+     "text",
+     "Fato *6*: *3* porta-aviões escaparam."
+    ],
+    [
+     "text",
+     "Estavam no *mar*."
+    ],
+    [
+     "text",
+     "O Japão perdeu só *29* aviões."
+    ]
+   ]
+  ],
+  [
+   "Sete: no dia seguinte, Roosevelt discursou no Congresso, e os Estados Unidos declararam guerra ao Japão, entrando na Segunda Guerra Mundial. O Congresso agiu em menos de uma hora. Salva e manda pra um amigo que ama história! Segue pra saber o que se comemora amanhã! E tudo mudou porque, em menos de duas horas,",
+   [
+    [
+     "text",
+     "Fato *7*: *8/12/1941*."
+    ],
+    [
+     "text",
+     "EUA entram na *guerra*."
+    ],
+    [
+     "text",
+     "*Salva* e manda pro amigo!"
+    ],
+    [
+     "text",
+     "Segue pra saber *o que se comemora amanhã*!"
+    ]
+   ]
+  ]
+ ]
+}
