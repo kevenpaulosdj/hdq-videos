@@ -1,0 +1,220 @@
+{
+ "name": "palhaco",
+ "theme": "generic",
+ "mkind": "palhaco",
+ "face": "happy",
+ "dress": [],
+ "label": "DIA DO PALHAÇO",
+ "theme_cfg": {
+  "acc": [
+   240,
+   200,
+   60
+  ],
+  "kick": [
+   255,
+   255,
+   255
+  ],
+  "panel": [
+   40,
+   20,
+   24,
+   232
+  ],
+  "border": [
+   240,
+   200,
+   60
+  ],
+  "mascot": [
+   230,
+   190,
+   150
+  ],
+  "accessory": "none",
+  "bpm": 108,
+  "ped": [
+   130,
+   40,
+   50
+  ],
+  "brand": [
+   255,
+   255,
+   255
+  ],
+  "sky_top": [
+   200,
+   70,
+   80
+  ],
+  "sky_bot": [
+   250,
+   200,
+   120
+  ],
+  "stars": false,
+  "hills": [
+   170,
+   60,
+   70
+  ],
+  "ground": [
+   140,
+   50,
+   60
+  ],
+  "cloud": [
+   255,
+   230,
+   200
+  ]
+ },
+ "cards": [
+  [
+   "um palhaço virou símbolo da arte moderna brasileira, e hoje é o dia dos palhaços! São sete fatos sobre o Dia do Palhaço, e o último é o mais inesperado.",
+   [
+    [
+     "hook",
+     "Um palhaço virou *símbolo da arte*!"
+    ],
+    [
+     "kicker",
+     "10 DE DEZEMBRO"
+    ],
+    [
+     "kicker",
+     "HOJE É O"
+    ],
+    [
+     "title",
+     "DIA DO PALHAÇO"
+    ]
+   ]
+  ],
+  [
+   "Um: o Dia do Palhaço é comemorado em dez de dezembro e entrou no calendário oficial do Brasil pela Lei treze mil quinhentos e sessenta e um, de dois mil e dezessete.",
+   [
+    [
+     "text",
+     "Fato *1*: *10 de dezembro*."
+    ],
+    [
+     "text",
+     "Lei *13.561*."
+    ],
+    [
+     "text",
+     "Oficial desde *2017*."
+    ]
+   ]
+  ],
+  [
+   "Dois: antes disso, a data já era comemorada desde mil novecentos e oitenta e um, por iniciativa de uma empresa de eventos de São Paulo.",
+   [
+    [
+     "text",
+     "Fato *2*: festejado desde *1981*."
+    ],
+    [
+     "text",
+     "Ideia de uma *empresa*."
+    ],
+    [
+     "text",
+     "De *São Paulo*."
+    ]
+   ]
+  ],
+  [
+   "Três: o palhaço que conhecemos nasceu da mistura entre o bobo da corte, os atores da commedia dell'arte e o circo.",
+   [
+    [
+     "text",
+     "Fato *3*: veio do *bobo da corte*."
+    ],
+    [
+     "text",
+     "Da *commedia dell'arte*."
+    ],
+    [
+     "text",
+     "E do *circo*."
+    ]
+   ]
+  ],
+  [
+   "Quatro: o palhaço brasileiro mais famoso, Piolin, nasceu dentro de um circo em Ribeirão Preto, em mil oitocentos e noventa e sete.",
+   [
+    [
+     "text",
+     "Fato *4*: *Piolin*, o mais famoso."
+    ],
+    [
+     "text",
+     "Nasceu *dentro* de um circo."
+    ],
+    [
+     "text",
+     "*Ribeirão Preto*, 1897."
+    ]
+   ]
+  ],
+  [
+   "Cinco: os pais dele eram palhaços, e Piolin também era malabarista, contorcionista, mímico e músico.",
+   [
+    [
+     "text",
+     "Fato *5*: pais *palhaços*."
+    ],
+    [
+     "text",
+     "Também *malabarista*."
+    ],
+    [
+     "text",
+     "Mímico e *músico*."
+    ]
+   ]
+  ],
+  [
+   "Seis: na Semana de Arte Moderna de mil novecentos e vinte e dois, ele foi homenageado como um artista genuinamente brasileiro.",
+   [
+    [
+     "text",
+     "Fato *6*: *Semana de 22*."
+    ],
+    [
+     "text",
+     "Homenagem a *Piolin*."
+    ],
+    [
+     "text",
+     "Artista *genuinamente* brasileiro."
+    ]
+   ]
+  ],
+  [
+   "Sete: em mil novecentos e vinte e nove, trinta e dois artistas modernistas fizeram um banquete em homenagem a ele. Salva e manda pra um amigo palhaço! Segue pra saber o que se comemora amanhã! E o circo brasileiro nunca perdeu a graça porque",
+   [
+    [
+     "text",
+     "Fato *7*: banquete em *1929*."
+    ],
+    [
+     "text",
+     "*32* artistas modernistas."
+    ],
+    [
+     "text",
+     "*Salva* e manda pro amigo!"
+    ],
+    [
+     "text",
+     "Segue pra saber *o que se comemora amanhã*!"
+    ]
+   ]
+  ]
+ ]
+}

@@ -1,0 +1,220 @@
+{
+ "name": "cassia",
+ "theme": "generic",
+ "mkind": "cassia",
+ "face": "happy",
+ "dress": [],
+ "label": "CÁSSIA ELLER FARIA 64 ANOS",
+ "theme_cfg": {
+  "acc": [
+   240,
+   120,
+   160
+  ],
+  "kick": [
+   255,
+   255,
+   255
+  ],
+  "panel": [
+   30,
+   18,
+   36,
+   232
+  ],
+  "border": [
+   240,
+   120,
+   160
+  ],
+  "mascot": [
+   230,
+   190,
+   150
+  ],
+  "accessory": "none",
+  "bpm": 100,
+  "ped": [
+   40,
+   20,
+   50
+  ],
+  "brand": [
+   255,
+   255,
+   255
+  ],
+  "sky_top": [
+   50,
+   26,
+   70
+  ],
+  "sky_bot": [
+   200,
+   90,
+   120
+  ],
+  "stars": true,
+  "hills": [
+   80,
+   40,
+   90
+  ],
+  "ground": [
+   50,
+   30,
+   60
+  ],
+  "cloud": [
+   230,
+   170,
+   200
+  ]
+ },
+ "cards": [
+  [
+   "ela cantou para quase duzentas mil pessoas no Rock in Rio e morreu menos de um ano depois! Hoje Cássia Eller faria sessenta e quatro anos. São sete fatos, e o último é o mais triste.",
+   [
+    [
+     "hook",
+     "Cantou para *200 mil* e morreu em menos de um ano!"
+    ],
+    [
+     "kicker",
+     "10 DE DEZEMBRO DE 1962"
+    ],
+    [
+     "kicker",
+     "NASCIA"
+    ],
+    [
+     "title",
+     "CÁSSIA ELLER"
+    ]
+   ]
+  ],
+  [
+   "Um: ela nasceu no Rio de Janeiro, em dez de dezembro de mil novecentos e sessenta e dois, e recebeu o nome em homenagem a Santa Rita de Cássia.",
+   [
+    [
+     "text",
+     "Fato *1*: nasceu no *Rio*."
+    ],
+    [
+     "text",
+     "*10/12/1962*."
+    ],
+    [
+     "text",
+     "Nome de *Santa Rita*."
+    ]
+   ]
+  ],
+  [
+   "Dois: era a mais velha de cinco irmãos e, segundo a família, vivia assustando os mais novos.",
+   [
+    [
+     "text",
+     "Fato *2*: a *mais velha*."
+    ],
+    [
+     "text",
+     "De *cinco* irmãos."
+    ],
+    [
+     "text",
+     "Adorava *assustar* todo mundo."
+    ]
+   ]
+  ],
+  [
+   "Três: passou boa parte da adolescência em Brasília. Em mil novecentos e noventa voltou ao Rio, e a carreira finalmente decolou.",
+   [
+    [
+     "text",
+     "Fato *3*: adolescência em *Brasília*."
+    ],
+    [
+     "text",
+     "Voltou ao Rio em *1990*."
+    ],
+    [
+     "text",
+     "A carreira *decolou*."
+    ]
+   ]
+  ],
+  [
+   "Quatro: o filho, Chicão, com quatro anos, disse que ela gritava demais. Ela passou a cantar de forma mais calma.",
+   [
+    [
+     "text",
+     "Fato *4*: o filho *Chicão*."
+    ],
+    [
+     "text",
+     "Disse que ela *gritava*."
+    ],
+    [
+     "text",
+     "Ela cantou *mais calma*."
+    ]
+   ]
+  ],
+  [
+   "Cinco: em treze de janeiro de dois mil e um, ela se apresentou no Rock in Rio para quase duzentas mil pessoas.",
+   [
+    [
+     "text",
+     "Fato *5*: *Rock in Rio*, 2001."
+    ],
+    [
+     "text",
+     "*13 de janeiro*."
+    ],
+    [
+     "text",
+     "Quase *200 mil* pessoas."
+    ]
+   ]
+  ],
+  [
+   "Seis: o Acústico MTV, de dois mil e um, vendeu mais de um milhão de cópias e virou o maior sucesso dela.",
+   [
+    [
+     "text",
+     "Fato *6*: *Acústico MTV*."
+    ],
+    [
+     "text",
+     "Mais de *1 milhão*."
+    ],
+    [
+     "text",
+     "O *maior* sucesso."
+    ]
+   ]
+  ],
+  [
+   "Sete: entre maio e dezembro daquele ano, ela fez noventa e cinco shows. Morreu em vinte e nove de dezembro, aos trinta e nove anos. Salva e manda pra um amigo que ama rock! Segue pra saber o que se comemora amanhã! E o rock brasileiro perdeu uma voz inesquecível porque",
+   [
+    [
+     "text",
+     "Fato *7*: *95 shows* em 2001."
+    ],
+    [
+     "text",
+     "Morreu aos *39* anos."
+    ],
+    [
+     "text",
+     "*Salva* e manda pro amigo!"
+    ],
+    [
+     "text",
+     "Segue pra saber *o que se comemora amanhã*!"
+    ]
+   ]
+  ]
+ ]
+}

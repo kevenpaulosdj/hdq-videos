@@ -2414,3 +2414,47 @@ KINDS.update({
  'clarice': (wrap(_clarice_mascot), _mk(('CLARICE LISPECTOR', '1977'), 'chime', 72)),
  'semaforo': (wrap(_semaforo_mascot), _mk(('1o SEMAFORO', '1868'), 'ding', 92)),
 })
+
+# --- 10/12 Nobel: medalhas e brilhos
+def _nobel_mascot(cv, d, base, th, t, talking, jump, ci, ctx, md=None):
+    for k in range(min(5, max(1, ci))):
+        mx = 150 + k*34; my = G - 30 - int(abs(math.sin(t*2 + k))*6)
+        d.ellipse((mx, my, mx + 26, my + 26), fill=(240, 200, 80), outline=(150, 110, 30), width=2)
+        d.ellipse((mx + 7, my + 7, mx + 19, my + 19), outline=(190, 140, 40), width=2)
+        d.rectangle((mx + 10, my - 12, mx + 16, my), fill=(60, 90, 160))
+    for k in range(4):
+        sx = 110 + k*45 + int(math.sin(t*3 + k)*6); sy = G - 150 - (k % 2)*20 + int(math.sin(t*4 + k*2)*4)
+        d.polygon([(sx, sy - 7), (sx + 2, sy - 2), (sx + 7, sy), (sx + 2, sy + 2), (sx, sy + 7), (sx - 2, sy + 2), (sx - 7, sy), (sx - 2, sy - 2)], fill=(255, 235, 140))
+    if ci == 6:
+        r = 8 + int((t*20) % 14); d.ellipse((230 - r, G - 60 - r, 230 + r, G - 60 + r), outline=(255, 120, 60), width=3)
+    _std_place(cv, d, base, th, t, talking, jump, ci, ctx, a=4)
+
+# --- 10/12 Cassia Eller: microfone, guitarra, luzes de palco
+def _cassia_mascot(cv, d, base, th, t, talking, jump, ci, ctx, md=None):
+    for k in range(4):
+        lx = 90 + k*70; on = (int(t*3) + k) % 2
+        d.polygon([(lx, 0), (lx + 20, 0), (lx + 50 + on*20, G), (lx - 30 - on*20, G)], fill=(70, 50, 90) if on else (50, 36, 70))
+    d.rectangle((236, G - 90, 240, G), fill=(60, 60, 70)); d.ellipse((230, G - 108, 246, G - 90), fill=(140, 140, 150), outline=(40, 40, 50), width=2)
+    d.rectangle((150, G - 40, 190, G - 14), fill=(190, 60, 50), outline=(70, 20, 20), width=2)
+    d.rectangle((190, G - 30, 228, G - 24), fill=(120, 80, 50)); d.ellipse((165, G - 32, 175, G - 22), fill=(30, 30, 30))
+    for k in range(3):
+        nx = 120 + k*50; ny = G - 140 - int((t*30 + k*40) % 60)
+        d.ellipse((nx, ny, nx + 9, ny + 7), fill=(255, 220, 120)); d.line([(nx + 8, ny + 3), (nx + 8, ny - 12)], fill=(255, 220, 120), width=2)
+    _std_place(cv, d, base, th, t, talking, jump, ci, ctx, a=4)
+
+# --- 10/12 Dia do Palhaco: baloes, nariz vermelho, chapeu de circo
+def _palhaco_mascot(cv, d, base, th, t, talking, jump, ci, ctx, md=None):
+    cols = [(230, 60, 60), (70, 140, 230), (240, 200, 60), (80, 200, 110)]
+    for k in range(4):
+        bx = 120 + k*34; by = G - 150 - int(math.sin(t*1.5 + k)*10)
+        d.line([(bx, by + 18), (210 + k*6, G - 20)], fill=(220, 220, 220))
+        d.ellipse((bx - 11, by - 14, bx + 11, by + 18), fill=cols[k], outline=(40, 30, 30), width=2)
+    d.polygon([(140, G), (200, G - 70), (260, G)], fill=(210, 50, 60)); d.polygon([(200, G - 70), (230, G), (260, G)], fill=(240, 240, 240))
+    d.rectangle((196, G - 86, 204, G - 70), fill=(240, 200, 60))
+    _std_place(cv, d, base, th, t, talking, jump, ci, ctx, a=4)
+
+KINDS.update({
+ 'nobel': (wrap(_nobel_mascot), _mk(('1o NOBEL', '1901'), 'chime', 84)),
+ 'cassia': (wrap(_cassia_mascot), _mk(('CASSIA ELLER', '1962'), 'ding', 100)),
+ 'palhaco': (wrap(_palhaco_mascot), _mk(('DIA DO PALHACO', '10/12'), 'ding', 108)),
+})

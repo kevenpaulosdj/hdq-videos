@@ -1,0 +1,220 @@
+{
+ "name": "nobel",
+ "theme": "generic",
+ "mkind": "nobel",
+ "face": "happy",
+ "dress": [],
+ "label": "O PRIMEIRO NOBEL",
+ "theme_cfg": {
+  "acc": [
+   245,
+   200,
+   90
+  ],
+  "kick": [
+   255,
+   255,
+   255
+  ],
+  "panel": [
+   24,
+   26,
+   44,
+   232
+  ],
+  "border": [
+   245,
+   200,
+   90
+  ],
+  "mascot": [
+   230,
+   190,
+   150
+  ],
+  "accessory": "none",
+  "bpm": 84,
+  "ped": [
+   40,
+   42,
+   74
+  ],
+  "brand": [
+   255,
+   255,
+   255
+  ],
+  "sky_top": [
+   40,
+   50,
+   90
+  ],
+  "sky_bot": [
+   150,
+   140,
+   170
+  ],
+  "stars": true,
+  "hills": [
+   70,
+   70,
+   110
+  ],
+  "ground": [
+   50,
+   52,
+   84
+  ],
+  "cloud": [
+   220,
+   215,
+   235
+  ]
+ },
+ "cards": [
+  [
+   "o prêmio mais famoso do mundo foi entregue pela primeira vez no mesmo dia em que seu criador morreu, cinco anos antes! Hoje faz cento e vinte e cinco anos do primeiro Nobel. São sete fatos, e o último é o mais curioso.",
+   [
+    [
+     "hook",
+     "O prêmio saiu *no dia da morte* dele!"
+    ],
+    [
+     "kicker",
+     "10 DE DEZEMBRO DE 1901"
+    ],
+    [
+     "kicker",
+     "O PRIMEIRO"
+    ],
+    [
+     "title",
+     "PRÊMIO NOBEL"
+    ]
+   ]
+  ],
+  [
+   "Um: Alfred Nobel morreu em dez de dezembro de mil oitocentos e noventa e seis, na Itália. O testamento deixou a maior parte da fortuna para criar os prêmios.",
+   [
+    [
+     "text",
+     "Fato *1*: Nobel morreu em *1896*."
+    ],
+    [
+     "text",
+     "Na *Itália*."
+    ],
+    [
+     "text",
+     "Fortuna virou *prêmios*."
+    ]
+   ]
+  ],
+  [
+   "Dois: a família estranhou, e a disputa sobre o testamento durou quatro anos. Só em mil novecentos e um os prêmios saíram do papel.",
+   [
+    [
+     "text",
+     "Fato *2*: *4 anos* de disputa."
+    ],
+    [
+     "text",
+     "Pelo *testamento*."
+    ],
+    [
+     "text",
+     "Só em *1901* saiu."
+    ]
+   ]
+  ],
+  [
+   "Três: foram cinco prêmios: física, química, medicina, literatura e paz. Economia só entrou em mil novecentos e sessenta e oito.",
+   [
+    [
+     "text",
+     "Fato *3*: *5* prêmios."
+    ],
+    [
+     "text",
+     "Física, química, *medicina*."
+    ],
+    [
+     "text",
+     "Literatura e *paz*."
+    ]
+   ]
+  ],
+  [
+   "Quatro: o de física foi para Röntgen, que descobriu os raios X. E o de medicina foi para Behring, pelo soro contra a difteria.",
+   [
+    [
+     "text",
+     "Fato *4*: física: *Röntgen*."
+    ],
+    [
+     "text",
+     "Os *raios X*."
+    ],
+    [
+     "text",
+     "Medicina: *soro* da difteria."
+    ]
+   ]
+  ],
+  [
+   "Cinco: o de literatura foi para o poeta francês Sully Prudhomme. E o da paz foi dividido entre Henry Dunant, fundador da Cruz Vermelha, e Frédéric Passy.",
+   [
+    [
+     "text",
+     "Fato *5*: literatura: *Prudhomme*."
+    ],
+    [
+     "text",
+     "Paz: *Dunant*, da Cruz Vermelha."
+    ],
+    [
+     "text",
+     "E *Frédéric Passy*."
+    ]
+   ]
+  ],
+  [
+   "Seis: os nomes dos premiados foram mantidos em segredo até o dia da cerimônia. O prêmio da paz foi entregue em Christiania, o antigo nome de Oslo.",
+   [
+    [
+     "text",
+     "Fato *6*: nomes *secretos*."
+    ],
+    [
+     "text",
+     "Até o *dia* da cerimônia."
+    ],
+    [
+     "text",
+     "Paz: em *Oslo*."
+    ]
+   ]
+  ],
+  [
+   "Sete: até hoje a cerimônia acontece sempre em dez de dezembro, aniversário da morte de Nobel. Salva e manda pra um amigo curioso! Segue pra saber o que se comemora amanhã! E o mundo passou a olhar para a Suécia todo dezembro porque",
+   [
+    [
+     "text",
+     "Fato *7*: sempre *10/12*."
+    ],
+    [
+     "text",
+     "Dia da *morte* de Nobel."
+    ],
+    [
+     "text",
+     "*Salva* e manda pro amigo!"
+    ],
+    [
+     "text",
+     "Segue pra saber *o que se comemora amanhã*!"
+    ]
+   ]
+  ]
+ ]
+}

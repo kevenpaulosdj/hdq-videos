@@ -56,7 +56,7 @@ CH['anim']=CH['thriller']; CH['esperanca']=CH['memorial']
 CH['queda']=CH['memorial']
 CH['porto']=CH['memorial']
 CH['dakota']=CH['memorial']; CH['bossa']=CH['memorial']; CH['uniao']=CH['apollo']
-CH['clarice']=CH['memorial']; CH['semaforo']=CH['apollo']
+CH['clarice']=CH['memorial']; CH['semaforo']=CH['apollo']; CH['nobel']=CH['apollo']; CH['cassia']=CH['rock']; CH['palhaco']=CH['timbal']
 def build(name, theme, bpm=None):
     tl = json.load(open(f'{WORK}/tl_{name}.json')); TOT = tl['dur']; N = int(SR*TOT)
     M = np.zeros(N); X = np.zeros(N)
