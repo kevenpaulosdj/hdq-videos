@@ -1,0 +1,220 @@
+{
+ "name": "semaforo",
+ "theme": "generic",
+ "mkind": "semaforo",
+ "face": "happy",
+ "dress": [],
+ "label": "O PRIMEIRO SEMÁFORO",
+ "theme_cfg": {
+  "acc": [
+   245,
+   200,
+   90
+  ],
+  "kick": [
+   255,
+   255,
+   255
+  ],
+  "panel": [
+   20,
+   24,
+   34,
+   232
+  ],
+  "border": [
+   245,
+   200,
+   90
+  ],
+  "mascot": [
+   230,
+   190,
+   150
+  ],
+  "accessory": "none",
+  "bpm": 92,
+  "ped": [
+   60,
+   68,
+   76
+  ],
+  "brand": [
+   255,
+   255,
+   255
+  ],
+  "sky_top": [
+   70,
+   80,
+   100
+  ],
+  "sky_bot": [
+   170,
+   180,
+   190
+  ],
+  "stars": false,
+  "hills": [
+   90,
+   100,
+   110
+  ],
+  "ground": [
+   70,
+   78,
+   86
+  ],
+  "cloud": [
+   210,
+   215,
+   225
+  ]
+ },
+ "cards": [
+  [
+   "o primeiro semáforo do mundo funcionava a gás e explodiu poucas semanas depois de instalado! Hoje faz cento e cinquenta e oito anos dessa invenção. São sete fatos, e o último é o mais assustador.",
+   [
+    [
+     "hook",
+     "Explodiu *semanas depois*!"
+    ],
+    [
+     "kicker",
+     "DEZEMBRO DE 1868"
+    ],
+    [
+     "kicker",
+     "O PRIMEIRO"
+    ],
+    [
+     "title",
+     "SEMÁFORO DO MUNDO"
+    ]
+   ]
+  ],
+  [
+   "Um: ele foi instalado em Londres, em dezembro de mil oitocentos e sessenta e oito, no cruzamento de Bridge Street com Great George Street, ao lado do Parlamento.",
+   [
+    [
+     "text",
+     "Fato *1*: *Londres*, 1868."
+    ],
+    [
+     "text",
+     "Ao lado do *Parlamento*."
+    ],
+    [
+     "text",
+     "Um cruzamento *caótico*."
+    ]
+   ]
+  ],
+  [
+   "Dois: a ideia foi de John Peake Knight, um especialista em sinais de ferrovia. Ele copiou o sistema dos trens para as ruas.",
+   [
+    [
+     "text",
+     "Fato *2*: ideia de *John Knight*."
+    ],
+    [
+     "text",
+     "Especialista em *ferrovias*."
+    ],
+    [
+     "text",
+     "Copiou o sistema dos *trens*."
+    ]
+   ]
+  ],
+  [
+   "Três: não existiam carros. O sinal servia para organizar carruagens, cavalos e pedestres.",
+   [
+    [
+     "text",
+     "Fato *3*: *nada* de carros."
+    ],
+    [
+     "text",
+     "Só *carruagens* e cavalos."
+    ],
+    [
+     "text",
+     "E os *pedestres*."
+    ]
+   ]
+  ],
+  [
+   "Quatro: o poste tinha cerca de seis metros. De dia, braços mecânicos mandavam parar ou seguir com cuidado. De noite, luzes a gás, vermelha e verde.",
+   [
+    [
+     "text",
+     "Fato *4*: *6 metros* de altura."
+    ],
+    [
+     "text",
+     "De dia: *braços* mecânicos."
+    ],
+    [
+     "text",
+     "De noite: *luz a gás*."
+    ]
+   ]
+  ],
+  [
+   "Cinco: não era automático. Um policial ficava ao lado e mexia nos controles com as próprias mãos.",
+   [
+    [
+     "text",
+     "Fato *5*: *zero* automático."
+    ],
+    [
+     "text",
+     "Um *policial* girava os controles."
+    ],
+    [
+     "text",
+     "Tudo *na mão*."
+    ]
+   ]
+  ],
+  [
+   "Seis: em janeiro de mil oitocentos e sessenta e nove, um vazamento de gás causou uma explosão, e o policial ficou ferido.",
+   [
+    [
+     "text",
+     "Fato *6*: *janeiro de 1869*."
+    ],
+    [
+     "text",
+     "Vazou *gás*."
+    ],
+    [
+     "text",
+     "Explosão e *policial ferido*."
+    ]
+   ]
+  ],
+  [
+   "Sete: o experimento acabou ali, e Londres só voltou a ter semáforos décadas depois, já com eletricidade. Salva e manda pra um amigo que odeia sinal fechado! Segue pra saber o que se comemora amanhã! E o trânsito aprendeu a obedecer porque",
+   [
+    [
+     "text",
+     "Fato *7*: o *fim* do teste."
+    ],
+    [
+     "text",
+     "Só voltou *décadas* depois."
+    ],
+    [
+     "text",
+     "*Salva* e manda pro amigo!"
+    ],
+    [
+     "text",
+     "Segue pra saber *o que se comemora amanhã*!"
+    ]
+   ]
+  ]
+ ]
+}

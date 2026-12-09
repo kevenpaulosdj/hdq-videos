@@ -1,0 +1,222 @@
+{
+ "name": "clarice",
+ "theme": "generic",
+ "mkind": "clarice",
+ "face": "sad",
+ "dress": [
+  "scarf"
+ ],
+ "label": "MORTE DE CLARICE LISPECTOR",
+ "theme_cfg": {
+  "acc": [
+   225,
+   190,
+   120
+  ],
+  "kick": [
+   255,
+   255,
+   255
+  ],
+  "panel": [
+   34,
+   22,
+   36,
+   232
+  ],
+  "border": [
+   225,
+   190,
+   120
+  ],
+  "mascot": [
+   230,
+   190,
+   150
+  ],
+  "accessory": "none",
+  "bpm": 72,
+  "ped": [
+   50,
+   34,
+   60
+  ],
+  "brand": [
+   255,
+   255,
+   255
+  ],
+  "sky_top": [
+   70,
+   50,
+   90
+  ],
+  "sky_bot": [
+   210,
+   150,
+   130
+  ],
+  "stars": true,
+  "hills": [
+   90,
+   60,
+   90
+  ],
+  "ground": [
+   60,
+   44,
+   70
+  ],
+  "cloud": [
+   245,
+   215,
+   200
+  ]
+ },
+ "cards": [
+  [
+   "uma escritora nascida na Ucrânia morreu um dia antes de completar cinquenta e sete anos! Hoje faz quarenta e nove anos da morte de Clarice Lispector. São sete fatos, e o último é o mais poético.",
+   [
+    [
+     "hook",
+     "Morreu *um dia antes* do aniversário!"
+    ],
+    [
+     "kicker",
+     "9 DE DEZEMBRO DE 1977"
+    ],
+    [
+     "kicker",
+     "A MORTE DE"
+    ],
+    [
+     "title",
+     "CLARICE LISPECTOR"
+    ]
+   ]
+  ],
+  [
+   "Um: ela nasceu na Ucrânia, em dez de dezembro de mil novecentos e vinte, e chegou ao Brasil ainda bebê, com poucos meses de vida. Cresceu em Maceió e no Recife.",
+   [
+    [
+     "text",
+     "Fato *1*: nasceu na *Ucrânia*."
+    ],
+    [
+     "text",
+     "*10/12/1920*."
+    ],
+    [
+     "text",
+     "Chegou ao Brasil *bebê*."
+    ]
+   ]
+  ],
+  [
+   "Dois: o nome de nascimento dela era Chaya Pinkhasovna Lispector. Chaya virou Clarice.",
+   [
+    [
+     "text",
+     "Fato *2*: nasceu *Chaya*."
+    ],
+    [
+     "text",
+     "Virou *Clarice*."
+    ],
+    [
+     "text",
+     "Lispector, de *família judaica*."
+    ]
+   ]
+  ],
+  [
+   "Três: ela estudou direito, mas nunca exerceu a profissão. Trabalhou como jornalista e repórter.",
+   [
+    [
+     "text",
+     "Fato *3*: estudou *direito*."
+    ],
+    [
+     "text",
+     "Nunca *exerceu*."
+    ],
+    [
+     "text",
+     "Foi *jornalista*."
+    ]
+   ]
+  ],
+  [
+   "Quatro: a estreia dela, o livro Perto do Coração Selvagem, foi aclamada pela crítica e a colocou no mapa da literatura brasileira.",
+   [
+    [
+     "text",
+     "Fato *4*: *Perto do Coração Selvagem*."
+    ],
+    [
+     "text",
+     "A *estreia*."
+    ],
+    [
+     "text",
+     "Aclamada pela *crítica*."
+    ]
+   ]
+  ],
+  [
+   "Cinco: ela escreveu com pseudônimos, como Helen Palmer e Teresa Quadros.",
+   [
+    [
+     "text",
+     "Fato *5*: *pseudônimos*."
+    ],
+    [
+     "text",
+     "*Helen Palmer*."
+    ],
+    [
+     "text",
+     "E *Teresa Quadros*."
+    ]
+   ]
+  ],
+  [
+   "Seis: ela morreu às dez e meia da manhã de nove de dezembro de mil novecentos e setenta e sete, no Rio, de câncer, um dia antes de fazer cinquenta e sete anos. O último livro, A Hora da Estrela, tinha saído naquele mesmo ano.",
+   [
+    [
+     "text",
+     "Fato *6*: *10h30* da manhã."
+    ],
+    [
+     "text",
+     "De *câncer*, no Rio."
+    ],
+    [
+     "text",
+     "Último livro: *A Hora da Estrela*."
+    ]
+   ]
+  ],
+  [
+   "Sete: no dia seguinte, quando ela faria cinquenta e sete anos, o Jornal do Brasil publicou na capa do caderno B um poema de Drummond sobre ela. Salva e manda pra um amigo que ama ler! Segue pra saber o que se comemora amanhã! E a literatura brasileira se calou naquela manhã de chuva porque",
+   [
+    [
+     "text",
+     "Fato *7*: *10/12/1977*."
+    ],
+    [
+     "text",
+     "Poema de *Drummond*."
+    ],
+    [
+     "text",
+     "*Salva* e manda pro amigo!"
+    ],
+    [
+     "text",
+     "Segue pra saber *o que se comemora amanhã*!"
+    ]
+   ]
+  ]
+ ]
+}

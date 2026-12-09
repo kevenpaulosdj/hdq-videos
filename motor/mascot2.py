@@ -2375,3 +2375,42 @@ KINDS.update({
  'anim': (wrap(_anim_mascot), _mk(('DISNEY', '125 ANOS'), 'chime', 100)),
  'esperanca': (wrap(_esp_mascot), _mk(('MANDELA', '27 ANOS'), 'chime', 72)),
 })
+
+# --- 9/12 Clarice Lispector: maquina de escrever, pilha de livros, folhas voando; estrela no fim
+def _clarice_mascot(cv, d, base, th, t, talking, jump, ci, ctx, md=None):
+    for k, (w, c) in enumerate(((60, (120, 70, 80)), (50, (70, 90, 120)), (56, (200, 170, 90)))):
+        y = G - 14*(k + 1); d.rectangle((150, y, 150 + w, y + 13), fill=c, outline=(40, 30, 30))
+    d.rectangle((226, G - 36, 262, G - 8), fill=(50, 50, 58)); d.rectangle((230, G - 50, 258, G - 36), fill=(80, 80, 90))
+    d.rectangle((234, G - 62, 254, G - 50), fill=(245, 240, 225))
+    for k in range(3):
+        d.rectangle((232 + k*10, G - 30, 238 + k*10, G - 24), fill=(150, 150, 160))
+    for k in range(4):
+        px = 100 + k*40 + int(math.sin(t*2 + k*2)*8); py = G - 40 - int((t*14 + k*30) % 100)
+        d.rectangle((px, py, px + 10, py + 13), fill=(245, 240, 225), outline=(180, 170, 150))
+        d.line([(px + 2, py + 4), (px + 8, py + 4)], fill=(120, 110, 100)); d.line([(px + 2, py + 8), (px + 7, py + 8)], fill=(120, 110, 100))
+    if ci >= 7:
+        sx, sy = 190, G - 120 + int(math.sin(t*3)*3)
+        d.polygon([(sx, sy - 9), (sx + 3, sy - 3), (sx + 9, sy - 3), (sx + 4, sy + 2), (sx + 6, sy + 9), (sx, sy + 5), (sx - 6, sy + 9), (sx - 4, sy + 2), (sx - 9, sy - 3), (sx - 3, sy - 3)], fill=(255, 225, 110))
+    _std_place(cv, d, base, th, t, talking, jump, ci, ctx, a=4)
+
+# --- 9/12 Primeiro semaforo: poste com bracos, lampada a gas; chama/clarao no fato 6
+def _semaforo_mascot(cv, d, base, th, t, talking, jump, ci, ctx, md=None):
+    px = 224
+    d.rectangle((px, G - 100, px + 6, G), fill=(70, 70, 80)); d.rectangle((px - 6, G - 6, px + 12, G), fill=(55, 55, 65))
+    up = (ci % 2 == 0)
+    d.rectangle((px - 28, G - 96, px, G - 92), fill=(190, 40, 40) if not up else (230, 230, 230))
+    d.rectangle((px + 6, G - 96 + (0 if up else 10), px + 30, G - 92 + (0 if up else 10)), fill=(190, 40, 40) if up else (230, 230, 230))
+    d.rectangle((px - 6, G - 120, px + 12, G - 102), fill=(40, 40, 48), outline=(20, 20, 24))
+    col = (230, 60, 50) if up else (70, 210, 100)
+    d.ellipse((px - 2, G - 116, px + 8, G - 106), fill=col)
+    if ci == 6:
+        r = 8 + int((t*20) % 14); d.ellipse((px + 3 - r, G - 111 - r, px + 3 + r, G - 111 + r), outline=(255, 200, 70), width=3)
+    for k in range(3):
+        cx = 90 + k*34 - int((t*22 + k*40) % 120) + 60; cy = G - 14
+        d.rectangle((cx, cy, cx + 22, cy + 8), fill=(120, 80, 50)); d.ellipse((cx + 1, cy + 6, cx + 8, cy + 13), fill=(40, 30, 30)); d.ellipse((cx + 14, cy + 6, cx + 21, cy + 13), fill=(40, 30, 30))
+    _std_place(cv, d, base, th, t, talking, jump, ci, ctx, a=4)
+
+KINDS.update({
+ 'clarice': (wrap(_clarice_mascot), _mk(('CLARICE LISPECTOR', '1977'), 'chime', 72)),
+ 'semaforo': (wrap(_semaforo_mascot), _mk(('1o SEMAFORO', '1868'), 'ding', 92)),
+})
