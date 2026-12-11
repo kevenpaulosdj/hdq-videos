@@ -59,6 +59,8 @@ def _dress(d, names, t):
             for y in range(30, 56, 8): d.rectangle((4, y, 8, y+3), fill=c); d.rectangle((68, y+4, 72, y+7), fill=c)
         elif nm == 'bowtie':
             d.polygon([(26, 68), (40, 74), (26, 80)], fill=(200, 40, 55)); d.polygon([(54, 68), (40, 74), (54, 80)], fill=(200, 40, 55)); d.rectangle((37, 71, 43, 77), fill=(150, 20, 35))
+        elif nm == 'mustache': # bigode de ladrao classico
+            d.rectangle((26, 55, 50, 59), fill=(30, 22, 20)); d.rectangle((22, 58, 28, 62), fill=(30, 22, 20)); d.rectangle((48, 58, 54, 62), fill=(30, 22, 20))
         elif nm == 'helmet':
             d.rectangle((12, 8, 72, 18), fill=(240, 190, 40)); d.rectangle((10, 18, 66, 24), fill=(215, 160, 30))
 
@@ -2478,4 +2480,38 @@ KINDS.update({
  'nobel': (wrap(_nobel_mascot), _mk(('1o NOBEL', '1901'), 'chime', 84)),
  'cassia': (wrap(_cassia_mascot), _mk(('CASSIA ELLER', '1962'), 'ding', 100)),
  'palhaco': (wrap(_palhaco_mascot), _mk(('DIA DO PALHACO', '10/12'), 'ding', 108)),
+})
+
+
+# --- 11/12 Mona Lisa recuperada: moldura, baú, seda vermelha, piramide do Louvre
+def _mona_mascot(cv, d, base, th, t, talking, jump, ci, ctx, md=None):
+    if ci in (0, 1, 2, 3):   # piramide do Louvre ao fundo
+        d.polygon([(90, G - 30), (150, G - 100), (210, G - 30)], fill=(150, 200, 230), outline=(230, 245, 255))
+        d.line([(150, G - 100), (150, G - 30)], fill=(230, 245, 255), width=2)
+    fx0, fy0 = 160, G - 150
+    d.rectangle((fx0, fy0, fx0 + 80, fy0 + 100), fill=(220, 175, 60), outline=(120, 80, 20), width=3)
+    d.rectangle((fx0 + 7, fy0 + 7, fx0 + 73, fy0 + 93), fill=(225, 215, 190) if ci in (1, 2, 3, 4, 5) else (70, 80, 55))
+    if ci in (1, 2, 3, 4, 5):   # moldura vazia: so os pregos
+        for (nx, ny) in ((fx0 + 12, fy0 + 12), (fx0 + 66, fy0 + 12), (fx0 + 12, fy0 + 86), (fx0 + 66, fy0 + 86)): d.rectangle((nx, ny, nx + 3, ny + 3), fill=(120, 100, 80))
+        q = (fx0 + 34, fy0 + 36); d.rectangle((q[0], q[1], q[0] + 12, q[1] + 4), fill=(190, 60, 60)); d.rectangle((q[0] + 8, q[1] + 4, q[0] + 12, q[1] + 14), fill=(190, 60, 60)); d.rectangle((q[0] + 3, q[1] + 14, q[0] + 7, q[1] + 18), fill=(190, 60, 60)); d.rectangle((q[0] + 3, q[1] + 24, q[0] + 7, q[1] + 28), fill=(190, 60, 60))
+    else:                       # retrato com sorriso
+        d.rectangle((fx0 + 20, fy0 + 20, fx0 + 60, fy0 + 90), fill=(50, 35, 25)); d.ellipse((fx0 + 26, fy0 + 24, fx0 + 54, fy0 + 58), fill=(225, 190, 140))
+        d.rectangle((fx0 + 31, fy0 + 35, fx0 + 34, fy0 + 38), fill=(40, 30, 20)); d.rectangle((fx0 + 46, fy0 + 35, fx0 + 49, fy0 + 38), fill=(40, 30, 20))
+        d.rectangle((fx0 + 33, fy0 + 47, fx0 + 47, fy0 + 49), fill=(150, 60, 50)); d.rectangle((fx0 + 31, fy0 + 45, fx0 + 33, fy0 + 47), fill=(150, 60, 50)); d.rectangle((fx0 + 47, fy0 + 45, fx0 + 49, fy0 + 47), fill=(150, 60, 50))
+        d.rectangle((fx0 + 22, fy0 + 60, fx0 + 58, fy0 + 90), fill=(30, 45, 40))
+    if ci == 4:                 # bau
+        d.rectangle((140, G - 34, 214, G - 6), fill=(120, 75, 40), outline=(60, 35, 15), width=3); d.rectangle((140, G - 34, 214, G - 26), fill=(150, 95, 50)); d.rectangle((172, G - 24, 182, G - 14), fill=(245, 200, 60))
+    if ci == 6:                 # seda vermelha com brilho
+        d.polygon([(136, G - 8), (150, G - 34), (200, G - 34), (216, G - 8)], fill=(200, 40, 55), outline=(120, 20, 35))
+        for k in range(3):
+            sx = 160 + k*22; sy = G - 52 - int(abs(math.sin(t*3 + k))*8)
+            d.polygon([(sx, sy - 6), (sx + 2, sy - 2), (sx + 6, sy), (sx + 2, sy + 2), (sx, sy + 6), (sx - 2, sy + 2), (sx - 6, sy), (sx - 2, sy - 2)], fill=(255, 235, 140))
+    if ci == 7:
+        for k in range(4):
+            sx = 120 + k*45 + int(math.sin(t*3 + k)*6); sy = G - 165 + int(math.sin(t*4 + k*2)*4)
+            d.polygon([(sx, sy - 6), (sx + 2, sy - 2), (sx + 6, sy), (sx + 2, sy + 2), (sx, sy + 6), (sx - 2, sy + 2), (sx - 6, sy), (sx - 2, sy - 2)], fill=(255, 235, 140))
+    _std_place(cv, d, base, th, t, talking, jump, ci, ctx, a=4)
+
+KINDS.update({
+ 'mona': (wrap(_mona_mascot), _mk(('MONA LISA', '1913'), 'chime', 88)),
 })
