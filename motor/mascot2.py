@@ -38,6 +38,27 @@ def _dress(d, names, t):
             d.rectangle((4, 16, 74, 23), fill=(238, 224, 180)); d.rectangle((18, 4, 62, 16), fill=(245, 232, 190)); d.rectangle((18, 12, 62, 16), fill=(60, 50, 40))
         elif nm == 'ushanka':  # gorro de pele
             d.rectangle((8, 8, 70, 20), fill=(110, 85, 65)); d.rectangle((8, 20, 16, 36), fill=(90, 68, 50)); d.rectangle((62, 20, 70, 36), fill=(90, 68, 50)); d.rectangle((30, 4, 48, 8), fill=(130, 100, 78))
+        elif nm == 'clown':    # peruca arco-iris, nariz vermelho, chapeu e gola
+            for (x0,x1) in ((0,12),(64,76)):
+                for k,c in enumerate(((230,60,60),(250,200,40),(60,170,90),(60,120,220))): d.rectangle((x0, 18+k*7, x1, 24+k*7), fill=c)
+            d.polygon([(26, 12), (44, -8), (62, 12)], fill=(240, 200, 40)); d.rectangle((26, 8, 62, 13), fill=(220, 50, 60)); d.rectangle((40, -12, 48, -6), fill=(230, 60, 80))
+            d.rectangle((38, 43, 48, 52), fill=(225, 40, 50)); d.rectangle((40, 44, 43, 47), fill=(255, 150, 150))
+            for i in range(0, 56, 8): d.rectangle((10+i, 70, 17+i, 80), fill=((250, 250, 250) if (i//8) % 2 else (230, 60, 80)))
+        elif nm == 'medal':    # fita azul + medalha dourada
+            d.polygon([(26, 66), (36, 66), (46, 80), (38, 82)], fill=(40, 90, 200)); d.polygon([(50, 66), (60, 66), (48, 82), (40, 80)], fill=(30, 70, 170))
+            d.rectangle((32, 80, 50, 92), fill=(245, 200, 50)); d.rectangle((35, 83, 47, 89), fill=(255, 235, 130)); d.rectangle((32, 80, 50, 82), fill=(215, 165, 30))
+        elif nm == 'rockhair': # cabelo curto escuro espetado + brinco
+            d.polygon([(10, 22), (14, 8), (22, 16), (30, 4), (38, 14), (48, 2), (56, 14), (66, 6), (70, 16), (78, 10), (66, 22)], fill=(40, 30, 30))
+            d.rectangle((10, 20, 66, 25), fill=(40, 30, 30)); d.rectangle((6, 44, 10, 50), fill=(245, 200, 50))
+        elif nm == 'strap':    # alca de guitarra
+            d.polygon([(10, 58), (18, 58), (66, 78), (58, 78)], fill=(120, 60, 30)); d.rectangle((14, 58, 16, 60), fill=(240, 200, 60))
+        elif nm == 'blonde':   # cabelo loiro ondulado
+            c = (235, 200, 110); c2 = (215, 175, 80)
+            d.rectangle((10, 18, 66, 26), fill=c); d.polygon([(10, 22), (22, 8), (78, 8), (66, 22)], fill=c)
+            d.rectangle((6, 22, 14, 56), fill=c2); d.rectangle((62, 22, 70, 56), fill=c2)
+            for y in range(30, 56, 8): d.rectangle((4, y, 8, y+3), fill=c); d.rectangle((68, y+4, 72, y+7), fill=c)
+        elif nm == 'bowtie':
+            d.polygon([(26, 68), (40, 74), (26, 80)], fill=(200, 40, 55)); d.polygon([(54, 68), (40, 74), (54, 80)], fill=(200, 40, 55)); d.rectangle((37, 71, 43, 77), fill=(150, 20, 35))
         elif nm == 'helmet':
             d.rectangle((12, 8, 72, 18), fill=(240, 190, 40)); d.rectangle((10, 18, 66, 24), fill=(215, 160, 30))
 

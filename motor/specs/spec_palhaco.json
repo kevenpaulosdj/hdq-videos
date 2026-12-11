@@ -3,7 +3,9 @@
  "theme": "generic",
  "mkind": "palhaco",
  "face": "happy",
- "dress": [],
+ "dress": [
+  "clown"
+ ],
  "label": "DIA DO PALHAÇO",
  "theme_cfg": {
   "acc": [

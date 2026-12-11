@@ -3,7 +3,10 @@
  "theme": "generic",
  "mkind": "nobel",
  "face": "happy",
- "dress": [],
+ "dress": [
+  "grayhair",
+  "medal"
+ ],
  "label": "O PRIMEIRO NOBEL",
  "theme_cfg": {
   "acc": [

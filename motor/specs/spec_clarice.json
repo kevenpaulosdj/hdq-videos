@@ -4,7 +4,8 @@
  "mkind": "clarice",
  "face": "sad",
  "dress": [
-  "scarf"
+  "blonde",
+  "glasses"
  ],
  "label": "MORTE DE CLARICE LISPECTOR",
  "theme_cfg": {

@@ -3,7 +3,10 @@
  "theme": "generic",
  "mkind": "semaforo",
  "face": "happy",
- "dress": [],
+ "dress": [
+  "tophat",
+  "bowtie"
+ ],
  "label": "O PRIMEIRO SEMÁFORO",
  "theme_cfg": {
   "acc": [

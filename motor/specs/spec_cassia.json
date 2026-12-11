@@ -3,7 +3,10 @@
  "theme": "generic",
  "mkind": "cassia",
  "face": "happy",
- "dress": [],
+ "dress": [
+  "rockhair",
+  "strap"
+ ],
  "label": "CÁSSIA ELLER FARIA 64 ANOS",
  "theme_cfg": {
   "acc": [
