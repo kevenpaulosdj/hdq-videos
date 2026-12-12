@@ -548,6 +548,20 @@ def render_video(name, th, specs, out, tl):
             for k in range(nf):
                 d.rectangle((bx + k*22, 22, bx + k*22 + 16, 36), fill=th['acc'] if k < ci else dark(th['acc'], .35), outline=(20,16,30), width=2)
             lab = f'{ci}/{nf}'; ff = font(PIX, 24); ptext(d, (CW - 26 - int(ff.getlength(lab)), 42), lab, ff, (255,255,255))
+        # estimulo visual: particulas pixel subindo, numero gigante do fato na area vazia, flash no inicio do fato
+        rp = random.Random(7)
+        for k in range(26):
+            px = rp.randrange(CW); sp = rp.uniform(14, 40); ph = rp.uniform(0, CH); sz = rp.choice((3, 4, 6))
+            py = int((ph - t*sp) % CH)
+            d.rectangle((px, py, px + sz, py + sz), fill=th['acc'] if k % 3 else (255, 255, 255))
+        if ci >= 1 and nf >= 2:
+            tc0 = t - s0; bump = max(0, 1 - tc0/0.5)
+            ff = font(PIX, 200); lab2 = str(ci); wv = int(ff.getlength(lab2))
+            yy = CH - 230 - int(24*bump)
+            ptext(d, (CW//2 - wv//2 + 6, yy + 6), lab2, ff, dark(th['acc'], .35))
+            ptext(d, (CW//2 - wv//2, yy), lab2, ff, th['acc'])
+            if tc0 < 0.18:
+                fl = Image.new('RGB', cv.size, (255, 255, 255)); cv = Image.blend(cv, fl, 0.35*(1 - tc0/0.18)); d = ImageDraw.Draw(cv); d.fontmode = '1'
         tc = t - s0   # soco de zoom no inicio de cada fato (energia visual)
         if ci >= 1 and 0.3 <= tc < 0.6:
             k = 1 + (0.05 if ci == len(cards) - 1 else 0.035)*math.sin(math.pi*(tc - 0.3)/0.3)
