@@ -1,0 +1,223 @@
+{
+ "name": "sinatra",
+ "theme": "generic",
+ "mkind": "sinatra",
+ "face": "happy",
+ "dress": [
+  "fedora",
+  "bowtie"
+ ],
+ "label": "FRANK SINATRA FARIA 111 ANOS",
+ "theme_cfg": {
+  "acc": [
+   240,
+   200,
+   90
+  ],
+  "kick": [
+   255,
+   255,
+   255
+  ],
+  "panel": [
+   16,
+   22,
+   44,
+   232
+  ],
+  "border": [
+   240,
+   200,
+   90
+  ],
+  "mascot": [
+   230,
+   190,
+   150
+  ],
+  "accessory": "none",
+  "bpm": 84,
+  "ped": [
+   14,
+   20,
+   54
+  ],
+  "brand": [
+   255,
+   255,
+   255
+  ],
+  "sky_top": [
+   20,
+   30,
+   70
+  ],
+  "sky_bot": [
+   70,
+   90,
+   150
+  ],
+  "stars": true,
+  "hills": [
+   30,
+   40,
+   90
+  ],
+  "ground": [
+   24,
+   30,
+   64
+  ],
+  "cloud": [
+   150,
+   170,
+   210
+  ]
+ },
+ "cards": [
+  [
+   "ele foi dado como morto no dia em que nasceu! Hoje Frank Sinatra faria cento e onze anos. São sete fatos, e o último é do Brasil.",
+   [
+    [
+     "hook",
+     "Deram Sinatra *como morto* ao nascer!"
+    ],
+    [
+     "kicker",
+     "12 DE DEZEMBRO DE 1915"
+    ],
+    [
+     "kicker",
+     "NASCIA"
+    ],
+    [
+     "title",
+     "FRANK SINATRA"
+    ]
+   ]
+  ],
+  [
+   "Um: ele nasceu em doze de dezembro de mil novecentos e quinze, em Hoboken, nos Estados Unidos. Era um bebê enorme, nasceu com fórceps e parecia sem vida.",
+   [
+    [
+     "text",
+     "Fato *1*: nasceu em *1915*."
+    ],
+    [
+     "text",
+     "Em *Hoboken*, EUA."
+    ],
+    [
+     "text",
+     "Parecia *sem vida*."
+    ]
+   ]
+  ],
+  [
+   "Dois: o pai dele era boxeador e depois virou bombeiro. A mãe vinha da Itália e trabalhava numa loja de chocolates.",
+   [
+    [
+     "text",
+     "Fato *2*: pai *boxeador*."
+    ],
+    [
+     "text",
+     "Depois, *bombeiro*."
+    ],
+    [
+     "text",
+     "Mãe: loja de *chocolates*."
+    ]
+   ]
+  ],
+  [
+   "Três: em mil novecentos e trinta e cinco, ele venceu um programa de calouros no rádio com um grupo chamado Hoboken Four.",
+   [
+    [
+     "text",
+     "Fato *3*: *1935*."
+    ],
+    [
+     "text",
+     "Venceu no *rádio*."
+    ],
+    [
+     "text",
+     "Grupo *Hoboken Four*."
+    ]
+   ]
+  ],
+  [
+   "Quatro: em mil novecentos e cinquenta e dois, ele perdeu a voz e foi dispensado pela gravadora e pelo agente. Foi o pior momento da carreira.",
+   [
+    [
+     "text",
+     "Fato *4*: *1952*."
+    ],
+    [
+     "text",
+     "Perdeu a *voz*."
+    ],
+    [
+     "text",
+     "Dispensado da *gravadora*."
+    ]
+   ]
+  ],
+  [
+   "Cinco: ele implorou por um papel de soldado no cinema, aceitou um cachê pequeno e ganhou o Oscar de melhor ator coadjuvante.",
+   [
+    [
+     "text",
+     "Fato *5*: implorou por um *papel*."
+    ],
+    [
+     "text",
+     "Cachê *pequeno*."
+    ],
+    [
+     "text",
+     "Ganhou o *Oscar*!"
+    ]
+   ]
+  ],
+  [
+   "Seis: ele ganhou apelidos como A Voz, Olhos Azuis e Presidente do Conselho. Em mil novecentos e setenta e um anunciou que ia se aposentar, mas voltou dois anos depois.",
+   [
+    [
+     "text",
+     "Fato *6*: *A Voz*."
+    ],
+    [
+     "text",
+     "*Olhos Azuis*."
+    ],
+    [
+     "text",
+     "Aposentou em *1971*, voltou em *1973*."
+    ]
+   ]
+  ],
+  [
+   "Sete: em mil novecentos e oitenta, ele cantou no Maracanã para mais de cem mil pessoas. Você já ouviu Sinatra? Comenta sua música favorita! Segue pra saber o que se comemora amanhã! E talvez seja por isso que ninguém o esquece. Afinal,",
+   [
+    [
+     "text",
+     "Fato *7*: *Maracanã*, 1980."
+    ],
+    [
+     "text",
+     "Mais de *100 mil* pessoas."
+    ],
+    [
+     "text",
+     "Qual a sua *favorita*? Comenta!"
+    ],
+    [
+     "text",
+     "Segue pra saber *o que se comemora amanhã*!"
+    ]
+   ]
+  ]
+ ]
+}

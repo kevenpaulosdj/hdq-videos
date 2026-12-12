@@ -542,6 +542,16 @@ def render_video(name, th, specs, out, tl):
         for i in its: i.draw(cv, d, t)
         header(cv, d, th, t, total)
         wipe(d, th, t, [c[0] for c in cards[1:]])
+        nf = len(cards) - 1
+        if nf >= 2 and ci >= 1:   # contador de fatos: segura o publico ate o ultimo
+            bx = CW - 26 - nf*22
+            for k in range(nf):
+                d.rectangle((bx + k*22, 22, bx + k*22 + 16, 36), fill=th['acc'] if k < ci else dark(th['acc'], .35), outline=(20,16,30), width=2)
+            lab = f'{ci}/{nf}'; ff = font(PIX, 24); ptext(d, (CW - 26 - int(ff.getlength(lab)), 42), lab, ff, (255,255,255))
+        tc = t - s0   # soco de zoom no inicio de cada fato (energia visual)
+        if ci >= 1 and 0.3 <= tc < 0.6:
+            k = 1 + (0.05 if ci == len(cards) - 1 else 0.035)*math.sin(math.pi*(tc - 0.3)/0.3)
+            cv = cv.transform(cv.size, Image.AFFINE, (1/k, 0, CW*(1 - 1/k)/2, 0, 1/k, CH*(1 - 1/k)/2), Image.NEAREST)
         if shake:
             r = random.Random(fi); cv = cv.transform(cv.size, Image.AFFINE, (1, 0, q(r.uniform(-shake, shake)), 0, 1, q(r.uniform(-shake, shake))), Image.NEAREST)
         fr = cv.convert('RGB').resize((CW*SC, CH*SC), Image.NEAREST)

@@ -61,6 +61,8 @@ def _dress(d, names, t):
             d.polygon([(26, 68), (40, 74), (26, 80)], fill=(200, 40, 55)); d.polygon([(54, 68), (40, 74), (54, 80)], fill=(200, 40, 55)); d.rectangle((37, 71, 43, 77), fill=(150, 20, 35))
         elif nm == 'mustache': # bigode de ladrao classico
             d.rectangle((26, 55, 50, 59), fill=(30, 22, 20)); d.rectangle((22, 58, 28, 62), fill=(30, 22, 20)); d.rectangle((48, 58, 54, 62), fill=(30, 22, 20))
+        elif nm == 'fedora':   # chapeu de feltro dos anos 50
+            d.rectangle((6, 14, 74, 20), fill=(70, 72, 84)); d.rectangle((18, 2, 62, 15), fill=(95, 98, 112)); d.rectangle((18, 10, 62, 15), fill=(20, 20, 28)); d.rectangle((18, 2, 62, 4), fill=(120, 124, 140))
         elif nm == 'helmet':
             d.rectangle((12, 8, 72, 18), fill=(240, 190, 40)); d.rectangle((10, 18, 66, 24), fill=(215, 160, 30))
 
@@ -2514,4 +2516,35 @@ def _mona_mascot(cv, d, base, th, t, talking, jump, ci, ctx, md=None):
 
 KINDS.update({
  'mona': (wrap(_mona_mascot), _mk(('MONA LISA', '1913'), 'chime', 88)),
+})
+
+
+# --- 12/12 Frank Sinatra: palco, microfone, skyline de Nova York, disco, Oscar, Maracana
+def _sin_mascot(cv, d, base, th, t, talking, jump, ci, ctx, md=None):
+    for k, (bx, bw, bh) in enumerate(((100, 26, 80), (130, 22, 110), (156, 30, 70), (190, 20, 100), (214, 28, 64), (246, 22, 90))):
+        d.rectangle((bx, G - 6 - bh, bx + bw, G - 6), fill=(26, 32, 64))
+        for wy in range(G - bh, G - 14, 14):
+            for wx in range(bx + 4, bx + bw - 4, 8):
+                if (wx + wy + k) % 3: d.rectangle((wx, wy, wx + 3, wy + 4), fill=(235, 205, 110))
+    on = int(t*2) % 2
+    d.polygon([(214, 0), (232, 0), (214 + 60, G), (214 - 40, G)], fill=(60, 66, 110) if on else (50, 56, 96))
+    d.rectangle((228, G - 90, 231, G), fill=(150, 150, 160)); d.ellipse((222, G - 108, 238, G - 90), fill=(190, 190, 200), outline=(60, 60, 70), width=2)
+    if ci == 5:   # Oscar
+        d.rectangle((150, G - 26, 178, G - 6), fill=(245, 200, 60)); d.rectangle((158, G - 70, 170, G - 26), fill=(245, 200, 60)); d.ellipse((156, G - 86, 172, G - 68), fill=(255, 220, 90))
+        d.rectangle((160, G - 62, 168, G - 54), fill=(255, 240, 160))
+    elif ci == 7:   # Maracana lotado
+        d.arc((90, G - 110, 270, G + 40), 180, 360, fill=(240, 240, 250), width=5)
+        for k in range(18):
+            px = 104 + k*9; py = G - 40 - int(abs(math.sin(t*4 + k))*6) - (k % 3)*10
+            d.rectangle((px, py, px + 4, py + 4), fill=(250, 210, 80) if k % 2 else (80, 190, 110))
+    elif ci == 3:   # radio de calouros
+        d.rectangle((150, G - 44, 196, G - 6), fill=(120, 75, 40), outline=(60, 35, 15), width=3); d.ellipse((158, G - 38, 180, G - 16), fill=(200, 170, 110)); d.rectangle((184, G - 34, 190, G - 14), fill=(60, 35, 15))
+    else:   # disco girando
+        ang = t*4; cx, cy = 176, G - 26
+        d.ellipse((cx - 22, cy - 22, cx + 22, cy + 22), fill=(20, 20, 26), outline=(80, 80, 96), width=2); d.ellipse((cx - 8, cy - 8, cx + 8, cy + 8), fill=(220, 60, 70))
+        d.line([(cx, cy), (cx + int(math.cos(ang)*18), cy + int(math.sin(ang)*18))], fill=(120, 120, 140), width=2)
+    _std_place(cv, d, base, th, t, talking, jump, ci, ctx, a=4)
+
+KINDS.update({
+ 'sinatra': (wrap(_sin_mascot), _mk(('FRANK SINATRA', '1915'), 'chime', 84)),
 })
