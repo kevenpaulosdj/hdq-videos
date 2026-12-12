@@ -561,7 +561,7 @@ def render_video(name, th, specs, out, tl):
             ptext(d, (CW//2 - wv//2 + 6, yy + 6), lab2, ff, dark(th['acc'], .35))
             ptext(d, (CW//2 - wv//2, yy), lab2, ff, th['acc'])
             if tc0 < 0.18:
-                fl = Image.new('RGB', cv.size, (255, 255, 255)); cv = Image.blend(cv, fl, 0.35*(1 - tc0/0.18)); d = ImageDraw.Draw(cv); d.fontmode = '1'
+                fl = Image.new('RGB', cv.size, (255, 255, 255)); cv = Image.blend(cv.convert('RGB'), fl, 0.35*(1 - tc0/0.18)); d = ImageDraw.Draw(cv); d.fontmode = '1'
         tc = t - s0   # soco de zoom no inicio de cada fato (energia visual)
         if ci >= 1 and 0.3 <= tc < 0.6:
             k = 1 + (0.05 if ci == len(cards) - 1 else 0.035)*math.sin(math.pi*(tc - 0.3)/0.3)
