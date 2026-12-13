@@ -63,6 +63,8 @@ def _dress(d, names, t):
             d.rectangle((26, 55, 50, 59), fill=(30, 22, 20)); d.rectangle((22, 58, 28, 62), fill=(30, 22, 20)); d.rectangle((48, 58, 54, 62), fill=(30, 22, 20))
         elif nm == 'fedora':   # chapeu de feltro dos anos 50
             d.rectangle((6, 14, 74, 20), fill=(70, 72, 84)); d.rectangle((18, 2, 62, 15), fill=(95, 98, 112)); d.rectangle((18, 10, 62, 15), fill=(20, 20, 28)); d.rectangle((18, 2, 62, 4), fill=(120, 124, 140))
+        elif nm == 'leatherhat':   # chapeu de couro do sertao
+            d.rectangle((2, 15, 78, 21), fill=(150, 98, 46)); d.rectangle((14, 2, 66, 16), fill=(176, 118, 56)); d.rectangle((14, 12, 66, 16), fill=(110, 70, 30)); d.rectangle((4, 12, 10, 18), fill=(150, 98, 46)); d.rectangle((70, 12, 76, 18), fill=(150, 98, 46)); d.rectangle((36, 6, 44, 10), fill=(240, 200, 70))
         elif nm == 'helmet':
             d.rectangle((12, 8, 72, 18), fill=(240, 190, 40)); d.rectangle((10, 18, 66, 24), fill=(215, 160, 30))
 
@@ -2547,4 +2549,68 @@ def _sin_mascot(cv, d, base, th, t, talking, jump, ci, ctx, md=None):
 
 KINDS.update({
  'sinatra': (wrap(_sin_mascot), _mk(('FRANK SINATRA', '1915'), 'chime', 84)),
+})
+
+
+# --- 13/12: Taylor Swift, Luiz Gonzaga/Forro, nota de R$2
+def _tay_mascot(cv, d, base, th, t, talking, jump, ci, ctx, md=None):
+    for k in range(7):   # refletores de palco
+        x0 = 20 + k*40; on = (int(t*3) + k) % 2
+        d.polygon([(x0, 0), (x0 + 10, 0), (x0 + 30 - 30*on, G), (x0 - 30 + 20*on, G)], fill=(74, 50, 120) if on else (58, 40, 100))
+    if ci == 2:    # arvores de natal
+        for bx in (110, 170, 230):
+            for k in range(3): d.polygon([(bx, G - 70 + k*18), (bx - 22 + k*2, G - 40 + k*18), (bx + 22 - k*2, G - 40 + k*18)], fill=(40, 140, 70))
+            d.rectangle((bx - 3, G - 8, bx + 3, G - 2), fill=(100, 60, 30)); d.rectangle((bx - 2, G - 74, bx + 2, G - 70), fill=(255, 220, 80))
+    elif ci in (5, 4):   # numero 13 brilhando
+        ff = font(PIX, 96); lab = '13'; wv = int(ff.getlength(lab)); pulse = abs(math.sin(t*4))
+        ptext(d, (176 - wv//2 + 4, G - 130 + 4), lab, ff, (120, 60, 160)); ptext(d, (176 - wv//2, G - 130), lab, ff, (255, int(200 + 55*pulse), 120))
+    elif ci == 7:  # estadio cheio de pulseiras e luzes
+        for k in range(22):
+            px = 96 + k*8; py = G - 20 - (k % 4)*8 - int(abs(math.sin(t*5 + k))*5)
+            d.rectangle((px, py, px + 3, py + 3), fill=[(255, 120, 200), (120, 200, 255), (255, 230, 120)][k % 3])
+    else:    # violao
+        d.ellipse((140, G - 46, 186, G - 6), fill=(200, 140, 70), outline=(110, 70, 30), width=2); d.ellipse((156, G - 34, 170, G - 20), fill=(50, 30, 20))
+        d.rectangle((182, G - 34, 236, G - 28), fill=(110, 70, 30)); d.rectangle((234, G - 38, 244, G - 24), fill=(80, 50, 20))
+    _std_place(cv, d, base, th, t, talking, jump, ci, ctx, a=4)
+
+def _forro_mascot(cv, d, base, th, t, talking, jump, ci, ctx, md=None):
+    d.ellipse((190, 60, 250, 120), fill=(255, 190, 60))      # sol do sertao
+    for x0 in range(0, 280, 28):                              # bandeirinhas
+        sway = int(math.sin(t*3 + x0)*3)
+        d.polygon([(x0, 12), (x0 + 22, 12), (x0 + 11, 36 + sway)], fill=[(230, 70, 70), (250, 200, 60), (70, 170, 90), (70, 120, 220)][(x0//28) % 4])
+    d.line([(0, 12), (280, 12)], fill=(60, 40, 20), width=2)
+    d.rectangle((250, G - 70, 258, G - 4), fill=(50, 120, 60)); d.rectangle((238, G - 52, 250, G - 46), fill=(50, 120, 60)); d.rectangle((238, G - 62, 244, G - 46), fill=(50, 120, 60))  # mandacaru
+    sq = int(abs(math.sin(t*4))*8)
+    if ci in (2, 4, 7):   # sanfona
+        d.rectangle((120, G - 44, 134, G - 6), fill=(200, 40, 50)); d.rectangle((134 + sq, G - 42, 168 + sq, G - 8), fill=(240, 230, 210), outline=(80, 60, 40), width=1)
+        for k in range(5): d.line([(138 + sq + k*6, G - 42), (138 + sq + k*6, G - 8)], fill=(80, 60, 40))
+        d.rectangle((168 + sq, G - 44, 182 + sq, G - 6), fill=(200, 40, 50))
+    elif ci in (3, 6):    # zabumba
+        d.ellipse((130, G - 42, 190, G - 6), fill=(190, 130, 70), outline=(90, 55, 25), width=3); d.rectangle((150, G - 50 - sq//2, 154, G - 40), fill=(90, 55, 25))
+    else:    # triangulo
+        d.polygon([(130, G - 8), (160, G - 8), (145, G - 48 - sq//2)], outline=(230, 230, 240), fill=None); d.line([(130, G - 8), (160, G - 8), (145, G - 48 - sq//2), (130, G - 8)], fill=(230, 230, 240), width=3)
+    _std_place(cv, d, base, th, t, talking, jump, ci, ctx, a=4)
+
+def _nota_mascot(cv, d, base, th, t, talking, jump, ci, ctx, md=None):
+    bob = int(math.sin(t*3)*3)
+    # nota de 2 gigante ao fundo
+    d.rectangle((100, G - 130, 270, G - 40), fill=(70, 150, 150), outline=(20, 70, 80), width=3)
+    d.rectangle((108, G - 122, 262, G - 48), outline=(200, 240, 230), width=1)
+    ff = font(PIX, 64); ptext(d, (118, G - 118), '2', ff, (240, 250, 240)); ptext(d, (232, G - 74), '2', ff, (240, 250, 240))
+    # tartaruga-de-pente
+    cx, cy = 190, G - 84 + bob
+    d.ellipse((cx - 22, cy - 14, cx + 22, cy + 14), fill=(190, 140, 50), outline=(90, 60, 20), width=2)
+    for k in range(3): d.rectangle((cx - 12 + k*10, cy - 4, cx - 6 + k*10, cy + 2), fill=(120, 80, 30))
+    d.ellipse((cx + 18, cy - 7, cx + 34, cy + 7), fill=(90, 150, 90)); d.rectangle((cx + 28, cy - 3, cx + 30, cy - 1), fill=(10, 10, 10))
+    fl = int(math.sin(t*5)*4)
+    d.ellipse((cx - 18, cy - 20 + fl, cx - 2, cy - 10 + fl), fill=(90, 150, 90)); d.ellipse((cx - 18, cy + 10 - fl, cx - 2, cy + 20 - fl), fill=(90, 150, 90))
+    d.ellipse((cx + 4, cy - 22 - fl, cx + 20, cy - 12 - fl), fill=(90, 150, 90)); d.ellipse((cx + 4, cy + 12 + fl, cx + 20, cy + 22 + fl), fill=(90, 150, 90))
+    if ci == 7:   # meme: caramelo
+        d.rectangle((226, G - 30, 252, G - 10), fill=(210, 150, 70)); d.rectangle((246, G - 38, 258, G - 24), fill=(210, 150, 70)); d.rectangle((252, G - 34, 255, G - 31), fill=(20, 20, 20))
+    _std_place(cv, d, base, th, t, talking, jump, ci, ctx, a=4)
+
+KINDS.update({
+ 'taylor': (wrap(_tay_mascot), _mk(('TAYLOR SWIFT', '1989'), 'chime', 100)),
+ 'forro': (wrap(_forro_mascot), _mk(('FORRO', '1912'), 'chime', 112)),
+ 'nota2': (wrap(_nota_mascot), _mk(('NOTA DE R$2', '2001'), 'chime', 92)),
 })

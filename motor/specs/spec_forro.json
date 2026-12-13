@@ -1,0 +1,223 @@
+{
+ "name": "forro",
+ "theme": "generic",
+ "mkind": "forro",
+ "face": "happy",
+ "dress": [
+  "leatherhat",
+  "mustache"
+ ],
+ "label": "DIA NACIONAL DO FORRÓ",
+ "theme_cfg": {
+  "acc": [
+   255,
+   190,
+   60
+  ],
+  "kick": [
+   255,
+   255,
+   255
+  ],
+  "panel": [
+   60,
+   32,
+   12,
+   232
+  ],
+  "border": [
+   255,
+   190,
+   60
+  ],
+  "mascot": [
+   230,
+   190,
+   150
+  ],
+  "accessory": "none",
+  "bpm": 112,
+  "ped": [
+   120,
+   70,
+   30
+  ],
+  "brand": [
+   255,
+   255,
+   255
+  ],
+  "sky_top": [
+   250,
+   150,
+   60
+  ],
+  "sky_bot": [
+   255,
+   210,
+   120
+  ],
+  "stars": false,
+  "hills": [
+   190,
+   100,
+   50
+  ],
+  "ground": [
+   130,
+   80,
+   40
+  ],
+  "cloud": [
+   255,
+   230,
+   190
+  ]
+ },
+ "cards": [
+  [
+   "ele criou o trio que faz o Brasil dançar! Hoje é Dia Nacional do Forró, e Luiz Gonzaga faria cento e catorze anos. São sete fatos, e o último é oficial.",
+   [
+    [
+     "hook",
+     "Ele criou o *som* que faz o Brasil dançar!"
+    ],
+    [
+     "kicker",
+     "DIA NACIONAL DO FORRÓ"
+    ],
+    [
+     "kicker",
+     "LUIZ GONZAGA, 1912"
+    ],
+    [
+     "title",
+     "REI DO BAIÃO"
+    ]
+   ]
+  ],
+  [
+   "Um: Luiz Gonzaga nasceu em treze de dezembro de mil novecentos e doze, na Fazenda Caiçara, em Exu, no sertão de Pernambuco.",
+   [
+    [
+     "text",
+     "Fato *1*: nasceu em *1912*."
+    ],
+    [
+     "text",
+     "Em *Exu*, Pernambuco."
+    ],
+    [
+     "text",
+     "No *sertão*."
+    ]
+   ]
+  ],
+  [
+   "Dois: o pai dele, o seu Januário, era sanfoneiro, e foi a grande inspiração para ele seguir na música.",
+   [
+    [
+     "text",
+     "Fato *2*: pai *sanfoneiro*."
+    ],
+    [
+     "text",
+     "Seu *Januário*."
+    ],
+    [
+     "text",
+     "Inspirou o *filho*."
+    ]
+   ]
+  ],
+  [
+   "Três: ele ficou conhecido como Lua, um dos apelidos mais famosos da música brasileira.",
+   [
+    [
+     "text",
+     "Fato *3*: apelido *Lua*."
+    ],
+    [
+     "text",
+     "Também *Gonzagão*."
+    ],
+    [
+     "text",
+     "E *Rei do Baião*."
+    ]
+   ]
+  ],
+  [
+   "Quatro: ele é considerado o criador do trio sanfona, zabumba e triângulo, que formou o baião.",
+   [
+    [
+     "text",
+     "Fato *4*: criou o *trio*."
+    ],
+    [
+     "text",
+     "*Sanfona*, *zabumba*, *triângulo*."
+    ],
+    [
+     "text",
+     "Nasceu o *baião*."
+    ]
+   ]
+  ],
+  [
+   "Cinco: o Dia Nacional do Forró foi criado por lei em dois mil e cinco, e a data é o aniversário dele.",
+   [
+    [
+     "text",
+     "Fato *5*: lei de *2005*."
+    ],
+    [
+     "text",
+     "Data = *aniversário* dele."
+    ],
+    [
+     "text",
+     "*13 de dezembro*."
+    ]
+   ]
+  ],
+  [
+   "Seis: diz a lenda que a palavra forró vem do inglês for all, que significa para todos.",
+   [
+    [
+     "text",
+     "Fato *6*: a lenda do *nome*."
+    ],
+    [
+     "text",
+     "Vem do inglês *for all*."
+    ],
+    [
+     "text",
+     "*Para todos*."
+    ]
+   ]
+  ],
+  [
+   "Sete: em dois mil e vinte e um, as matrizes do forró viraram patrimônio cultural do Brasil. Qual é o seu forró favorito? Comenta! Segue pra saber o que se comemora amanhã! E o sertão nunca mais foi o mesmo. Afinal,",
+   [
+    [
+     "text",
+     "Fato *7*: *patrimônio* do Brasil."
+    ],
+    [
+     "text",
+     "*Iphan*, em *2021*."
+    ],
+    [
+     "text",
+     "Qual o seu forró *favorito*? Comenta!"
+    ],
+    [
+     "text",
+     "Segue pra saber *o que se comemora amanhã*!"
+    ]
+   ]
+  ]
+ ]
+}

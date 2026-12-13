@@ -1,0 +1,223 @@
+{
+ "name": "nota2",
+ "theme": "generic",
+ "mkind": "nota2",
+ "face": "happy",
+ "dress": [
+  "tophat",
+  "mustache"
+ ],
+ "label": "NOTA DE R$ 2 FAZ 25 ANOS",
+ "theme_cfg": {
+  "acc": [
+   120,
+   220,
+   190
+  ],
+  "kick": [
+   255,
+   255,
+   255
+  ],
+  "panel": [
+   10,
+   40,
+   46,
+   232
+  ],
+  "border": [
+   120,
+   220,
+   190
+  ],
+  "mascot": [
+   230,
+   190,
+   150
+  ],
+  "accessory": "none",
+  "bpm": 92,
+  "ped": [
+   10,
+   50,
+   56
+  ],
+  "brand": [
+   255,
+   255,
+   255
+  ],
+  "sky_top": [
+   16,
+   60,
+   70
+  ],
+  "sky_bot": [
+   40,
+   130,
+   130
+  ],
+  "stars": true,
+  "hills": [
+   24,
+   80,
+   90
+  ],
+  "ground": [
+   20,
+   60,
+   66
+  ],
+  "cloud": [
+   150,
+   210,
+   200
+  ]
+ },
+ "cards": [
+  [
+   "ela tem uma tartaruga no verso, e quem escolheu foi o público numa pesquisa na internet! Hoje a nota de dois reais faz vinte e cinco anos. São sete fatos, e o último virou meme.",
+   [
+    [
+     "hook",
+     "Quem escolheu a *tartaruga* foi a internet!"
+    ],
+    [
+     "kicker",
+     "13 DE DEZEMBRO DE 2001"
+    ],
+    [
+     "kicker",
+     "NASCIA"
+    ],
+    [
+     "title",
+     "NOTA DE R$ 2"
+    ]
+   ]
+  ],
+  [
+   "Um: o Banco Central colocou a nota de dois reais em circulação em treze de dezembro de dois mil e um.",
+   [
+    [
+     "text",
+     "Fato *1*: circulou em *2001*."
+    ],
+    [
+     "text",
+     "*13 de dezembro*."
+    ],
+    [
+     "text",
+     "Banco *Central*."
+    ]
+   ]
+  ],
+  [
+   "Dois: quando o real nasceu, em mil novecentos e noventa e quatro, só existiam cinco notas: um, cinco, dez, cinquenta e cem.",
+   [
+    [
+     "text",
+     "Fato *2*: real de *1994*."
+    ],
+    [
+     "text",
+     "Só *5 notas*."
+    ],
+    [
+     "text",
+     "*1*, *5*, *10*, *50*, *100*."
+    ]
+   ]
+  ],
+  [
+   "Três: antes do real, o Brasil trocou de moeda seis vezes entre os anos oitenta e o começo dos anos noventa.",
+   [
+    [
+     "text",
+     "Fato *3*: *6 trocas* de moeda."
+    ],
+    [
+     "text",
+     "Entre os anos *80* e *90*."
+    ],
+    [
+     "text",
+     "Antes do *real*."
+    ]
+   ]
+  ],
+  [
+   "Quatro: o verso da nota traz a tartaruga-de-pente, uma das cinco espécies de tartarugas marinhas da costa brasileira.",
+   [
+    [
+     "text",
+     "Fato *4*: a *tartaruga-de-pente*."
+    ],
+    [
+     "text",
+     "Uma de *5 espécies*."
+    ],
+    [
+     "text",
+     "Da costa *brasileira*."
+    ]
+   ]
+  ],
+  [
+   "Cinco: o bicho foi escolhido numa pesquisa online feita em dois mil e um, entre espécies ameaçadas de extinção.",
+   [
+    [
+     "text",
+     "Fato *5*: pesquisa *online*."
+    ],
+    [
+     "text",
+     "Feita em *2001*."
+    ],
+    [
+     "text",
+     "Entre espécies *ameaçadas*."
+    ]
+   ]
+  ],
+  [
+   "Seis: contra a luz, aparece a marca d'água, uma tartaruga ao lado do número dois.",
+   [
+    [
+     "text",
+     "Fato *6*: *marca d'água*."
+    ],
+    [
+     "text",
+     "Uma *tartaruga* e o *2*."
+    ],
+    [
+     "text",
+     "Só aparece contra a *luz*."
+    ]
+   ]
+  ],
+  [
+   "Sete: em dois mil e vinte, a nota de duzentos reais com o lobo-guará virou meme, com a internet pedindo até o vira-lata caramelo. Qual bicho você queria numa nota? Comenta! Segue pra saber o que se comemora amanhã! E o dinheiro conta uma história. Afinal,",
+   [
+    [
+     "text",
+     "Fato *7*: a nota de *200* virou *meme*."
+    ],
+    [
+     "text",
+     "A web pediu o *caramelo*."
+    ],
+    [
+     "text",
+     "Qual bicho você *queria*? Comenta!"
+    ],
+    [
+     "text",
+     "Segue pra saber *o que se comemora amanhã*!"
+    ]
+   ]
+  ]
+ ]
+}
