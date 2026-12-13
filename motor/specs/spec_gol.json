@@ -1,0 +1,219 @@
+{
+ "name": "gol",
+ "theme": "generic",
+ "mkind": "iluminado",
+ "face": "happy",
+ "dress": [
+  "hair70",
+  "redjersey"
+ ],
+ "label": "GOL ILUMINADO: 51 ANOS",
+ "theme_cfg": {
+  "acc": [
+   255,
+   220,
+   90
+  ],
+  "kick": [
+   255,
+   255,
+   255
+  ],
+  "panel": [
+   60,
+   10,
+   16,
+   232
+  ],
+  "border": [
+   255,
+   220,
+   90
+  ],
+  "mascot": [
+   230,
+   190,
+   150
+  ],
+  "accessory": "none",
+  "bpm": 108,
+  "brand": [
+   255,
+   255,
+   255
+  ],
+  "sky_top": [
+   52,
+   62,
+   92
+  ],
+  "sky_bot": [
+   140,
+   120,
+   130
+  ],
+  "stars": false,
+  "hills": [
+   110,
+   30,
+   40
+  ],
+  "ground": [
+   40,
+   120,
+   60
+  ],
+  "ped": [
+   30,
+   110,
+   50
+  ],
+  "cloud": [
+   150,
+   150,
+   170
+  ]
+ },
+ "cards": [
+  [
+   "um raio de sol escolheu o campeão do Brasil! Hoje faz cinquenta e um anos do Gol Iluminado, do Internacional. São sete fatos dessa lenda do nosso futebol.",
+   [
+    [
+     "hook",
+     "Um *raio de sol* escolheu o campeão!"
+    ],
+    [
+     "kicker",
+     "14 DE DEZEMBRO DE 1975"
+    ],
+    [
+     "kicker",
+     "O FAMOSO"
+    ],
+    [
+     "title",
+     "GOL ILUMINADO"
+    ]
+   ]
+  ],
+  [
+   "Um: era a final do Brasileirão, entre Internacional e Cruzeiro, no estádio Beira-Rio, em Porto Alegre, numa tarde de céu fechado.",
+   [
+    [
+     "text",
+     "Fato *1*: *final* de 1975."
+    ],
+    [
+     "text",
+     "*Inter* x *Cruzeiro*."
+    ],
+    [
+     "text",
+     "No *Beira-Rio*, sob céu fechado."
+    ]
+   ]
+  ],
+  [
+   "Dois: mais de oitenta e dois mil torcedores lotaram o estádio. E o Inter sonhava com um título brasileiro que ainda não tinha.",
+   [
+    [
+     "text",
+     "Fato *2*: mais de *82 mil*."
+    ],
+    [
+     "text",
+     "Estádio *lotado*."
+    ],
+    [
+     "text",
+     "O Inter *nunca* tinha vencido."
+    ]
+   ]
+  ],
+  [
+   "Três: do outro lado estava um Cruzeiro cheio de craques, como Nelinho, Piazza, Palhinha e Joãozinho. Parada duríssima!",
+   [
+    [
+     "text",
+     "Fato *3*: um *timaço* rival."
+    ],
+    [
+     "text",
+     "*Nelinho*, *Piazza*..."
+    ],
+    [
+     "text",
+     "*Palhinha* e *Joãozinho*."
+    ]
+   ]
+  ],
+  [
+   "Quatro: o jogo estava zero a zero até que, aos onze minutos do segundo tempo, Valdomiro cobrou uma falta para dentro da área.",
+   [
+    [
+     "text",
+     "Fato *4*: *0 x 0*."
+    ],
+    [
+     "text",
+     "*11 minutos* do 2T."
+    ],
+    [
+     "text",
+     "*Valdomiro* cobra a falta..."
+    ]
+   ]
+  ],
+  [
+   "Cinco: o zagueiro chileno Elias Figueroa subiu de cabeça bem onde batia uma réstia de sol no gramado. Gol! O lance ficou conhecido como iluminado.",
+   [
+    [
+     "text",
+     "Fato *5*: *Figueroa* de cabeça."
+    ],
+    [
+     "text",
+     "Bem no *feixe de sol*."
+    ],
+    [
+     "text",
+     "*GOL* iluminado!"
+    ]
+   ]
+  ],
+  [
+   "Seis: depois foi a vez do goleiro Manga, famoso pelos dedos tortos, que fez milagres nas cobranças de Nelinho e segurou o um a zero.",
+   [
+    [
+     "text",
+     "Fato *6*: *Manga* no gol."
+    ],
+    [
+     "text",
+     "Famoso pelos *dedos tortos*."
+    ],
+    [
+     "text",
+     "Parou as bombas de *Nelinho*."
+    ]
+   ]
+  ],
+  [
+   "Sete: o Inter conquistou o Brasileirão inédito, e ainda repetiu a dose no ano seguinte. Qual o gol mais marcante do seu time? Comenta! Segue pra saber o que se comemora amanhã. E até hoje os colorados contam que",
+   [
+    [
+     "text",
+     "Fato *7*: *campeão*, e bi em 1976."
+    ],
+    [
+     "text",
+     "Qual o gol mais marcante do *seu time*? Comenta!"
+    ],
+    [
+     "text",
+     "Segue pra saber *o que se comemora amanhã*!"
+    ]
+   ]
+  ]
+ ]
+}

@@ -1,0 +1,218 @@
+{
+ "name": "lua",
+ "theme": "generic",
+ "mkind": "lunar17",
+ "face": "happy",
+ "dress": [
+  "astrohelmet"
+ ],
+ "label": "O ÚLTIMO HOMEM NA LUA",
+ "theme_cfg": {
+  "acc": [
+   255,
+   215,
+   100
+  ],
+  "kick": [
+   255,
+   255,
+   255
+  ],
+  "panel": [
+   10,
+   12,
+   30,
+   232
+  ],
+  "border": [
+   255,
+   215,
+   100
+  ],
+  "mascot": [
+   230,
+   190,
+   150
+  ],
+  "accessory": "none",
+  "bpm": 92,
+  "brand": [
+   255,
+   255,
+   255
+  ],
+  "sky_top": [
+   4,
+   6,
+   18
+  ],
+  "sky_bot": [
+   28,
+   34,
+   70
+  ],
+  "stars": true,
+  "hills": [
+   70,
+   72,
+   88
+  ],
+  "ground": [
+   96,
+   96,
+   110
+  ],
+  "ped": [
+   86,
+   86,
+   100
+  ],
+  "cloud": [
+   60,
+   64,
+   90
+  ]
+ },
+ "cards": [
+  [
+   "ninguém mais pisou na Lua! Hoje faz cinquenta e quatro anos que o último astronauta deixou o solo lunar. São sete fatos, e o último é uma promessa.",
+   [
+    [
+     "hook",
+     "*Ninguém* mais pisou na Lua!"
+    ],
+    [
+     "kicker",
+     "14 DE DEZEMBRO DE 1972"
+    ],
+    [
+     "kicker",
+     "A ÚLTIMA VEZ:"
+    ],
+    [
+     "title",
+     "APOLLO 17"
+    ]
+   ]
+  ],
+  [
+   "Um: o comandante Eugene Cernan foi o último a subir a escada da nave. Depois dele, mais nenhum ser humano deixou uma pegada por lá.",
+   [
+    [
+     "text",
+     "Fato *1*: *Eugene Cernan*."
+    ],
+    [
+     "text",
+     "O *último* a subir a escada."
+    ],
+    [
+     "text",
+     "Nenhuma pegada *nova* desde então."
+    ]
+   ]
+  ],
+  [
+   "Dois: ele e Harrison Schmitt passaram setenta e cinco horas na Lua. Schmitt foi o primeiro geólogo a caminhar lá, e a dupla encontrou até um solo laranja!",
+   [
+    [
+     "text",
+     "Fato *2*: *75 horas* na Lua."
+    ],
+    [
+     "text",
+     "Schmitt, um *geólogo*."
+    ],
+    [
+     "text",
+     "Acharam um solo *laranja*!"
+    ]
+   ]
+  ],
+  [
+   "Três: eles tinham até carro! Com o jipe lunar, rodaram quase trinta e seis quilômetros pela superfície, levantando poeira.",
+   [
+    [
+     "text",
+     "Fato *3*: tinham um *carro*!"
+    ],
+    [
+     "text",
+     "O famoso *jipe lunar*."
+    ],
+    [
+     "text",
+     "Quase *36 km* rodados."
+    ]
+   ]
+  ],
+  [
+   "Quatro: trouxeram para a Terra mais de cento e dez quilos de rochas e terra lunar, um verdadeiro tesouro para os cientistas.",
+   [
+    [
+     "text",
+     "Fato *4*: *110 kg* na bagagem."
+    ],
+    [
+     "text",
+     "Rochas e terra da *Lua*."
+    ],
+    [
+     "text",
+     "Um *tesouro* da ciência."
+    ]
+   ]
+  ],
+  [
+   "Cinco: foi o único lançamento noturno do programa Apollo. O foguete gigante subiu de madrugada e clareou o céu da Flórida.",
+   [
+    [
+     "text",
+     "Fato *5*: saiu *à noite*."
+    ],
+    [
+     "text",
+     "O *único* lançamento noturno."
+    ],
+    [
+     "text",
+     "O céu da *Flórida* clareou."
+    ]
+   ]
+  ],
+  [
+   "Seis: em abril deste ano, quatro astronautas da missão Artemis dois deram a volta na Lua. Mas atenção: nenhum deles pousou!",
+   [
+    [
+     "text",
+     "Fato *6*: *Artemis 2*, em 2026."
+    ],
+    [
+     "text",
+     "Deram a volta na *Lua*."
+    ],
+    [
+     "text",
+     "Mas *ninguém* pousou!"
+    ]
+   ]
+  ],
+  [
+   "Sete: antes de partir, Cernan prometeu que a humanidade voltaria, com paz e esperança. Você toparia pisar na Lua? Comenta aqui! Segue pra saber o que se comemora amanhã. E é por isso que, desde mil novecentos e setenta e dois,",
+   [
+    [
+     "text",
+     "Fato *7*: a promessa de *voltar*."
+    ],
+    [
+     "text",
+     "Você toparia *pisar na Lua*? Comenta!"
+    ],
+    [
+     "text",
+     "Segue pra saber *o que se comemora amanhã*!"
+    ]
+   ]
+  ]
+ ]
+}

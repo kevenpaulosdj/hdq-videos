@@ -1,0 +1,219 @@
+{
+ "name": "macaco",
+ "theme": "generic",
+ "mkind": "macaco",
+ "face": "happy",
+ "dress": [
+  "safari",
+  "monkeyears"
+ ],
+ "label": "DIA DO MACACO",
+ "theme_cfg": {
+  "acc": [
+   255,
+   210,
+   70
+  ],
+  "kick": [
+   255,
+   255,
+   255
+  ],
+  "panel": [
+   14,
+   40,
+   24,
+   232
+  ],
+  "border": [
+   255,
+   210,
+   70
+  ],
+  "mascot": [
+   230,
+   190,
+   150
+  ],
+  "accessory": "none",
+  "bpm": 108,
+  "brand": [
+   255,
+   255,
+   255
+  ],
+  "sky_top": [
+   90,
+   180,
+   220
+  ],
+  "sky_bot": [
+   190,
+   230,
+   190
+  ],
+  "stars": false,
+  "hills": [
+   50,
+   130,
+   70
+  ],
+  "ground": [
+   70,
+   120,
+   50
+  ],
+  "ped": [
+   60,
+   110,
+   40
+  ],
+  "cloud": [
+   240,
+   250,
+   240
+  ]
+ },
+ "cards": [
+  [
+   "o Brasil é o campeão mundial de macacos! E hoje, catorze de dezembro, é o Dia do Macaco. São sete fatos, e o último vai te fazer olhar diferente para eles.",
+   [
+    [
+     "hook",
+     "O *Brasil* é o rei dos macacos!"
+    ],
+    [
+     "kicker",
+     "HOJE, 14 DE DEZEMBRO"
+    ],
+    [
+     "kicker",
+     "É O"
+    ],
+    [
+     "title",
+     "DIA DO MACACO"
+    ]
+   ]
+  ],
+  [
+   "Um: a data nasceu de uma brincadeira. No ano dois mil, um estudante de arte dos Estados Unidos rabiscou Dia do Macaco no calendário de um amigo. E a moda pegou!",
+   [
+    [
+     "text",
+     "Fato *1*: uma *brincadeira*."
+    ],
+    [
+     "text",
+     "Rabiscada num *calendário*, em 2000."
+    ],
+    [
+     "text",
+     "E a moda *pegou*!"
+    ]
+   ]
+  ],
+  [
+   "Dois: o Brasil é o país com mais espécies de primatas do planeta. São mais de cem tipos diferentes, da Amazônia até a Mata Atlântica.",
+   [
+    [
+     "text",
+     "Fato *2*: Brasil no *topo*."
+    ],
+    [
+     "text",
+     "Mais de *100* espécies."
+    ],
+    [
+     "text",
+     "Da *Amazônia* à Mata Atlântica."
+    ]
+   ]
+  ],
+  [
+   "Três: o menor deles é o sagui-leãozinho, que não passa de cento e sessenta e cinco gramas. Ele cabe na palma da sua mão!",
+   [
+    [
+     "text",
+     "Fato *3*: o *menor*."
+    ],
+    [
+     "text",
+     "*Sagui-leãozinho*: até 165 g."
+    ],
+    [
+     "text",
+     "Cabe na *mão*!"
+    ]
+   ]
+  ],
+  [
+   "Quatro: já o maior do Brasil é o muriqui, um gigante gentil que pode chegar a uns treze quilos e vive na Mata Atlântica.",
+   [
+    [
+     "text",
+     "Fato *4*: o *maior* daqui."
+    ],
+    [
+     "text",
+     "*Muriqui*: até 13 kg."
+    ],
+    [
+     "text",
+     "Vive na *Mata Atlântica*."
+    ]
+   ]
+  ],
+  [
+   "Cinco: o mico-leão-dourado, que só existe aqui no Brasil, é tão famoso que estampa a nota de vinte reais.",
+   [
+    [
+     "text",
+     "Fato *5*: *mico-leão-dourado*."
+    ],
+    [
+     "text",
+     "Só existe no *Brasil*."
+    ],
+    [
+     "text",
+     "Está na nota de *R$ 20*!"
+    ]
+   ]
+  ],
+  [
+   "Seis: na Serra da Capivara, no Piauí, os macacos-prego usam pedras como martelo para quebrar castanha de caju há pelo menos três mil anos.",
+   [
+    [
+     "text",
+     "Fato *6*: *pedra* como martelo."
+    ],
+    [
+     "text",
+     "Para quebrar *castanha*."
+    ],
+    [
+     "text",
+     "Há *3 mil anos*!"
+    ]
+   ]
+  ],
+  [
+   "Sete: é o sítio arqueológico não humano mais antigo fora da África. Eles têm a própria Idade da Pedra! Qual macaco você já viu de perto? Comenta! Segue pra saber o que se comemora amanhã. E não é à toa que dizem:",
+   [
+    [
+     "text",
+     "Fato *7*: eles têm *Idade da Pedra*!"
+    ],
+    [
+     "text",
+     "Qual macaco você já viu *de perto*? Comenta!"
+    ],
+    [
+     "text",
+     "Segue pra saber *o que se comemora amanhã*!"
+    ]
+   ]
+  ]
+ ]
+}

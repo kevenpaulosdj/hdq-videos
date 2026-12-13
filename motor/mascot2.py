@@ -65,6 +65,22 @@ def _dress(d, names, t):
             d.rectangle((6, 14, 74, 20), fill=(70, 72, 84)); d.rectangle((18, 2, 62, 15), fill=(95, 98, 112)); d.rectangle((18, 10, 62, 15), fill=(20, 20, 28)); d.rectangle((18, 2, 62, 4), fill=(120, 124, 140))
         elif nm == 'leatherhat':   # chapeu de couro do sertao
             d.rectangle((2, 15, 78, 21), fill=(150, 98, 46)); d.rectangle((14, 2, 66, 16), fill=(176, 118, 56)); d.rectangle((14, 12, 66, 16), fill=(110, 70, 30)); d.rectangle((4, 12, 10, 18), fill=(150, 98, 46)); d.rectangle((70, 12, 76, 18), fill=(150, 98, 46)); d.rectangle((36, 6, 44, 10), fill=(240, 200, 70))
+        elif nm == 'astrohelmet':  # capacete de astronauta (rosto visivel) + peito do traje
+            d.rectangle((8, 2, 80, 16), fill=(236, 238, 244)); d.rectangle((14, -4, 72, 2), fill=(236, 238, 244)); d.rectangle((2, 14, 12, 72), fill=(236, 238, 244)); d.rectangle((66, 14, 76, 72), fill=(214, 218, 228))
+            d.rectangle((12, 16, 66, 22), fill=(230, 180, 60)); d.rectangle((16, 6, 40, 9), fill=(255, 255, 255)); d.rectangle((2, 68, 76, 80), fill=(236, 238, 244))
+            d.rectangle((14, 71, 24, 77), fill=(60, 110, 220)); d.rectangle((30, 71, 40, 77), fill=(220, 60, 60)); d.rectangle((48, 72, 62, 76), fill=(150, 155, 170))
+        elif nm == 'monkeyears':   # orelhas de macaco
+            for x0 in (-4, 66):
+                d.ellipse((x0, 32, x0+16, 52), fill=(130, 85, 50)); d.ellipse((x0+4, 36, x0+12, 48), fill=(235, 190, 150))
+        elif nm == 'safari':       # chapeu de explorador
+            d.rectangle((4, 15, 76, 22), fill=(168, 150, 100)); d.rectangle((18, 1, 62, 15), fill=(196, 178, 124)); d.rectangle((18, 10, 62, 15), fill=(92, 110, 60)); d.rectangle((26, -2, 54, 1), fill=(196, 178, 124))
+        elif nm == 'hair70':       # cabeleira anos 70 com costeletas
+            c = (45, 30, 22)
+            d.rectangle((8, 12, 68, 26), fill=c); d.polygon([(8, 14), (22, 5), (78, 5), (70, 16)], fill=c)
+            d.rectangle((4, 18, 14, 52), fill=c); d.rectangle((62, 18, 72, 44), fill=c); d.rectangle((14, 50, 18, 58), fill=c)
+        elif nm == 'redjersey':    # camisa vermelha de futebol, numero 3
+            d.rectangle((10, 63, 66, 80), fill=(205, 30, 40)); d.polygon([(30, 63), (38, 70), (46, 63)], fill=(250, 250, 250))
+            d.rectangle((48, 67, 58, 69), fill=(255, 255, 255)); d.rectangle((48, 71, 58, 73), fill=(255, 255, 255)); d.rectangle((48, 75, 58, 77), fill=(255, 255, 255)); d.rectangle((55, 67, 58, 77), fill=(255, 255, 255))
         elif nm == 'helmet':
             d.rectangle((12, 8, 72, 18), fill=(240, 190, 40)); d.rectangle((10, 18, 66, 24), fill=(215, 160, 30))
 
@@ -2613,4 +2629,127 @@ KINDS.update({
  'taylor': (wrap(_tay_mascot), _mk(('TAYLOR SWIFT', '1989'), 'chime', 100)),
  'forro': (wrap(_forro_mascot), _mk(('FORRO', '1912'), 'chime', 112)),
  'nota2': (wrap(_nota_mascot), _mk(('NOTA DE R$2', '2001'), 'chime', 92)),
+})
+
+# --- 14/12 Dia do Macaco: floresta, cipos, bananas, saguis, nota de 20, pedra quebrando caju
+def _monkey_little(d, x, y, fur, belly, s=1.0):
+    q_ = lambda v: int(v*s)
+    d.line([(x + q_(16), y + q_(16)), (x + q_(26), y + q_(10)), (x + q_(24), y + q_(2))], fill=fur, width=3)
+    d.rectangle((x, y + q_(10), x + q_(18), y + q_(28)), fill=fur); d.rectangle((x + q_(4), y + q_(16), x + q_(14), y + q_(28)), fill=belly)
+    d.rectangle((x + q_(1), y - q_(6), x + q_(17), y + q_(10)), fill=fur); d.rectangle((x + q_(4), y - q_(2), x + q_(14), y + q_(9)), fill=belly)
+    d.rectangle((x - q_(3), y - q_(3), x + q_(1), y + q_(3)), fill=fur); d.rectangle((x + q_(17), y - q_(3), x + q_(21), y + q_(3)), fill=fur)
+    d.rectangle((x + q_(6), y, x + q_(7), y + 2), fill=(20, 12, 10)); d.rectangle((x + q_(11), y, x + q_(12), y + 2), fill=(20, 12, 10))
+
+def _macaco_mascot(cv, d, base, th, t, talking, jump, ci, ctx, md=None):
+    d.rectangle((246, G - 170, 260, G), fill=(105, 70, 40))
+    for k, (lx, ly) in enumerate(((222, G - 186), (244, G - 198), (210, G - 166), (250, G - 170))):
+        d.ellipse((lx, ly, lx + 40, ly + 28), fill=(50, 140, 70) if k % 2 else (70, 165, 80))
+    d.rectangle((160, G - 120, 248, G - 114), fill=(105, 70, 40))
+    for k in range(3):
+        vx = 100 + k*38; sw = int(math.sin(t*1.8 + k)*5)
+        d.line([(vx, G - 210), (vx + sw, G - 175 + k*6)], fill=(70, 130, 60), width=2)
+    for k in range(3):
+        bx = 224 + k*7; d.arc((bx, G - 110, bx + 16, G - 90), 20, 160, fill=(250, 215, 60), width=4)
+    if ci == 3:   # sagui-leaozinho na palma
+        _monkey_little(d, 182, G - 150 + int(math.sin(t*4)*2), (170, 140, 80), (225, 200, 140), 0.8)
+    elif ci == 4: # muriqui grande
+        _monkey_little(d, 164, G - 52, (200, 170, 120), (90, 70, 60), 1.8)
+    elif ci == 5: # mico-leao-dourado + nota de 20
+        _monkey_little(d, 188, G - 148, (240, 150, 30), (255, 200, 100), 1.2)
+        d.rectangle((150, G - 70, 218, G - 36), fill=(235, 205, 90), outline=(150, 110, 30), width=2)
+        for seg in (((158, G - 62), (170, G - 62), (170, G - 53), (158, G - 53), (158, G - 44), (170, G - 44)), ((176, G - 62), (188, G - 62), (188, G - 44), (176, G - 44), (176, G - 62))):
+            d.line(list(seg), fill=(110, 80, 20), width=3)
+        d.ellipse((194, G - 62, 212, G - 44), fill=(240, 150, 30))
+    else:
+        sw = int(math.sin(t*2.4)*10)
+        d.line([(196, G - 116), (196 + sw, G - 100)], fill=(70, 45, 25), width=3)
+        _monkey_little(d, 188 + sw, G - 94, (130, 85, 50), (235, 190, 150), 1.1)
+    if ci >= 6:   # macaco-prego quebrando castanha com pedra
+        up = (t*2.2) % 1 < 0.6
+        d.rectangle((150, G - 12, 200, G), fill=(130, 130, 140)); d.ellipse((168, G - 20, 180, G - 11), fill=(190, 130, 60))
+        _monkey_little(d, 202, G - 30, (110, 75, 45), (230, 200, 160), 1.0)
+        d.rectangle((168, G - (52 if up else 30), 190, G - (38 if up else 17)), fill=(150, 150, 162), outline=(80, 80, 90), width=2)
+        if not up:
+            for dx in (-10, 26): d.line([(178 + dx, G - 24), (178 + dx + (-6 if dx < 0 else 6), G - 32)], fill=(255, 240, 150), width=2)
+    _std_place(cv, d, base, th, t, talking, jump, ci, ctx, a=10)
+
+# --- 14/12 Apollo 17: solo lunar, modulo, jipe, Terra, pegadas, rochas, foguete noturno
+def _lunar17_mascot(cv, d, base, th, t, talking, jump, ci, ctx, md=None):
+    d.ellipse((232, G - 205, 264, G - 173), fill=(60, 130, 220)); d.rectangle((240, G - 197, 250, G - 190), fill=(70, 180, 100)); d.rectangle((248, G - 186, 258, G - 181), fill=(240, 240, 250))
+    d.rectangle((0, G - 2, 270, G + 3), fill=(150, 150, 160))
+    for cx, w in ((96, 22), (150, 14), (240, 26)):
+        d.ellipse((cx, G - 3, cx + w, G + 3), fill=(105, 105, 118))
+    for k in range(6):
+        fx = 92 + k*13; d.ellipse((fx, G - 2 - (k % 2)*3, fx + 7, G + 1 - (k % 2)*3), fill=(90, 90, 104))
+    if ci == 5:   # foguete subindo a noite
+        u = (t*0.35) % 1; ry = G - 30 - int(u*85)
+        d.rectangle((192, ry - 46, 208, ry), fill=(240, 240, 245)); d.polygon([(192, ry - 46), (200, ry - 62), (208, ry - 46)], fill=(220, 60, 60))
+        d.rectangle((192, ry - 30, 208, ry - 26), fill=(30, 30, 40)); d.polygon([(192, ry - 12), (184, ry + 2), (192, ry)], fill=(200, 60, 60)); d.polygon([(208, ry - 12), (216, ry + 2), (208, ry)], fill=(200, 60, 60))
+        fl = int(t*14) % 3
+        d.polygon([(193, ry), (200, ry + 26 + fl*5), (207, ry)], fill=(255, 190, 50)); d.polygon([(196, ry), (200, ry + 13 + fl*3), (204, ry)], fill=(255, 245, 170))
+        d.rectangle((176, G - 14, 226, G - 2), fill=(70, 70, 82))
+    elif ci == 6: # orbita Artemis
+        d.ellipse((168, G - 110, 236, G - 42), fill=(175, 175, 186)); d.ellipse((182, G - 96, 196, G - 82), fill=(130, 130, 142)); d.ellipse((208, G - 72, 222, G - 60), fill=(130, 130, 142))
+        a = t*1.8; ox = 202 + int(math.cos(a)*52); oy = G - 76 + int(math.sin(a)*24)
+        d.ellipse((148, G - 102, 256, G - 50), outline=(255, 230, 120), width=1)
+        d.rectangle((ox - 6, oy - 4, ox + 6, oy + 4), fill=(245, 245, 250)); d.rectangle((ox - 14, oy - 2, ox - 6, oy + 2), fill=(70, 110, 220)); d.rectangle((ox + 6, oy - 2, ox + 14, oy + 2), fill=(70, 110, 220))
+    else:
+        lx, ly = 196, G - 50
+        d.rectangle((lx, ly, lx + 46, ly + 26), fill=(214, 178, 70)); d.rectangle((lx + 8, ly - 18, lx + 38, ly), fill=(215, 215, 225)); d.rectangle((lx + 16, ly - 12, lx + 30, ly - 4), fill=(40, 40, 60))
+        for ox in (-9, 55): d.line([(lx + (5 if ox < 0 else 41), ly + 24), (lx + ox, G)], fill=(180, 180, 190), width=3)
+        d.line([(lx + 2, ly), (lx + 2, ly + 40)], fill=(150, 150, 160), width=2)
+    if ci in (2, 3):   # jipe lunar
+        jx = 110 + int(((t*30) % 70))
+        jy = G - 22 + (1 if int(t*8) % 2 else 0)
+        d.rectangle((jx, jy, jx + 46, jy + 9), fill=(200, 200, 212)); d.rectangle((jx + 6, jy - 14, jx + 12, jy), fill=(90, 90, 105)); d.line([(jx + 38, jy), (jx + 38, jy - 20)], fill=(180, 180, 190), width=2); d.ellipse((jx + 30, jy - 30, jx + 48, jy - 20), fill=(240, 200, 80))
+        for wx in (jx - 4, jx + 34): d.ellipse((wx, jy + 6, wx + 16, jy + 22), fill=(45, 45, 55), outline=(150, 150, 160), width=2)
+        if ci == 2: d.ellipse((116, G - 8, 148, G + 2), fill=(235, 130, 40))
+    if ci == 4:        # rochas lunares
+        for k, (rx, ry) in enumerate(((120, 14), (142, 20), (166, 12), (132, 34))):
+            d.polygon([(rx, G - ry), (rx + 9, G - ry - 9), (rx + 20, G - ry - 4), (rx + 17, G - ry + 10), (rx + 3, G - ry + 10)], fill=(120 + k*22, 118 + k*20, 130 + k*20), outline=(60, 60, 75))
+    if ci in (0, 1, 7):  # bandeira listrada (sem brasao)
+        d.rectangle((150, G - 80, 153, G), fill=(220, 220, 225))
+        for k in range(5): d.rectangle((153, G - 80 + k*5, 184, G - 76 + k*5), fill=(210, 50, 60) if k % 2 == 0 else (245, 245, 245))
+        d.rectangle((153, G - 80, 166, G - 70), fill=(50, 70, 150))
+    for k in range(5):
+        sx = 100 + k*37; sy = G - 180 - (k % 2)*22
+        if int(t*3 + k) % 3: d.rectangle((sx, sy, sx + 2, sy + 2), fill=(255, 255, 255))
+    _std_place(cv, d, base, th, t, talking, jump, ci, ctx, a=14)
+
+# --- 14/12 Gol Iluminado 1975: trave, rede, torcida, raio de sol, bola
+def _iluminado_mascot(cv, d, base, th, t, talking, jump, ci, ctx, md=None):
+    for r in range(3):
+        for k in range(30):
+            cx = 2 + k*9 + (r % 2)*4; cy = G - 186 + r*9 + (1 if int(t*5 + k) % 3 == 0 else 0)
+            d.rectangle((cx, cy, cx + 5, cy + 6), fill=((205, 35, 45), (245, 245, 245), (40, 70, 160), (205, 35, 45))[(k*3 + r) % 4])
+    if ci in (0, 5, 7):
+        ov = Image.new('RGBA', (LW, LH), (0, 0, 0, 0)); od = ImageDraw.Draw(ov)
+        a = 95 + int(math.sin(t*5)*25)
+        od.polygon([(120, 0), (150, 0), (214, G), (164, G)], fill=(255, 235, 130, a))
+        od.ellipse((162, G - 8, 218, G + 4), fill=(255, 245, 170, 170))
+        cv.alpha_composite(ov)
+    gx0, gx1, gy = 150, 260, G - 100
+    for x in range(gx0 + 8, gx1, 12): d.line([(x, gy), (x, G)], fill=(190, 195, 210), width=1)
+    for y in range(gy + 10, G, 12): d.line([(gx0, y), (gx1, y)], fill=(190, 195, 210), width=1)
+    d.rectangle((gx0 - 3, gy - 3, gx0 + 2, G), fill=(250, 250, 250)); d.rectangle((gx1 - 2, gy - 3, gx1 + 3, G), fill=(250, 250, 250)); d.rectangle((gx0 - 3, gy - 3, gx1 + 3, gy + 2), fill=(250, 250, 250))
+    if ci in (4, 5):
+        u = (t*0.7) % 1
+        if ci == 4: bx = 108 + int(u*80); by = G - 12 - int(math.sin(u*math.pi)*120)
+        else: bx = 180 + int(u*56); by = G - 120 + int(u*80)
+    elif ci == 6:
+        bx = 196 + int(math.sin(t*3)*12); by = G - 56
+        for ox in (-20, 14):
+            d.rectangle((bx + ox, by - 6, bx + ox + 14, by + 12), fill=(245, 190, 50), outline=(120, 80, 20))
+    else:
+        bx = 170; by = G - 12 - int(abs(math.sin(t*3))*14)
+    d.ellipse((bx - 9, by - 9, bx + 9, by + 9), fill=(250, 250, 250), outline=(30, 30, 30), width=2); d.rectangle((bx - 3, by - 3, bx + 3, by + 3), fill=(30, 30, 30))
+    if ci >= 7:
+        tx, ty = 108, G - 62 + int(math.sin(t*3)*4)
+        d.rectangle((tx, ty, tx + 26, ty + 22), fill=(245, 200, 50)); d.rectangle((tx - 6, ty + 3, tx, ty + 12), fill=(245, 200, 50)); d.rectangle((tx + 26, ty + 3, tx + 32, ty + 12), fill=(245, 200, 50)); d.rectangle((tx + 9, ty + 22, tx + 17, ty + 32), fill=(215, 170, 40)); d.rectangle((tx + 3, ty + 32, tx + 23, ty + 38), fill=(120, 80, 40))
+    _std_place(cv, d, base, th, t, talking, jump, ci, ctx, a=16)
+
+KINDS.update({
+ 'macaco': (wrap(_macaco_mascot), _mk(('DIA DO MACACO', 'IDADE DA PEDRA'), 'chime', 108)),
+ 'lunar17': (wrap(_lunar17_mascot), _mk(('APOLLO 17', '1972'), 'chime', 92)),
+ 'iluminado': (wrap(_iluminado_mascot), _mk(('GOL ILUMINADO', 'INTER CAMPEÃO'), 'applause', 108)),
 })
