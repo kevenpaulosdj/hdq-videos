@@ -1,0 +1,224 @@
+{
+ "name": "niemeyer",
+ "theme": "generic",
+ "mkind": "niemeyer",
+ "face": "happy",
+ "dress": [
+  "grayhair",
+  "glasses",
+  "hardhat"
+ ],
+ "label": "DIA DO ARQUITETO",
+ "theme_cfg": {
+  "acc": [
+   240,
+   225,
+   160
+  ],
+  "kick": [
+   255,
+   255,
+   255
+  ],
+  "panel": [
+   20,
+   30,
+   50,
+   232
+  ],
+  "border": [
+   240,
+   225,
+   160
+  ],
+  "mascot": [
+   230,
+   190,
+   150
+  ],
+  "accessory": "none",
+  "bpm": 92,
+  "brand": [
+   255,
+   255,
+   255
+  ],
+  "sky_top": [
+   90,
+   150,
+   220
+  ],
+  "sky_bot": [
+   200,
+   225,
+   245
+  ],
+  "stars": false,
+  "hills": [
+   80,
+   150,
+   110
+  ],
+  "ground": [
+   110,
+   160,
+   90
+  ],
+  "ped": [
+   100,
+   150,
+   80
+  ],
+  "cloud": [
+   255,
+   255,
+   255
+  ]
+ },
+ "cards": [
+  [
+   "desenhou os prédios da capital do Brasil sem gostar de linha reta! Hoje é o Dia do Arquiteto e Urbanista, em homenagem a Oscar Niemeyer. São sete fatos, e o último é sobre a idade dele.",
+   [
+    [
+     "hook",
+     "Ele fugia da *linha reta*!"
+    ],
+    [
+     "kicker",
+     "HOJE, 15 DE DEZEMBRO"
+    ],
+    [
+     "kicker",
+     "É O"
+    ],
+    [
+     "title",
+     "DIA DO ARQUITETO"
+    ]
+   ]
+  ],
+  [
+   "Um: Oscar Niemeyer nasceu em quinze de dezembro de mil novecentos e sete, no Rio de Janeiro. Por isso a data é a dele.",
+   [
+    [
+     "text",
+     "Fato *1*: nasceu em *1907*."
+    ],
+    [
+     "text",
+     "No *Rio de Janeiro*."
+    ],
+    [
+     "text",
+     "Em *15/12*: a data é *dele*."
+    ]
+   ]
+  ],
+  [
+   "Dois: ele fez mais de seiscentos projetos pelo mundo. Prédios, igrejas, museus e até a passarela do samba.",
+   [
+    [
+     "text",
+     "Fato *2*: mais de *600* projetos."
+    ],
+    [
+     "text",
+     "Prédios, *igrejas*, museus."
+    ],
+    [
+     "text",
+     "Até a passarela do *samba*."
+    ]
+   ]
+  ],
+  [
+   "Três: em Brasília, ele desenhou o Palácio da Alvorada, o Congresso Nacional e a Catedral. Prédios que parecem esculturas de concreto.",
+   [
+    [
+     "text",
+     "Fato *3*: o *Alvorada*."
+    ],
+    [
+     "text",
+     "O *Congresso* e a *Catedral*."
+    ],
+    [
+     "text",
+     "Esculturas de *concreto*."
+    ]
+   ]
+  ],
+  [
+   "Quatro: o Sambódromo do Rio também é obra dele. E o Museu de Arte Contemporânea de Niterói, que parece um disco voador, abriu em mil novecentos e noventa e um.",
+   [
+    [
+     "text",
+     "Fato *4*: o *Sambódromo*."
+    ],
+    [
+     "text",
+     "O museu de *Niterói*."
+    ],
+    [
+     "text",
+     "Aberto em *1991*."
+    ]
+   ]
+  ],
+  [
+   "Cinco: depois do golpe militar de mil novecentos e sessenta e quatro, ele foi para a França e abriu um escritório em Paris, na avenida Champs-Élysées, em mil novecentos e setenta e dois.",
+   [
+    [
+     "text",
+     "Fato *5*: golpe de *1964*."
+    ],
+    [
+     "text",
+     "Foi pra *França*."
+    ],
+    [
+     "text",
+     "Escritório nos *Champs-Élysées*."
+    ]
+   ]
+  ],
+  [
+   "Seis: em mil novecentos e oitenta e oito, ele ganhou o Pritzker, o Nobel da arquitetura. E participou do projeto da sede da ONU, em Nova York.",
+   [
+    [
+     "text",
+     "Fato *6*: *Pritzker* em 1988."
+    ],
+    [
+     "text",
+     "O *Nobel* da arquitetura."
+    ],
+    [
+     "text",
+     "Projeto da *ONU*, em Nova York."
+    ]
+   ]
+  ],
+  [
+   "Sete: ele morreu em cinco de dezembro de dois mil e doze, aos cento e quatro anos, dez dias antes de completar cento e cinco. Qual obra dele você mais gosta? Comenta! Segue pra saber o que se comemora amanhã. E tudo isso aconteceu porque, com uma caneta na mão, ele",
+   [
+    [
+     "text",
+     "Fato *7*: morreu aos *104* anos."
+    ],
+    [
+     "text",
+     "A *10 dias* dos 105."
+    ],
+    [
+     "text",
+     "Qual obra você mais *gosta*? Comenta!"
+    ],
+    [
+     "text",
+     "Segue pra saber *o que se comemora amanhã*!"
+    ]
+   ]
+  ]
+ ]
+}

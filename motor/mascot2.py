@@ -81,6 +81,10 @@ def _dress(d, names, t):
         elif nm == 'redjersey':    # camisa vermelha de futebol, numero 3
             d.rectangle((10, 63, 66, 80), fill=(205, 30, 40)); d.polygon([(30, 63), (38, 70), (46, 63)], fill=(250, 250, 250))
             d.rectangle((48, 67, 58, 69), fill=(255, 255, 255)); d.rectangle((48, 71, 58, 73), fill=(255, 255, 255)); d.rectangle((48, 75, 58, 77), fill=(255, 255, 255)); d.rectangle((55, 67, 58, 77), fill=(255, 255, 255))
+        elif nm == 'bluejersey':   # camisa azul de jogador, gola branca
+            d.rectangle((10, 63, 66, 80), fill=(40, 90, 200)); d.polygon([(30, 63), (38, 70), (46, 63)], fill=(250, 250, 250)); d.rectangle((10, 63, 16, 80), fill=(210, 40, 50)); d.rectangle((60, 63, 66, 80), fill=(210, 40, 50))
+        elif nm == 'hardhat':      # capacete de obra branco + prancheta de projeto
+            d.rectangle((12, 6, 70, 18), fill=(250, 250, 250)); d.rectangle((6, 16, 76, 22), fill=(235, 235, 240)); d.rectangle((38, 2, 46, 8), fill=(230, 60, 50))
         elif nm == 'helmet':
             d.rectangle((12, 8, 72, 18), fill=(240, 190, 40)); d.rectangle((10, 18, 66, 24), fill=(215, 160, 30))
 
@@ -2752,4 +2756,77 @@ KINDS.update({
  'macaco': (wrap(_macaco_mascot), _mk(('DIA DO MACACO', 'IDADE DA PEDRA'), 'chime', 108)),
  'lunar17': (wrap(_lunar17_mascot), _mk(('APOLLO 17', '1972'), 'chime', 92)),
  'iluminado': (wrap(_iluminado_mascot), _mk(('GOL ILUMINADO', 'INTER CAMPEÃO'), 'applause', 108)),
+})
+
+
+# --- 15/12 Bosman: gramado, trave, bola, bandeira da Europa, martelo de juiz, papeis do contrato
+def _bosman_mascot(cv, d, base, th, t, talking, jump, ci, ctx, md=None):
+    d.rectangle((0, G - 4, 270, G + 4), fill=(60, 150, 70))
+    for k in range(0, 270, 30): d.rectangle((k, G - 4, k + 14, G + 4), fill=(70, 165, 80))
+    for k in range(3):
+        for x in range(2, 270, 9):
+            d.rectangle((x, G - 188 + k*9, x + 5, G - 182 + k*9), fill=((40, 70, 160), (245, 245, 245), (205, 35, 45))[(x//9 + k) % 3])
+    if ci in (4, 5, 6, 7):   # bandeira da Europa (circulo de estrelas) + colunas do tribunal
+        d.rectangle((150, G - 150, 246, G - 84), fill=(30, 70, 170), outline=(240, 240, 240), width=2)
+        for k in range(12):
+            a = k*math.pi/6 + t*0.6; sx = 198 + int(math.cos(a)*24); sy = G - 117 + int(math.sin(a)*24)
+            d.rectangle((sx - 2, sy - 2, sx + 2, sy + 2), fill=(250, 210, 40))
+        for cx in (156, 190, 224): d.rectangle((cx, G - 80, cx + 12, G - 6), fill=(225, 220, 205)); d.rectangle((cx - 3, G - 84, cx + 15, G - 80), fill=(205, 200, 185))
+    if ci in (0, 1, 2, 3, 7):   # trave
+        gx0, gx1, gy = 150, 256, G - 88
+        for x in range(gx0 + 8, gx1, 12): d.line([(x, gy), (x, G)], fill=(190, 195, 210), width=1)
+        for y in range(gy + 10, G, 12): d.line([(gx0, y), (gx1, y)], fill=(190, 195, 210), width=1)
+        d.rectangle((gx0 - 3, gy - 3, gx0 + 2, G), fill=(250, 250, 250)); d.rectangle((gx1 - 2, gy - 3, gx1 + 3, G), fill=(250, 250, 250)); d.rectangle((gx0 - 3, gy - 3, gx1 + 3, gy + 2), fill=(250, 250, 250))
+    if ci in (2, 3):   # contrato e dinheiro
+        px, py = 112, G - 150 + int(math.sin(t*2)*4)
+        d.rectangle((px, py, px + 40, py + 54), fill=(245, 245, 240), outline=(120, 120, 120), width=1)
+        for k in range(5): d.rectangle((px + 5, py + 8 + k*8, px + 35, py + 10 + k*8), fill=(150, 150, 160))
+        d.rectangle((px + 22, py + 42, px + 36, py + 48), fill=(205, 35, 45))
+        if ci == 3:
+            d.line([(px - 6, py - 6), (px + 46, py + 60)], fill=(230, 40, 50), width=4); d.line([(px + 46, py - 6), (px - 6, py + 60)], fill=(230, 40, 50), width=4)
+    if ci in (5, 6):   # martelo de juiz batendo
+        down = (t*2) % 1 < 0.2; hy = G - 30 if down else G - 52
+        d.rectangle((120, hy, 150, hy + 14), fill=(120, 75, 40), outline=(60, 35, 15), width=1); d.rectangle((132, hy + 14, 138, hy + 38), fill=(150, 100, 55))
+        d.rectangle((110, G - 12, 160, G - 4), fill=(90, 55, 30))
+        if down:
+            for dx in (-12, 26): d.line([(135 + dx, G - 14), (135 + dx, G - 24)], fill=(255, 240, 150), width=2)
+    bx = 100 + int(((t*0.6) % 1)*70) if ci in (0, 1, 4, 7) else 120; by = G - 10 - int(abs(math.sin(t*3))*12)
+    d.ellipse((bx - 8, by - 8, bx + 8, by + 8), fill=(250, 250, 250), outline=(30, 30, 30), width=2); d.rectangle((bx - 3, by - 3, bx + 3, by + 3), fill=(30, 30, 30))
+    _std_place(cv, d, base, th, t, talking, jump, ci, ctx, a=14)
+
+# --- 15/12 Niemeyer: Brasilia (cupulas do Congresso, Catedral, Alvorada), curvas de concreto, prancheta
+def _niemeyer_mascot(cv, d, base, th, t, talking, jump, ci, ctx, md=None):
+    con = (232, 230, 222); sh = (190, 188, 180)
+    d.rectangle((0, G - 6, 270, G + 4), fill=(120, 170, 90))
+    d.ellipse((222, G - 190, 254, G - 158), fill=(255, 225, 120))   # sol
+    if ci in (0, 3, 7):   # Congresso: duas torres + duas cupulas
+        d.rectangle((158, G - 120, 170, G - 8), fill=sh); d.rectangle((172, G - 120, 184, G - 8), fill=con)
+        for k in range(10): d.rectangle((160, G - 116 + k*10, 168, G - 112 + k*10), fill=(90, 130, 170)); d.rectangle((174, G - 116 + k*10, 182, G - 112 + k*10), fill=(90, 130, 170))
+        d.rectangle((110, G - 20, 262, G - 8), fill=con)
+        d.pieslice((120, G - 52, 170, G - 8 + 14), 180, 360, fill=con, outline=sh)   # cupula aberta pra cima
+        d.pieslice((200, G - 48, 252, G + 6), 0, 180, fill=con, outline=sh)       # cupula virada
+    if ci in (1, 5, 6):   # Catedral: coroa de pilares curvos
+        for k in range(8):
+            bx = 190 + (k - 3.5)*7; d.line([(int(bx), G - 8), (int(190 + (k - 3.5)*3.2), G - 98)], fill=con, width=5)
+        d.ellipse((172, G - 108, 208, G - 92), outline=sh, width=2); d.rectangle((168, G - 14, 212, G - 6), fill=sh)
+        d.rectangle((188, G - 138, 192, G - 100), fill=con); d.rectangle((184, G - 130, 196, G - 127), fill=con)
+    if ci in (2, 4):   # Alvorada: colunas em curva + MAC (disco) ou Sambodromo
+        if ci == 2:
+            d.rectangle((120, G - 74, 262, G - 66), fill=con)
+            for k in range(7):
+                cx = 128 + k*20; d.polygon([(cx, G - 66), (cx + 8, G - 66), (cx + 12, G - 40), (cx + 4, G - 8), (cx - 2, G - 40)], fill=con, outline=sh)
+            d.rectangle((120, G - 10, 262, G - 6), fill=(90, 150, 200))
+        else:
+            d.ellipse((130, G - 60, 250, G - 32), fill=con, outline=sh, width=2); d.rectangle((182, G - 34, 198, G - 8), fill=sh)
+            d.arc((130, G - 36, 250, G + 20), 200, 340, fill=(190, 60, 60), width=4)
+    if ci == 6:   # globo ONU
+        d.ellipse((124, G - 100, 152, G - 72), fill=(70, 140, 220)); d.line([(124, G - 86), (152, G - 86)], fill=(255, 255, 255), width=1); d.line([(138, G - 100), (138, G - 72)], fill=(255, 255, 255), width=1)
+    if ci in (0, 4, 7):   # curva desenhada subindo
+        for k in range(14):
+            a = (k/13)*math.pi + t*0.8; d.rectangle((100 + int(k*9), G - 160 - int(math.sin(a)*18), 103 + int(k*9), G - 157 - int(math.sin(a)*18)), fill=(255, 255, 255))
+    _std_place(cv, d, base, th, t, talking, jump, ci, ctx, a=10)
+
+KINDS.update({
+ 'bosman': (wrap(_bosman_mascot), _mk(('DECISÃO BOSMAN', '1995'), 'applause', 108)),
+ 'niemeyer': (wrap(_niemeyer_mascot), _mk(('NIEMEYER', '1907'), 'chime', 92)),
 })

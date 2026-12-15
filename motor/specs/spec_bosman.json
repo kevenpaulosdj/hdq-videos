@@ -1,0 +1,219 @@
+{
+ "name": "bosman",
+ "theme": "generic",
+ "mkind": "bosman",
+ "face": "happy",
+ "dress": [
+  "hair70",
+  "bluejersey"
+ ],
+ "label": "DECISÃO BOSMAN: 31 ANOS",
+ "theme_cfg": {
+  "acc": [
+   255,
+   215,
+   60
+  ],
+  "kick": [
+   255,
+   255,
+   255
+  ],
+  "panel": [
+   12,
+   22,
+   52,
+   232
+  ],
+  "border": [
+   255,
+   215,
+   60
+  ],
+  "mascot": [
+   230,
+   190,
+   150
+  ],
+  "accessory": "none",
+  "bpm": 108,
+  "brand": [
+   255,
+   255,
+   255
+  ],
+  "sky_top": [
+   20,
+   40,
+   110
+  ],
+  "sky_bot": [
+   60,
+   110,
+   190
+  ],
+  "stars": true,
+  "hills": [
+   30,
+   90,
+   60
+  ],
+  "ground": [
+   40,
+   120,
+   60
+  ],
+  "ped": [
+   30,
+   110,
+   50
+  ],
+  "cloud": [
+   200,
+   215,
+   240
+  ]
+ },
+ "cards": [
+  [
+   "um jogador belga quase desconhecido venceu os cartolas da Europa inteira! Hoje faz trinta e um anos da decisão Bosman. São sete fatos, e o último mudou o futebol para sempre.",
+   [
+    [
+     "hook",
+     "Um *desconhecido* venceu a Europa!"
+    ],
+    [
+     "kicker",
+     "15 DE DEZEMBRO DE 1995"
+    ],
+    [
+     "kicker",
+     "A DECISÃO"
+    ],
+    [
+     "title",
+     "BOSMAN"
+    ]
+   ]
+  ],
+  [
+   "Um: Jean-Marc Bosman era um meio-campista belga, do Liège. Não era craque famoso, longe disso.",
+   [
+    [
+     "text",
+     "Fato *1*: um *belga* comum."
+    ],
+    [
+     "text",
+     "Meio-campista do *Liège*."
+    ],
+    [
+     "text",
+     "Nada de *craque*."
+    ]
+   ]
+  ],
+  [
+   "Dois: em mil novecentos e noventa, o contrato dele acabou, e o clube ofereceu renovar cortando o salário em mais de dois terços.",
+   [
+    [
+     "text",
+     "Fato *2*: contrato *acabou*, em 1990."
+    ],
+    [
+     "text",
+     "Proposta: salário *cortado*."
+    ],
+    [
+     "text",
+     "Mais de *2/3* a menos."
+    ]
+   ]
+  ],
+  [
+   "Três: ele recusou e quis ir para o Dunkerque, da França. Mas o Liège exigiu uma taxa de transferência, mesmo com o contrato vencido. E o negócio travou.",
+   [
+    [
+     "text",
+     "Fato *3*: ele quis ir pro *Dunkerque*."
+    ],
+    [
+     "text",
+     "O Liège exigiu uma *taxa*."
+    ],
+    [
+     "text",
+     "Contrato vencido, *negócio travado*."
+    ]
+   ]
+  ],
+  [
+   "Quatro: sem clube, ele foi punido pela federação e ficou sem jogar. Então fez algo ousado: levou o caso à justiça.",
+   [
+    [
+     "text",
+     "Fato *4*: *punido* pela federação."
+    ],
+    [
+     "text",
+     "Ficou *sem jogar*."
+    ],
+    [
+     "text",
+     "Foi pra *justiça*."
+    ]
+   ]
+  ],
+  [
+   "Cinco: foram cinco anos de briga, até o Tribunal de Justiça Europeu decidir a favor dele, em quinze de dezembro de mil novecentos e noventa e cinco.",
+   [
+    [
+     "text",
+     "Fato *5*: *5 anos* de briga."
+    ],
+    [
+     "text",
+     "Tribunal da *Europa* decide."
+    ],
+    [
+     "text",
+     "*Bosman* ganhou!"
+    ]
+   ]
+  ],
+  [
+   "Seis: a partir dali, jogador da União Europeia com contrato vencido podia sair de graça. E acabou o limite de estrangeiros europeus por time.",
+   [
+    [
+     "text",
+     "Fato *6*: contrato acabou, sai *de graça*."
+    ],
+    [
+     "text",
+     "Sem taxa de *transferência*."
+    ],
+    [
+     "text",
+     "Fim do limite de *europeus*."
+    ]
+   ]
+  ],
+  [
+   "Sete: o Ajax perdeu Edgar Davids e Patrick Kluivert sem receber nada. Os craques passaram a mandar no próprio destino. Bosman merecia uma estátua? Comenta! Segue pra saber o que se comemora amanhã. E o futebol mudou porque, naquele dia,",
+   [
+    [
+     "text",
+     "Fato *7*: Davids e Kluivert *de graça*."
+    ],
+    [
+     "text",
+     "Bosman merecia uma *estátua*? Comenta!"
+    ],
+    [
+     "text",
+     "Segue pra saber *o que se comemora amanhã*!"
+    ]
+   ]
+  ]
+ ]
+}
