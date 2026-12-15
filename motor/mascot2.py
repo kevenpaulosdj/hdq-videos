@@ -85,6 +85,21 @@ def _dress(d, names, t):
             d.rectangle((10, 63, 66, 80), fill=(40, 90, 200)); d.polygon([(30, 63), (38, 70), (46, 63)], fill=(250, 250, 250)); d.rectangle((10, 63, 16, 80), fill=(210, 40, 50)); d.rectangle((60, 63, 66, 80), fill=(210, 40, 50))
         elif nm == 'hardhat':      # capacete de obra branco + prancheta de projeto
             d.rectangle((12, 6, 70, 18), fill=(250, 250, 250)); d.rectangle((6, 16, 76, 22), fill=(235, 235, 240)); d.rectangle((38, 2, 46, 8), fill=(230, 60, 50))
+        elif nm == 'blackjersey':  # camisa preta e branca de time, gola branca, escudo
+            d.rectangle((10, 63, 66, 80), fill=(22, 22, 26)); d.polygon([(30, 63), (38, 70), (46, 63)], fill=(250, 250, 250)); d.rectangle((10, 63, 15, 80), fill=(250, 250, 250)); d.rectangle((61, 63, 66, 80), fill=(250, 250, 250))
+            d.rectangle((46, 70, 56, 78), fill=(250, 250, 250), outline=(120, 120, 120))
+        elif nm == 'beethovenhair':  # cabeleira grisalha selvagem
+            c = (150, 150, 158); c2 = (190, 190, 198)
+            d.polygon([(4, 30), (6, 12), (18, 2), (30, 10), (42, -2), (56, 8), (68, 0), (78, 12), (80, 30), (68, 22), (10, 22)], fill=c)
+            d.rectangle((2, 20, 14, 52), fill=c); d.rectangle((62, 20, 76, 50), fill=c)
+            for x0 in (14, 30, 46, 60): d.rectangle((x0, 6, x0 + 4, 16), fill=c2)
+        elif nm == 'cravat':   # lenco branco no pescoco
+            d.polygon([(26, 66), (50, 66), (46, 84), (38, 78), (30, 84)], fill=(250, 250, 248)); d.rectangle((26, 64, 50, 68), fill=(225, 225, 220))
+        elif nm == 'tricorn':  # chapeu de tres pontas colonial + escarapela
+            d.polygon([(6, 18), (22, 2), (64, 2), (80, 18), (62, 14), (22, 14)], fill=(38, 34, 44)); d.rectangle((22, 12, 62, 16), fill=(60, 54, 70))
+            d.rectangle((54, 6, 60, 12), fill=(210, 50, 55)); d.rectangle((56, 8, 58, 10), fill=(250, 250, 250))
+        elif nm == 'soot':     # fuligem no rosto
+            d.rectangle((14, 52, 24, 58), fill=(40, 36, 36)); d.rectangle((52, 52, 62, 58), fill=(40, 36, 36)); d.rectangle((30, 28, 46, 31), fill=(40, 36, 36))
         elif nm == 'helmet':
             d.rectangle((12, 8, 72, 18), fill=(240, 190, 40)); d.rectangle((10, 18, 66, 24), fill=(215, 160, 30))
 
@@ -2829,4 +2844,101 @@ def _niemeyer_mascot(cv, d, base, th, t, talking, jump, ci, ctx, md=None):
 KINDS.update({
  'bosman': (wrap(_bosman_mascot), _mk(('DECISÃO BOSMAN', '1995'), 'applause', 108)),
  'niemeyer': (wrap(_niemeyer_mascot), _mk(('NIEMEYER', '1907'), 'chime', 92)),
+})
+
+
+# --- 16/12: Corinthians bi mundial (Yokohama), Beethoven (batismo/nascimento), Boston Tea Party
+def _crowd(d, t, y0=G - 190, rows=3):
+    for k in range(rows):
+        for x in range(2, 270, 9):
+            on = (x//9 + k + int(t*2)) % 2
+            d.rectangle((x, y0 + k*9, x + 5, y0 + k*9 + 6), fill=((250, 250, 250), (25, 25, 30))[on])
+
+def _corinthians_mascot(cv, d, base, th, t, talking, jump, ci, ctx, md=None):
+    d.rectangle((0, G - 4, 270, G + 4), fill=(55, 150, 70))
+    for k in range(0, 270, 30): d.rectangle((k, G - 4, k + 14, G + 4), fill=(66, 166, 82))
+    _crowd(d, t)
+    if ci in (1, 7):    # bandeira do Japao
+        d.rectangle((150, G - 150, 246, G - 96), fill=(250, 250, 250), outline=(120, 120, 120), width=2); d.ellipse((182, G - 138, 214, G - 108), fill=(205, 30, 45))
+        d.rectangle((146, G - 154, 150, G - 4), fill=(190, 190, 195))
+    if ci in (0, 3, 7, 2):   # trave com rede
+        gx0, gx1, gy = 150, 256, G - 88
+        for x in range(gx0 + 8, gx1, 12): d.line([(x, gy), (x, G)], fill=(190, 195, 210), width=1)
+        for y in range(gy + 10, G, 12): d.line([(gx0, y), (gx1, y)], fill=(190, 195, 210), width=1)
+        d.rectangle((gx0 - 3, gy - 3, gx0 + 2, G), fill=(250, 250, 250)); d.rectangle((gx1 - 2, gy - 3, gx1 + 3, G), fill=(250, 250, 250)); d.rectangle((gx0 - 3, gy - 3, gx1 + 3, gy + 2), fill=(250, 250, 250))
+    if ci == 2:   # placar 1 x 0
+        d.rectangle((96, G - 160, 168, G - 112), fill=(20, 22, 30), outline=(250, 250, 250), width=2)
+        d.text((108, G - 150), "1 x 0", fill=(255, 220, 60))
+    if ci == 4:   # luvas de goleiro
+        for ox in (0, 44):
+            d.rectangle((112 + ox, G - 100 + int(math.sin(t*5 + ox)*6), 142 + ox, G - 62 + int(math.sin(t*5 + ox)*6)), fill=(250, 200, 40), outline=(120, 90, 10), width=2)
+    if ci == 5:   # cartao vermelho
+        d.rectangle((150, G - 130 + int(math.sin(t*3)*4), 180, G - 80 + int(math.sin(t*3)*4)), fill=(220, 30, 40), outline=(120, 10, 20), width=2)
+    if ci == 6:   # taca
+        tx, ty = 150, G - 120 + int(math.sin(t*2)*4)
+        d.polygon([(tx, ty), (tx + 56, ty), (tx + 44, ty + 40), (tx + 12, ty + 40)], fill=(245, 200, 50), outline=(150, 110, 20))
+        d.rectangle((tx + 24, ty + 40, tx + 32, ty + 60), fill=(215, 165, 30)); d.rectangle((tx + 12, ty + 60, tx + 44, ty + 68), fill=(150, 110, 20))
+        d.rectangle((tx - 8, ty + 4, tx, ty + 20), outline=(245, 200, 50), width=3); d.rectangle((tx + 56, ty + 4, tx + 64, ty + 20), outline=(245, 200, 50), width=3)
+    if ci in (0, 1, 3, 7):
+        u = (t*0.7) % 1; bx = 100 + int(u*110) if ci != 3 else 200; by = G - 10 - int(abs(math.sin(u*math.pi))*40) if ci != 3 else G - 50
+    else:
+        bx = 120; by = G - 10 - int(abs(math.sin(t*3))*14)
+    d.ellipse((bx - 9, by - 9, bx + 9, by + 9), fill=(250, 250, 250), outline=(30, 30, 30), width=2); d.rectangle((bx - 3, by - 3, bx + 3, by + 3), fill=(30, 30, 30))
+    _std_place(cv, d, base, th, t, talking, jump, ci, ctx, a=16)
+
+def _beethoven_mascot(cv, d, base, th, t, talking, jump, ci, ctx, md=None):
+    d.rectangle((0, G - 6, 270, G + 4), fill=(110, 80, 60))
+    # piano de cauda lateral
+    d.rectangle((120, G - 56, 262, G - 40), fill=(28, 26, 34)); d.rectangle((126, G - 40, 134, G - 6), fill=(28, 26, 34)); d.rectangle((248, G - 40, 256, G - 6), fill=(28, 26, 34))
+    d.rectangle((126, G - 62, 256, G - 56), fill=(245, 245, 240))
+    for x in range(128, 256, 8):
+        d.rectangle((x, G - 62, x + 1, G - 56), fill=(30, 30, 30))
+    k = int(t*6) % 14; d.rectangle((128 + k*8, G - 62, 134 + k*8, G - 56), fill=(255, 200, 120))
+    for i in range(5):   # notas subindo
+        u = ((t*0.5 + i*0.2) % 1); nx = 140 + i*24 + int(math.sin(u*6 + i)*8); ny = G - 70 - int(u*110)
+        d.ellipse((nx, ny, nx + 8, ny + 6), fill=(250, 235, 160)); d.rectangle((nx + 7, ny - 12, nx + 8, ny + 2), fill=(250, 235, 160))
+    if ci in (1, 2):   # pergaminho / certidao
+        px, py = 118, G - 150 + int(math.sin(t*2)*3)
+        d.rectangle((px, py, px + 56, py + 62), fill=(240, 225, 185), outline=(120, 90, 50), width=2)
+        for j in range(5): d.rectangle((px + 6, py + 10 + j*9, px + 50, py + 12 + j*9), fill=(120, 95, 60))
+        d.text((px + 8, py + 46), "17/12" if ci == 1 else "1770?", fill=(150, 30, 30))
+    if ci == 4:   # orelha tapada + ondas
+        d.ellipse((140, G - 130, 176, G - 90), fill=(235, 190, 150), outline=(150, 100, 70), width=2)
+        d.line([(136, G - 134), (180, G - 86)], fill=(220, 40, 50), width=5); d.line([(180, G - 134), (136, G - 86)], fill=(220, 40, 50), width=5)
+    if ci == 5:   # coro
+        for i in range(5):
+            cx = 150 + i*20; d.rectangle((cx, G - 126, cx + 10, G - 112), fill=(235, 190, 150)); d.rectangle((cx - 2, G - 112, cx + 12, G - 90), fill=(30, 40, 90))
+    if ci == 6:   # lua
+        d.ellipse((190, G - 190, 236, G - 144), fill=(250, 245, 210)); d.ellipse((204, G - 184, 244, G - 150), fill=(20, 22, 50))
+        d.ellipse((190, G - 190, 236, G - 144), outline=(250, 245, 210), width=2)
+    _std_place(cv, d, base, th, t, talking, jump, ci, ctx, a=12)
+
+def _tea_mascot(cv, d, base, th, t, talking, jump, ci, ctx, md=None):
+    for x in range(0, LW, 2):
+        h = q(2 + math.sin(t*4 + x*0.12)*2)
+        d.rectangle((x, G - 10 - h, x + 1, G + 10), fill=(36, 90, 150))
+        if (x + int(t*30)) % 22 < 4: d.rectangle((x, G - 10 - h, x + 1, G - 9 - h), fill=(190, 220, 245))
+    # navio
+    sx = 118; bob = int(math.sin(t*2)*3)
+    d.polygon([(sx, G - 40 + bob), (sx + 140, G - 40 + bob), (sx + 124, G - 10 + bob), (sx + 16, G - 10 + bob)], fill=(110, 70, 40), outline=(60, 35, 15))
+    d.rectangle((sx + 70, G - 150 + bob, sx + 74, G - 40 + bob), fill=(90, 55, 30)); d.rectangle((sx + 30, G - 120 + bob, sx + 34, G - 40 + bob), fill=(90, 55, 30))
+    d.polygon([(sx + 36, G - 116 + bob), (sx + 66, G - 112 + bob), (sx + 66, G - 70 + bob), (sx + 36, G - 74 + bob)], fill=(240, 232, 210), outline=(150, 140, 110))
+    d.polygon([(sx + 78, G - 146 + bob), (sx + 120, G - 140 + bob), (sx + 120, G - 80 + bob), (sx + 78, G - 86 + bob)], fill=(240, 232, 210), outline=(150, 140, 110))
+    n = min(ci + 1, 6)
+    for i in range(n):   # caixas caindo no mar
+        u = ((t*0.8 + i*0.31) % 1); cx = sx + 20 + i*18; cy = G - 58 + int(u*52)
+        d.rectangle((cx, cy, cx + 14, cy + 12), fill=(150, 100, 50), outline=(70, 40, 15), width=1); d.line([(cx, cy + 6), (cx + 14, cy + 6)], fill=(70, 40, 15))
+    if ci in (3, 6, 7):   # xicara de cha
+        cx, cy = 100, G - 70 + int(math.sin(t*3)*3)
+        d.rectangle((cx, cy, cx + 20, cy + 16), fill=(250, 250, 248), outline=(120, 120, 130), width=1); d.rectangle((cx + 20, cy + 3, cx + 26, cy + 11), outline=(250, 250, 248), width=2)
+        d.rectangle((cx - 4, cy + 16, cx + 24, cy + 19), fill=(220, 220, 225))
+    if ci in (4, 5):   # bandeira colonial: listras
+        for k in range(7): d.rectangle((150, G - 190 + k*6, 230, G - 185 + k*6), fill=((205, 40, 50), (250, 250, 250))[k % 2])
+        d.rectangle((150, G - 190, 180, G - 160), fill=(40, 70, 150))
+    _std_place(cv, d, base, th, t, talking, jump, ci, ctx, a=12)
+
+KINDS.update({
+ 'corinthians': (wrap(_corinthians_mascot), _mk(('CORINTHIANS', 'BI MUNDIAL'), 'applause', 108)),
+ 'beethoven': (wrap(_beethoven_mascot), _mk(('BEETHOVEN', 'SINFONIA'), 'chime', 88)),
+ 'teaparty': (wrap(_tea_mascot), _mk(('BOSTON', '1773'), 'splash', 96)),
 })

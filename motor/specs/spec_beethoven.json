@@ -1,0 +1,223 @@
+{
+ "name": "beethoven",
+ "theme": "generic",
+ "mkind": "beethoven",
+ "face": "happy",
+ "dress": [
+  "beethovenhair",
+  "cravat"
+ ],
+ "label": "ANIVERSÁRIO DE BEETHOVEN",
+ "theme_cfg": {
+  "acc": [
+   240,
+   215,
+   160
+  ],
+  "kick": [
+   255,
+   255,
+   255
+  ],
+  "panel": [
+   30,
+   20,
+   34,
+   232
+  ],
+  "border": [
+   240,
+   215,
+   160
+  ],
+  "mascot": [
+   230,
+   190,
+   150
+  ],
+  "accessory": "none",
+  "bpm": 88,
+  "brand": [
+   255,
+   255,
+   255
+  ],
+  "sky_top": [
+   40,
+   28,
+   64
+  ],
+  "sky_bot": [
+   130,
+   95,
+   115
+  ],
+  "stars": true,
+  "hills": [
+   70,
+   50,
+   75
+  ],
+  "ground": [
+   100,
+   66,
+   62
+  ],
+  "ped": [
+   90,
+   56,
+   52
+  ],
+  "cloud": [
+   220,
+   200,
+   215
+  ]
+ },
+ "cards": [
+  [
+   "o mundo inteiro comemora um aniversário sem ter certeza da data! Hoje Beethoven faria duzentos e cinquenta e seis anos. São sete fatos, e o último é o que mais surpreende.",
+   [
+    [
+     "hook",
+     "Um aniversário *sem data certa*!"
+    ],
+    [
+     "kicker",
+     "16 DE DEZEMBRO DE 1770"
+    ],
+    [
+     "kicker",
+     "O ANIVERSÁRIO DE"
+    ],
+    [
+     "title",
+     "BEETHOVEN"
+    ]
+   ]
+  ],
+  [
+   "Um: ninguém sabe o dia em que ele nasceu. O que existe é o registro do batismo, em dezessete de dezembro de mil setecentos e setenta, em Bonn.",
+   [
+    [
+     "text",
+     "Fato *1*: ninguém sabe o *dia*."
+    ],
+    [
+     "text",
+     "Só existe o *batismo*."
+    ],
+    [
+     "text",
+     "Em *17/12/1770*, em Bonn."
+    ]
+   ]
+  ],
+  [
+   "Dois: como o batismo costumava ser logo depois do parto, os historiadores acham que ele nasceu em dezesseis de dezembro. É um palpite bem provável.",
+   [
+    [
+     "text",
+     "Fato *2*: batismo *logo depois*."
+    ],
+    [
+     "text",
+     "Nasceu em *16/12*, talvez."
+    ],
+    [
+     "text",
+     "Um *palpite* provável."
+    ]
+   ]
+  ],
+  [
+   "Três: por anos, o próprio Beethoven achou que tinha nascido em mil setecentos e setenta e dois. Ele errou o ano do próprio nascimento!",
+   [
+    [
+     "text",
+     "Fato *3*: ele achava que era *1772*."
+    ],
+    [
+     "text",
+     "Mas foi em *1770*."
+    ],
+    [
+     "text",
+     "Errou o *próprio* ano!"
+    ]
+   ]
+  ],
+  [
+   "Quatro: aos doze anos, ele já publicava música. Era um menino prodígio, comparado a Mozart.",
+   [
+    [
+     "text",
+     "Fato *4*: aos *12* anos."
+    ],
+    [
+     "text",
+     "Já *publicava* música."
+    ],
+    [
+     "text",
+     "Chamado de *novo Mozart*."
+    ]
+   ]
+  ],
+  [
+   "Cinco: ainda jovem, ele começou a perder a audição. Em mil oitocentos e dois, escreveu o Testamento de Heiligenstadt, uma carta sobre o desespero da surdez.",
+   [
+    [
+     "text",
+     "Fato *5*: perdeu a *audição*."
+    ],
+    [
+     "text",
+     "Em *1802*, uma carta."
+    ],
+    [
+     "text",
+     "O *Testamento* de Heiligenstadt."
+    ]
+   ]
+  ],
+  [
+   "Seis: mesmo quase sem ouvir, ele compôs a Nona Sinfonia, com coro no último movimento. Colocar cantores numa sinfonia era uma ideia ousada na época.",
+   [
+    [
+     "text",
+     "Fato *6*: a *Nona Sinfonia*."
+    ],
+    [
+     "text",
+     "Compôs *quase sem ouvir*."
+    ],
+    [
+     "text",
+     "Com *coro* no final."
+    ]
+   ]
+  ],
+  [
+   "Sete: a Sonata ao Luar nem tinha esse nome. O apelido veio em mil oitocentos e trinta e dois, cinco anos depois da morte dele. Qual música dele você mais ama? Comenta aí! Segue pra saber o que se comemora amanhã! E ele ganhou aniversário porque, sem certidão de nascimento,",
+   [
+    [
+     "text",
+     "Fato *7*: *Sonata ao Luar*."
+    ],
+    [
+     "text",
+     "Apelido de *1832*."
+    ],
+    [
+     "text",
+     "Qual música você *mais ama*?"
+    ],
+    [
+     "text",
+     "Segue pra saber *o que se comemora amanhã*!"
+    ]
+   ]
+  ]
+ ]
+}

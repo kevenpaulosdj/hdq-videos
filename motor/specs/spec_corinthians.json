@@ -1,0 +1,222 @@
+{
+ "name": "corinthians",
+ "theme": "generic",
+ "mkind": "corinthians",
+ "face": "happy",
+ "dress": [
+  "blackjersey"
+ ],
+ "label": "BI MUNDIAL DO CORINTHIANS",
+ "theme_cfg": {
+  "acc": [
+   255,
+   255,
+   255
+  ],
+  "kick": [
+   255,
+   255,
+   255
+  ],
+  "panel": [
+   14,
+   14,
+   18,
+   232
+  ],
+  "border": [
+   255,
+   255,
+   255
+  ],
+  "mascot": [
+   230,
+   190,
+   150
+  ],
+  "accessory": "none",
+  "bpm": 108,
+  "brand": [
+   255,
+   255,
+   255
+  ],
+  "sky_top": [
+   18,
+   18,
+   30
+  ],
+  "sky_bot": [
+   70,
+   70,
+   95
+  ],
+  "stars": true,
+  "hills": [
+   40,
+   40,
+   55
+  ],
+  "ground": [
+   55,
+   150,
+   70
+  ],
+  "ped": [
+   45,
+   140,
+   60
+  ],
+  "cloud": [
+   200,
+   200,
+   215
+  ]
+ },
+ "cards": [
+  [
+   "um gol de cabeça parou o Chelsea do outro lado do mundo! Hoje faz catorze anos do bi mundial do Corinthians. São sete fatos, e o último é o que ninguém esquece.",
+   [
+    [
+     "hook",
+     "Um gol de *cabeça* parou o Chelsea!"
+    ],
+    [
+     "kicker",
+     "16 DE DEZEMBRO DE 2012"
+    ],
+    [
+     "kicker",
+     "O BI MUNDIAL DO"
+    ],
+    [
+     "title",
+     "CORINTHIANS"
+    ]
+   ]
+  ],
+  [
+   "Um: foi em dezesseis de dezembro de dois mil e doze, em Yokohama, no Japão. O jogo começou às oito e meia da manhã, no horário de Brasília.",
+   [
+    [
+     "text",
+     "Fato *1*: em *Yokohama*."
+    ],
+    [
+     "text",
+     "No *Japão*."
+    ],
+    [
+     "text",
+     "Às *8h30* no horário de Brasília."
+    ]
+   ]
+  ],
+  [
+   "Dois: o placar foi Corinthians um, Chelsea zero. O gol saiu no segundo tempo, de cabeça, com o peruano Paolo Guerrero.",
+   [
+    [
+     "text",
+     "Fato *2*: Corinthians *1 x 0*."
+    ],
+    [
+     "text",
+     "Gol no *segundo tempo*."
+    ],
+    [
+     "text",
+     "De cabeça, *Guerrero*."
+    ]
+   ]
+  ],
+  [
+   "Três: o lance começou num chute do Danilo, que o zagueiro Cahill travou. Na sobra, Guerrero cabeceou, e o goleiro Cech ficou batido.",
+   [
+    [
+     "text",
+     "Fato *3*: chute do *Danilo*."
+    ],
+    [
+     "text",
+     "O zagueiro *Cahill* travou."
+    ],
+    [
+     "text",
+     "Na sobra, *Guerrero* cabeceou."
+    ]
+   ]
+  ],
+  [
+   "Quatro: o goleiro Cássio foi o destaque do jogo, com defesas difíceis. Uma delas foi em cima da linha, num chute do próprio Cahill.",
+   [
+    [
+     "text",
+     "Fato *4*: o goleiro *Cássio*."
+    ],
+    [
+     "text",
+     "Defesas *decisivas*."
+    ],
+    [
+     "text",
+     "Uma *em cima da linha*."
+    ]
+   ]
+  ],
+  [
+   "Cinco: o Chelsea tinha Torres, Hazard e Lampard, mas não conseguiu empatar. No fim, o Cahill ainda foi expulso.",
+   [
+    [
+     "text",
+     "Fato *5*: o Chelsea tinha *Torres*."
+    ],
+    [
+     "text",
+     "*Hazard* e *Lampard*."
+    ],
+    [
+     "text",
+     "E o *Cahill* foi expulso."
+    ]
+   ]
+  ],
+  [
+   "Seis: o público foi de sessenta e oito mil e duzentas e setenta e cinco pessoas. O treinador do Corinthians era o Tite, e na semifinal o time tinha vencido o Al Ahly por um a zero.",
+   [
+    [
+     "text",
+     "Fato *6*: *68.275* pessoas."
+    ],
+    [
+     "text",
+     "Treinador: *Tite*."
+    ],
+    [
+     "text",
+     "Semifinal: *1 x 0* no Al Ahly."
+    ]
+   ]
+  ],
+  [
+   "Sete: foi o segundo título mundial do Corinthians, depois do de dois mil, e o time não tomou gol nos dois jogos. Onde você assistiu a esse jogo? Comenta aí! Segue pra saber o que se comemora amanhã! E o Corinthians virou bicampeão do mundo porque, em Yokohama,",
+   [
+    [
+     "text",
+     "Fato *7*: bi em *2012*."
+    ],
+    [
+     "text",
+     "Depois do de *2000*."
+    ],
+    [
+     "text",
+     "Onde você *assistiu*?"
+    ],
+    [
+     "text",
+     "Segue pra saber *o que se comemora amanhã*!"
+    ]
+   ]
+  ]
+ ]
+}

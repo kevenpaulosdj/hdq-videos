@@ -1,0 +1,223 @@
+{
+ "name": "teaparty",
+ "theme": "generic",
+ "mkind": "teaparty",
+ "face": "happy",
+ "dress": [
+  "tricorn",
+  "soot"
+ ],
+ "label": "FESTA DO CHÁ DE BOSTON",
+ "theme_cfg": {
+  "acc": [
+   240,
+   225,
+   170
+  ],
+  "kick": [
+   255,
+   255,
+   255
+  ],
+  "panel": [
+   16,
+   28,
+   44,
+   232
+  ],
+  "border": [
+   240,
+   225,
+   170
+  ],
+  "mascot": [
+   230,
+   190,
+   150
+  ],
+  "accessory": "none",
+  "bpm": 96,
+  "brand": [
+   255,
+   255,
+   255
+  ],
+  "sky_top": [
+   16,
+   26,
+   66
+  ],
+  "sky_bot": [
+   90,
+   110,
+   160
+  ],
+  "stars": true,
+  "hills": [
+   36,
+   56,
+   90
+  ],
+  "ground": [
+   50,
+   80,
+   110
+  ],
+  "ped": [
+   40,
+   70,
+   100
+  ],
+  "cloud": [
+   210,
+   220,
+   240
+  ]
+ },
+ "cards": [
+  [
+   "três navios cheios de chá foram esvaziados no mar de uma vez! Hoje faz duzentos e cinquenta e três anos da Festa do Chá de Boston. São sete fatos, e o último mudou a história dos Estados Unidos.",
+   [
+    [
+     "hook",
+     "*342 caixas* de chá no mar!"
+    ],
+    [
+     "kicker",
+     "16 DE DEZEMBRO DE 1773"
+    ],
+    [
+     "kicker",
+     "A FESTA DO CHÁ DE"
+    ],
+    [
+     "title",
+     "BOSTON"
+    ]
+   ]
+  ],
+  [
+   "Um: aconteceu em dezesseis de dezembro de mil setecentos e setenta e três, no porto de Boston, nas colônias inglesas da América.",
+   [
+    [
+     "text",
+     "Fato *1*: *16/12/1773*."
+    ],
+    [
+     "text",
+     "No porto de *Boston*."
+    ],
+    [
+     "text",
+     "Nas *colônias* inglesas."
+    ]
+   ]
+  ],
+  [
+   "Dois: eram três navios, o Dartmouth, o Eleanor e o Beaver, carregados com trezentas e quarenta e duas caixas de chá.",
+   [
+    [
+     "text",
+     "Fato *2*: *3* navios."
+    ],
+    [
+     "text",
+     "*Dartmouth*, *Eleanor* e *Beaver*."
+    ],
+    [
+     "text",
+     "*342* caixas de chá."
+    ]
+   ]
+  ],
+  [
+   "Três: os colonos protestavam contra a Lei do Chá e os impostos cobrados pela Inglaterra. A festa foi, na verdade, um protesto.",
+   [
+    [
+     "text",
+     "Fato *3*: a *Lei do Chá*."
+    ],
+    [
+     "text",
+     "Impostos da *Inglaterra*."
+    ],
+    [
+     "text",
+     "Foi um *protesto*."
+    ]
+   ]
+  ],
+  [
+   "Quatro: um grupo de homens se disfarçou de indígenas mohawk, subiu nos navios e jogou todo o chá no mar.",
+   [
+    [
+     "text",
+     "Fato *4*: homens *disfarçados*."
+    ],
+    [
+     "text",
+     "Subiram nos *navios*."
+    ],
+    [
+     "text",
+     "Jogaram o chá no *mar*."
+    ]
+   ]
+  ],
+  [
+   "Cinco: a Inglaterra revidou em mil setecentos e setenta e quatro, com leis duras que fecharam o porto de Boston até o chá ser pago.",
+   [
+    [
+     "text",
+     "Fato *5*: a *resposta* em 1774."
+    ],
+    [
+     "text",
+     "Leis *duras*."
+    ],
+    [
+     "text",
+     "O porto de *Boston* fechado."
+    ]
+   ]
+  ],
+  [
+   "Seis: essas leis, chamadas de Atos Intoleráveis, irritaram ainda mais os colonos e levaram à reunião do Congresso Continental.",
+   [
+    [
+     "text",
+     "Fato *6*: os *Atos Intoleráveis*."
+    ],
+    [
+     "text",
+     "Os colonos *se uniram*."
+    ],
+    [
+     "text",
+     "Veio o *Congresso Continental*."
+    ]
+   ]
+  ],
+  [
+   "Sete: tudo isso foi um passo para a independência dos Estados Unidos, declarada em mil setecentos e setenta e seis. Você jogaria o chá no mar ou pagaria o imposto? Comenta aí! Segue pra saber o que se comemora amanhã! E os colonos começaram a briga com a Inglaterra porque, numa noite em Boston,",
+   [
+    [
+     "text",
+     "Fato *7*: independência em *1776*."
+    ],
+    [
+     "text",
+     "Você *jogaria* o chá no mar?"
+    ],
+    [
+     "text",
+     "Ou pagaria o *imposto*?"
+    ],
+    [
+     "text",
+     "Segue pra saber *o que se comemora amanhã*!"
+    ]
+   ]
+  ]
+ ]
+}
