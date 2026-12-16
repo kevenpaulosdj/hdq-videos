@@ -1,0 +1,223 @@
+{
+ "name": "wright",
+ "theme": "generic",
+ "mkind": "wright",
+ "face": "happy",
+ "dress": [
+  "flatcap",
+  "mustache"
+ ],
+ "label": "PRIMEIRO VOO DOS IRMÃOS WRIGHT",
+ "theme_cfg": {
+  "acc": [
+   250,
+   220,
+   120
+  ],
+  "kick": [
+   255,
+   255,
+   255
+  ],
+  "panel": [
+   40,
+   30,
+   16,
+   232
+  ],
+  "border": [
+   250,
+   220,
+   120
+  ],
+  "mascot": [
+   230,
+   190,
+   150
+  ],
+  "accessory": "none",
+  "bpm": 96,
+  "ped": [
+   214,
+   188,
+   122
+  ],
+  "brand": [
+   255,
+   255,
+   255
+  ],
+  "sky_top": [
+   90,
+   150,
+   220
+  ],
+  "sky_bot": [
+   200,
+   225,
+   245
+  ],
+  "stars": false,
+  "hills": [
+   150,
+   170,
+   150
+  ],
+  "ground": [
+   224,
+   198,
+   132
+  ],
+  "cloud": [
+   255,
+   255,
+   255
+  ]
+ },
+ "cards": [
+  [
+   "doze segundos no ar mudaram o mundo pra sempre! Hoje faz cento e vinte e três anos do primeiro voo dos irmãos Wright. São sete fatos, e o último é de dar frio na barriga.",
+   [
+    [
+     "hook",
+     "*12 segundos* mudaram o mundo!"
+    ],
+    [
+     "kicker",
+     "17 DE DEZEMBRO DE 1903"
+    ],
+    [
+     "kicker",
+     "O PRIMEIRO VOO DOS"
+    ],
+    [
+     "title",
+     "IRMÃOS WRIGHT"
+    ]
+   ]
+  ],
+  [
+   "Um: foi em dezessete de dezembro de mil novecentos e três, em Kitty Hawk, nos Estados Unidos. O primeiro voo foi às dez e trinta e cinco da manhã.",
+   [
+    [
+     "text",
+     "Fato *1*: *17/12/1903*."
+    ],
+    [
+     "text",
+     "Em *Kitty Hawk*."
+    ],
+    [
+     "text",
+     "Às *10h35* da manhã."
+    ]
+   ]
+  ],
+  [
+   "Dois: quem pilotou foi Orville Wright. O voo durou doze segundos e percorreu cento e vinte pés, pouco mais de trinta e seis metros.",
+   [
+    [
+     "text",
+     "Fato *2*: piloto *Orville*."
+    ],
+    [
+     "text",
+     "*12* segundos."
+    ],
+    [
+     "text",
+     "*120 pés*, uns *36 metros*."
+    ]
+   ]
+  ],
+  [
+   "Três: o vento soprava de frente a vinte e sete milhas por hora. Por isso, em relação ao chão, o avião andou só onze quilômetros por hora.",
+   [
+    [
+     "text",
+     "Fato *3*: vento de *frente*."
+    ],
+    [
+     "text",
+     "*27 mph* de vento."
+    ],
+    [
+     "text",
+     "Só *11 km/h* no chão."
+    ]
+   ]
+  ],
+  [
+   "Quatro: naquele dia foram quatro voos, com os dois irmãos se revezando.",
+   [
+    [
+     "text",
+     "Fato *4*: *4* voos."
+    ],
+    [
+     "text",
+     "*Orville* e *Wilbur*."
+    ],
+    [
+     "text",
+     "Se *revezando*."
+    ]
+   ]
+  ],
+  [
+   "Cinco: só cinco pessoas viram o voo. Uma delas, John Daniels, tirou a foto famosa do avião no ar.",
+   [
+    [
+     "text",
+     "Fato *5*: só *5* testemunhas."
+    ],
+    [
+     "text",
+     "*John Daniels*."
+    ],
+    [
+     "text",
+     "Tirou a *foto famosa*."
+    ]
+   ]
+  ],
+  [
+   "Seis: o último voo, do Wilbur, durou cinquenta e nove segundos e foi a oitocentos e cinquenta e dois pés, uns duzentos e sessenta metros.",
+   [
+    [
+     "text",
+     "Fato *6*: último voo, *Wilbur*."
+    ],
+    [
+     "text",
+     "*59* segundos."
+    ],
+    [
+     "text",
+     "*852 pés*, uns *260 m*."
+    ]
+   ]
+  ],
+  [
+   "Sete: logo depois, uma rajada de vento derrubou o avião, e ele nunca mais voou. Hoje está num museu, em Washington. Você teria coragem de subir nele? Comenta aí! Segue pra saber o que se comemora amanhã! E a humanidade saiu do chão porque,",
+   [
+    [
+     "text",
+     "Fato *7*: uma *rajada* derrubou."
+    ],
+    [
+     "text",
+     "Hoje, num *museu*."
+    ],
+    [
+     "text",
+     "Você *subiria* nele?"
+    ],
+    [
+     "text",
+     "Segue pra saber *o que se comemora amanhã*!"
+    ]
+   ]
+  ]
+ ]
+}

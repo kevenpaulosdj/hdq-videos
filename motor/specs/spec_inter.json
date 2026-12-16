@@ -1,0 +1,223 @@
+{
+ "name": "inter",
+ "theme": "generic",
+ "mkind": "inter",
+ "face": "happy",
+ "dress": [
+  "redjersey",
+  "medal"
+ ],
+ "label": "INTER CAMPEÃO DO MUNDO",
+ "theme_cfg": {
+  "acc": [
+   225,
+   40,
+   50
+  ],
+  "kick": [
+   255,
+   255,
+   255
+  ],
+  "panel": [
+   40,
+   10,
+   14,
+   232
+  ],
+  "border": [
+   225,
+   40,
+   50
+  ],
+  "mascot": [
+   230,
+   190,
+   150
+  ],
+  "accessory": "none",
+  "bpm": 108,
+  "ped": [
+   45,
+   140,
+   60
+  ],
+  "brand": [
+   255,
+   255,
+   255
+  ],
+  "sky_top": [
+   20,
+   30,
+   70
+  ],
+  "sky_bot": [
+   90,
+   100,
+   150
+  ],
+  "stars": true,
+  "hills": [
+   40,
+   60,
+   90
+  ],
+  "ground": [
+   55,
+   150,
+   70
+  ],
+  "cloud": [
+   210,
+   215,
+   235
+  ]
+ },
+ "cards": [
+  [
+   "um gol no fim derrubou o Barcelona de Ronaldinho do outro lado do mundo! Hoje faz vinte anos do título mundial do Internacional. São sete fatos, e o último é de arrepiar o torcedor.",
+   [
+    [
+     "hook",
+     "Um gol *no fim* derrubou o Barça!"
+    ],
+    [
+     "kicker",
+     "17 DE DEZEMBRO DE 2006"
+    ],
+    [
+     "kicker",
+     "O MUNDIAL DO"
+    ],
+    [
+     "title",
+     "INTERNACIONAL"
+    ]
+   ]
+  ],
+  [
+   "Um: foi em dezessete de dezembro de dois mil e seis, em Yokohama, no Japão. O técnico do Inter era o Abel Braga.",
+   [
+    [
+     "text",
+     "Fato *1*: *17/12/2006*."
+    ],
+    [
+     "text",
+     "Em *Yokohama*, no Japão."
+    ],
+    [
+     "text",
+     "Técnico: *Abel Braga*."
+    ]
+   ]
+  ],
+  [
+   "Dois: o placar foi Internacional um, Barcelona zero. O gol foi do Adriano Gabiru, aos trinta e sete minutos do segundo tempo.",
+   [
+    [
+     "text",
+     "Fato *2*: Inter *1 x 0*."
+    ],
+    [
+     "text",
+     "Gol do *Adriano Gabiru*."
+    ],
+    [
+     "text",
+     "Aos *37* do segundo tempo."
+    ]
+   ]
+  ],
+  [
+   "Três: o lance saiu de um contra-ataque. O Iarley roubou a bola, e o Gabiru tocou na saída do goleiro.",
+   [
+    [
+     "text",
+     "Fato *3*: *contra-ataque*."
+    ],
+    [
+     "text",
+     "*Iarley* roubou a bola."
+    ],
+    [
+     "text",
+     "*Gabiru* tocou na saída."
+    ]
+   ]
+  ],
+  [
+   "Quatro: o Barcelona tinha Ronaldinho, Eto'o, Deco e Iniesta. Era um time de estrelas.",
+   [
+    [
+     "text",
+     "Fato *4*: *Ronaldinho*."
+    ],
+    [
+     "text",
+     "*Eto'o*, *Deco* e *Iniesta*."
+    ],
+    [
+     "text",
+     "Um time de *estrelas*."
+    ]
+   ]
+  ],
+  [
+   "Cinco: o Barça pressionou, mas o goleiro Clemer fez defesas importantes no fim, e o Inter segurou o resultado.",
+   [
+    [
+     "text",
+     "Fato *5*: o Barça *pressionou*."
+    ],
+    [
+     "text",
+     "O goleiro *Clemer*."
+    ],
+    [
+     "text",
+     "Defesas *no fim*."
+    ]
+   ]
+  ],
+  [
+   "Seis: antes, o Inter foi campeão da Libertadores, vencendo o São Paulo na final. Na semifinal do Mundial, venceu o Al Ahly por dois a um, com gols de Pato e Luiz Adriano.",
+   [
+    [
+     "text",
+     "Fato *6*: campeão da *Libertadores*."
+    ],
+    [
+     "text",
+     "Semi: *2 x 1* no Al Ahly."
+    ],
+    [
+     "text",
+     "Gols de *Pato* e *Luiz Adriano*."
+    ]
+   ]
+  ],
+  [
+   "Sete: foi o primeiro título mundial do Inter, e o Barcelona de Ronaldinho ficou sem a taça. Você viu esse jogo ao vivo? Comenta aí! Segue pra saber o que se comemora amanhã! E o Colorado virou campeão do mundo porque, em Yokohama,",
+   [
+    [
+     "text",
+     "Fato *7*: *Primeiro* mundial do Inter."
+    ],
+    [
+     "text",
+     "Você viu *ao vivo*?"
+    ],
+    [
+     "text",
+     "*Comenta* aí!"
+    ],
+    [
+     "text",
+     "Segue pra saber *o que se comemora amanhã*!"
+    ]
+   ]
+  ]
+ ]
+}

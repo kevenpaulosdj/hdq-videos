@@ -1,0 +1,223 @@
+{
+ "name": "simpsons",
+ "theme": "generic",
+ "mkind": "tvshow",
+ "face": "happy",
+ "dress": [
+  "antenna",
+  "glasses"
+ ],
+ "label": "ESTREIA DOS SIMPSONS",
+ "theme_cfg": {
+  "acc": [
+   255,
+   214,
+   64
+  ],
+  "kick": [
+   255,
+   255,
+   255
+  ],
+  "panel": [
+   22,
+   14,
+   40,
+   232
+  ],
+  "border": [
+   255,
+   214,
+   64
+  ],
+  "mascot": [
+   230,
+   190,
+   150
+  ],
+  "accessory": "none",
+  "bpm": 100,
+  "ped": [
+   86,
+   52,
+   110
+  ],
+  "brand": [
+   255,
+   255,
+   255
+  ],
+  "sky_top": [
+   40,
+   30,
+   90
+  ],
+  "sky_bot": [
+   120,
+   80,
+   170
+  ],
+  "stars": true,
+  "hills": [
+   70,
+   50,
+   120
+  ],
+  "ground": [
+   96,
+   62,
+   120
+  ],
+  "cloud": [
+   230,
+   210,
+   250
+  ]
+ },
+ "cards": [
+  [
+   "o episódio de estreia dos Simpsons não era pra ser o primeiro! Hoje faz trinta e sete anos dessa estreia na TV. São sete fatos, e o último é um recorde que ninguém bate.",
+   [
+    [
+     "hook",
+     "O *primeiro* episódio não era o primeiro!"
+    ],
+    [
+     "kicker",
+     "17 DE DEZEMBRO DE 1989"
+    ],
+    [
+     "kicker",
+     "A ESTREIA DOS"
+    ],
+    [
+     "title",
+     "SIMPSONS"
+    ]
+   ]
+  ],
+  [
+   "Um: foi em dezessete de dezembro de mil novecentos e oitenta e nove, num domingo à noite, na TV Fox, nos Estados Unidos, em pleno horário nobre.",
+   [
+    [
+     "text",
+     "Fato *1*: *17/12/1989*."
+    ],
+    [
+     "text",
+     "Domingo à *noite*."
+    ],
+    [
+     "text",
+     "Na TV *Fox*."
+    ]
+   ]
+  ],
+  [
+   "Dois: a família já existia desde mil novecentos e oitenta e sete, em pequenos curtas dentro do programa de TV da Tracey Ullman.",
+   [
+    [
+     "text",
+     "Fato *2*: desde *1987*."
+    ],
+    [
+     "text",
+     "Em *curtas* animados."
+    ],
+    [
+     "text",
+     "No programa da *Tracey Ullman*."
+    ]
+   ]
+  ],
+  [
+   "Três: o criador é o cartunista Matt Groening, que levou a ideia ao produtor James Brooks.",
+   [
+    [
+     "text",
+     "Fato *3*: criador *Matt Groening*."
+    ],
+    [
+     "text",
+     "Produtor: *James Brooks*."
+    ],
+    [
+     "text",
+     "Nasceu de uma *ideia*."
+    ]
+   ]
+  ],
+  [
+   "Quatro: o episódio era pra sair no outono, mas problemas na animação atrasaram tudo até dezembro.",
+   [
+    [
+     "text",
+     "Fato *4*: previsto pro *outono*."
+    ],
+    [
+     "text",
+     "Problemas na *animação*."
+    ],
+    [
+     "text",
+     "Atrasou até *dezembro*."
+    ]
+   ]
+  ],
+  [
+   "Cinco: ele estava planejado como o episódio número oito. O que ia estrear primeiro, Some Enchanted Evening, virou o final da temporada.",
+   [
+    [
+     "text",
+     "Fato *5*: era o *episódio 8*."
+    ],
+    [
+     "text",
+     "O *primeiro* virou o final."
+    ],
+    [
+     "text",
+     "Ordem *trocada*."
+    ]
+   ]
+  ],
+  [
+   "Seis: a estreia foi um especial de Natal. A série regular só começou em janeiro de mil novecentos e noventa.",
+   [
+    [
+     "text",
+     "Fato *6*: especial de *Natal*."
+    ],
+    [
+     "text",
+     "Série regular em *jan/1990*."
+    ],
+    [
+     "text",
+     "Tudo *começou torto*."
+    ]
+   ]
+  ],
+  [
+   "Sete: hoje, os Simpsons são a comédia e a animação mais longas da TV americana, e a série segue no ar. Qual é o seu episódio favorito? Comenta aí! Segue pra saber o que se comemora amanhã! E tudo começou torto porque,",
+   [
+    [
+     "text",
+     "Fato *7*: *recorde* de duração."
+    ],
+    [
+     "text",
+     "Qual o seu *episódio favorito*?"
+    ],
+    [
+     "text",
+     "*Comenta* aí!"
+    ],
+    [
+     "text",
+     "Segue pra saber *o que se comemora amanhã*!"
+    ]
+   ]
+  ]
+ ]
+}
