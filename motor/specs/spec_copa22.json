@@ -1,0 +1,222 @@
+{
+ "name": "copa22",
+ "theme": "generic",
+ "mkind": "copa22",
+ "face": "happy",
+ "dress": [
+  "albiceleste"
+ ],
+ "label": "FINAL DA COPA 2022",
+ "theme_cfg": {
+  "acc": [
+   120,
+   190,
+   235
+  ],
+  "kick": [
+   255,
+   255,
+   255
+  ],
+  "panel": [
+   12,
+   24,
+   44,
+   232
+  ],
+  "border": [
+   120,
+   190,
+   235
+  ],
+  "mascot": [
+   230,
+   190,
+   150
+  ],
+  "accessory": "none",
+  "bpm": 108,
+  "ped": [
+   30,
+   110,
+   56
+  ],
+  "brand": [
+   255,
+   255,
+   255
+  ],
+  "sky_top": [
+   14,
+   24,
+   60
+  ],
+  "sky_bot": [
+   60,
+   110,
+   170
+  ],
+  "stars": true,
+  "hills": [
+   20,
+   50,
+   90
+  ],
+  "ground": [
+   40,
+   120,
+   66
+  ],
+  "cloud": [
+   200,
+   220,
+   240
+  ]
+ },
+ "cards": [
+  [
+   "dois gols em noventa e sete segundos mudaram a final da Copa! Hoje faz quatro anos de Argentina e França no Catar. São sete fatos, e o último é o título.",
+   [
+    [
+     "hook",
+     "*97 segundos* mudaram a final!"
+    ],
+    [
+     "kicker",
+     "18 DE DEZEMBRO DE 2022"
+    ],
+    [
+     "kicker",
+     "A FINAL DA COPA"
+    ],
+    [
+     "title",
+     "ARGENTINA X FRANÇA"
+    ]
+   ]
+  ],
+  [
+   "Um: foi em dezoito de dezembro de dois mil e vinte e dois, na cidade de Lusail, no Catar. Era a final da Copa do Mundo.",
+   [
+    [
+     "text",
+     "Fato *1*: *18/12/2022*."
+    ],
+    [
+     "text",
+     "Em *Lusail*, no Catar."
+    ],
+    [
+     "text",
+     "A *final* da Copa."
+    ]
+   ]
+  ],
+  [
+   "Dois: a Argentina abriu dois a zero. Messi fez de pênalti aos vinte e três minutos, e Di María ampliou aos trinta e seis.",
+   [
+    [
+     "text",
+     "Fato *2*: *2 x 0*."
+    ],
+    [
+     "text",
+     "*Messi* aos *23'*, de pênalti."
+    ],
+    [
+     "text",
+     "*Di María* aos *36'*."
+    ]
+   ]
+  ],
+  [
+   "Três: aos oitenta minutos, Mbappé fez de pênalti. Noventa e sete segundos depois, fez outro, e a França empatou em dois a dois.",
+   [
+    [
+     "text",
+     "Fato *3*: *Mbappé* aos *80'*."
+    ],
+    [
+     "text",
+     "Outro *97 segundos* depois."
+    ],
+    [
+     "text",
+     "Empate em *2 x 2*."
+    ]
+   ]
+  ],
+  [
+   "Quatro: na prorrogação, Messi fez três a dois aos cento e oito minutos. Mas Mbappé empatou de novo, de pênalti, aos cento e dezoito.",
+   [
+    [
+     "text",
+     "Fato *4*: prorrogação."
+    ],
+    [
+     "text",
+     "*Messi* aos *108'*: *3 x 2*."
+    ],
+    [
+     "text",
+     "*Mbappé* aos *118'*: *3 x 3*."
+    ]
+   ]
+  ],
+  [
+   "Cinco: Mbappé fez três gols na final. Só o inglês Geoff Hurst tinha feito isso, em mil novecentos e sessenta e seis. Ele ainda foi o artilheiro da Copa, com oito gols.",
+   [
+    [
+     "text",
+     "Fato *5*: *3 gols* de Mbappé."
+    ],
+    [
+     "text",
+     "Só *Hurst* fez igual, em *1966*."
+    ],
+    [
+     "text",
+     "Artilheiro com *8 gols*."
+    ]
+   ]
+  ],
+  [
+   "Seis: nos pênaltis, a Argentina ganhou por quatro a dois. Coman e Tchouaméni perderam suas cobranças, e Montiel bateu o último.",
+   [
+    [
+     "text",
+     "Fato *6*: pênaltis *4 x 2*."
+    ],
+    [
+     "text",
+     "*Coman* e *Tchouaméni* perderam."
+    ],
+    [
+     "text",
+     "*Montiel* bateu o *último*."
+    ]
+   ]
+  ],
+  [
+   "Sete: a Argentina conquistou o tri, depois de mil novecentos e setenta e oito e mil novecentos e oitenta e seis. E Messi levantou a taça. Qual foi a melhor final de Copa que você já viu? Comenta aí! Segue pra saber o que se comemora amanhã! E essa final virou lenda porque,",
+   [
+    [
+     "text",
+     "Fato *7*: o *tri*: *1978*, *1986*, *2022*."
+    ],
+    [
+     "text",
+     "*Messi* levantou a *taça*."
+    ],
+    [
+     "text",
+     "Qual a *melhor final* que você viu?"
+    ],
+    [
+     "text",
+     "Segue pra saber *o que se comemora amanhã*!"
+    ]
+   ]
+  ]
+ ]
+}

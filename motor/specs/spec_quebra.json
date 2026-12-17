@@ -1,0 +1,222 @@
+{
+ "name": "quebra",
+ "theme": "generic",
+ "mkind": "quebra",
+ "face": "happy",
+ "dress": [
+  "nutsoldier"
+ ],
+ "label": "ESTREIA DO QUEBRA-NOZES",
+ "theme_cfg": {
+  "acc": [
+   230,
+   70,
+   80
+  ],
+  "kick": [
+   255,
+   255,
+   255
+  ],
+  "panel": [
+   30,
+   14,
+   30,
+   232
+  ],
+  "border": [
+   230,
+   70,
+   80
+  ],
+  "mascot": [
+   230,
+   190,
+   150
+  ],
+  "accessory": "none",
+  "bpm": 96,
+  "ped": [
+   215,
+   220,
+   230
+  ],
+  "brand": [
+   255,
+   255,
+   255
+  ],
+  "sky_top": [
+   20,
+   24,
+   70
+  ],
+  "sky_bot": [
+   120,
+   140,
+   200
+  ],
+  "stars": true,
+  "hills": [
+   200,
+   210,
+   235
+  ],
+  "ground": [
+   225,
+   230,
+   240
+  ],
+  "cloud": [
+   250,
+   250,
+   255
+  ]
+ },
+ "cards": [
+  [
+   "o Quebra-Nozes foi um fracasso na estreia! Hoje faz cento e trinta e quatro anos da primeira apresentação do balé de Natal mais famoso do mundo. São sete fatos, e o último é inacreditável.",
+   [
+    [
+     "hook",
+     "O balé de Natal *foi um fracasso*!"
+    ],
+    [
+     "kicker",
+     "18 DE DEZEMBRO DE 1892"
+    ],
+    [
+     "kicker",
+     "A ESTREIA DO"
+    ],
+    [
+     "title",
+     "QUEBRA-NOZES"
+    ]
+   ]
+  ],
+  [
+   "Um: foi em dezoito de dezembro de mil oitocentos e noventa e dois, no teatro Mariinsky, em São Petersburgo, na Rússia.",
+   [
+    [
+     "text",
+     "Fato *1*: *18/12/1892*."
+    ],
+    [
+     "text",
+     "Teatro *Mariinsky*."
+    ],
+    [
+     "text",
+     "Em *São Petersburgo*."
+    ]
+   ]
+  ],
+  [
+   "Dois: a história vem de um conto de Hoffmann, de mil oitocentos e dezesseis, recontado pelo francês Alexandre Dumas. Petipa e Tchaikovsky nem gostavam dela.",
+   [
+    [
+     "text",
+     "Fato *2*: conto de *Hoffmann*."
+    ],
+    [
+     "text",
+     "De *1816*, recontado por *Dumas*."
+    ],
+    [
+     "text",
+     "Petipa e Tchaikovsky *não gostavam*."
+    ]
+   ]
+  ],
+  [
+   "Três: o coreógrafo Petipa ficou doente antes da estreia, e quem terminou o balé foi o assistente Lev Ivanov.",
+   [
+    [
+     "text",
+     "Fato *3*: *Petipa* adoeceu."
+    ],
+    [
+     "text",
+     "Quem terminou: *Lev Ivanov*."
+    ],
+    [
+     "text",
+     "Pouco antes da *estreia*."
+    ]
+   ]
+  ],
+  [
+   "Quatro: naquela noite, o balé dividiu o programa com a ópera Iolanta, do próprio Tchaikovsky.",
+   [
+    [
+     "text",
+     "Fato *4*: *programa duplo*."
+    ],
+    [
+     "text",
+     "Ópera *Iolanta* + balé."
+    ],
+    [
+     "text",
+     "Tudo do *Tchaikovsky*."
+    ]
+   ]
+  ],
+  [
+   "Cinco: a Dança da Fada Açucarada usa a celesta, um instrumento francês novinho. Tchaikovsky guardou segredo para ser o primeiro a usar.",
+   [
+    [
+     "text",
+     "Fato *5*: a *celesta*."
+    ],
+    [
+     "text",
+     "Instrumento *francês*, novinho."
+    ],
+    [
+     "text",
+     "Ele guardou *segredo*."
+    ]
+   ]
+  ],
+  [
+   "Seis: a crítica não perdoou. Disseram que tinha crianças demais no palco, e a estreia foi considerada um fracasso.",
+   [
+    [
+     "text",
+     "Fato *6*: a crítica *detonou*."
+    ],
+    [
+     "text",
+     "*Crianças* demais no palco."
+    ],
+    [
+     "text",
+     "Um *fracasso*."
+    ]
+   ]
+  ],
+  [
+   "Sete: mas em mil novecentos e quarenta e quatro veio a primeira montagem completa nos Estados Unidos, e em mil novecentos e cinquenta e quatro a de Balanchine virou tradição. Hoje, o Quebra-Nozes rende quase metade da receita da temporada das companhias de balé americanas. Você já assistiu ao Quebra-Nozes no Natal? Comenta aí! Segue pra saber o que se comemora amanhã! E ninguém imaginava isso, porque,",
+   [
+    [
+     "text",
+     "Fato *7*: *1944* e *1954* nos EUA."
+    ],
+    [
+     "text",
+     "Quase *metade* da receita do ano."
+    ],
+    [
+     "text",
+     "Você *já assistiu* no Natal?"
+    ],
+    [
+     "text",
+     "Segue pra saber *o que se comemora amanhã*!"
+    ]
+   ]
+  ]
+ ]
+}

@@ -111,6 +111,15 @@ def _dress(d, names, t):
             d.rectangle((10, 64, 66, 80), fill=(90, 70, 52)); d.polygon([(30, 64), (38, 72), (46, 64)], fill=(235, 230, 215))
         elif nm == 'helmet':
             d.rectangle((12, 8, 72, 18), fill=(240, 190, 40)); d.rectangle((10, 18, 66, 24), fill=(215, 160, 30))
+        elif nm == 'albiceleste':   # camisa listrada celeste e branca (selecao de futebol) + faixa de capitao
+            for i in range(0, 56, 14): d.rectangle((10+i, 66, 10+i+6, 80), fill=(120, 190, 235)); d.rectangle((17+i, 66, 23+i, 80), fill=(250, 250, 250))
+            d.rectangle((26, 62, 50, 67), fill=(250, 250, 250)); d.rectangle((14, 40, 20, 46), fill=(30, 30, 40)); d.rectangle((14, 46, 20, 48), fill=(250, 220, 60))
+            d.rectangle((10, 18, 66, 24), fill=(60, 40, 30)); d.polygon([(10, 22), (22, 12), (66, 12), (66, 22)], fill=(80, 54, 40))
+        elif nm == 'nutsoldier':    # soldado quebra-nozes: chapeu alto preto com faixa dourada, bigode branco, casaca vermelha
+            d.rectangle((18, -14, 58, 12), fill=(30, 30, 40)); d.rectangle((18, 4, 58, 9), fill=(240, 200, 60)); d.rectangle((34, -10, 42, -2), fill=(240, 200, 60)); d.rectangle((36, -20, 40, -14), fill=(210, 40, 50))
+            d.rectangle((10, 10, 66, 16), fill=(30, 30, 40))
+            d.rectangle((10, 66, 66, 80), fill=(205, 35, 50)); d.rectangle((36, 66, 40, 80), fill=(240, 200, 60)); d.rectangle((16, 70, 20, 74), fill=(240, 200, 60)); d.rectangle((56, 70, 60, 74), fill=(240, 200, 60))
+            d.rectangle((24, 56, 52, 61), fill=(245, 245, 245)); d.rectangle((20, 58, 26, 64), fill=(245, 245, 245)); d.rectangle((50, 58, 56, 64), fill=(245, 245, 245))
 
 def face_sprite(base, t, talking):
     im = base.copy(); d = ImageDraw.Draw(im)
@@ -3053,4 +3062,79 @@ KINDS.update({
  'tvshow': (wrap(_tvshow_mascot), _mk(('ESTREIA NA TV', '1989'), 'chime', 100)),
  'wright': (wrap(_wright_mascot), _mk(('PRIMEIRO VOO', '1903'), 'engine', 96)),
  'inter': (wrap(_inter_mascot), _mk(('INTER', 'MUNDIAL 2006'), 'applause', 108)),
+})
+
+
+# ---------- 18/12: FINAL DA COPA 2022 e QUEBRA-NOZES ----------
+def _copa22_mascot(cv, d, base, th, t, talking, jump, ci, ctx, md=None):
+    d.rectangle((0, G - 4, 270, G + 4), fill=(48, 140, 66))
+    for k in range(0, 270, 30): d.rectangle((k, G - 4, k + 14, G + 4), fill=(60, 158, 80))
+    for k in range(3):   # arquibancada com torcida celeste e branca
+        for x in range(2, 270, 9):
+            on = (x//9 + k + int(t*2)) % 2
+            d.rectangle((x, G - 190 + k*9, x + 5, G - 190 + k*9 + 6), fill=((120, 190, 235), (250, 250, 250))[on])
+    def board(txt):
+        d.rectangle((100, G - 170, 176, G - 128), fill=(20, 22, 30), outline=(250, 250, 250), width=2); d.text((110, G - 158), txt, fill=(255, 220, 60))
+    def goal():
+        gx0, gx1, gy = 160, 256, G - 88
+        for x in range(gx0 + 8, gx1, 12): d.line([(x, gy), (x, G)], fill=(190, 195, 210), width=1)
+        for y in range(gy + 10, G, 12): d.line([(gx0, y), (gx1, y)], fill=(190, 195, 210), width=1)
+        d.rectangle((gx0 - 3, gy - 3, gx0 + 2, G), fill=(250, 250, 250)); d.rectangle((gx1 - 2, gy - 3, gx1 + 3, G), fill=(250, 250, 250)); d.rectangle((gx0 - 3, gy - 3, gx1 + 3, gy + 2), fill=(250, 250, 250))
+    def cup(tx, ty):
+        d.polygon([(tx, ty), (tx + 40, ty), (tx + 32, ty + 34), (tx + 8, ty + 34)], fill=(245, 200, 50), outline=(150, 110, 20)); d.ellipse((tx + 6, ty - 10, tx + 34, ty + 8), fill=(250, 215, 80), outline=(150, 110, 20)); d.rectangle((tx + 16, ty + 34, tx + 24, ty + 50), fill=(215, 165, 30)); d.rectangle((tx + 6, ty + 50, tx + 34, ty + 58), fill=(150, 110, 20))
+    if ci == 0: board("3 x 3"); cup(190, G - 150 + int(math.sin(t*2)*4))
+    if ci == 1:   # estadio e placar de data
+        d.rectangle((110, G - 150, 250, G - 110), fill=(235, 225, 190), outline=(150, 120, 60), width=2); d.text((122, G - 138), "LUSAIL - CATAR", fill=(120, 30, 50))
+        for k in range(6): d.rectangle((116 + k*22, G - 110, 122 + k*22, G - 70), fill=(220, 210, 175))
+    if ci == 2: board("2 x 0"); goal()
+    if ci == 3:
+        board("2 x 2" if int(t*2) % 2 else "2 x 1"); goal()
+        d.rectangle((110, G - 120, 170, G - 100), fill=(250, 220, 60), outline=(30, 30, 30), width=2); d.text((116, G - 116), "97 SEG", fill=(30, 30, 30))
+    if ci == 4: board("3 x 3"); goal()
+    if ci == 5:
+        for k in range(3):
+            bx = 130 + k*40; by = G - 120 - int(abs(math.sin(t*3 + k))*10)
+            d.ellipse((bx - 11, by - 11, bx + 11, by + 11), fill=(250, 250, 250), outline=(30, 30, 30), width=2); d.rectangle((bx - 3, by - 3, bx + 3, by + 3), fill=(30, 30, 30))
+        d.text((128, G - 90), "HAT-TRICK", fill=(255, 220, 60))
+    if ci == 6: board("4 x 2"); goal(); d.ellipse((190, G - 14, 206, G + 2), fill=(250, 250, 250), outline=(30, 30, 30), width=2)
+    if ci == 7:
+        cup(176, G - 140 + int(math.sin(t*2)*4))
+        for k, yr in enumerate(("1978", "1986", "2022")): d.text((112, G - 150 + k*18), yr, fill=(255, 220, 60))
+    u = (t*0.7) % 1; bx = 110 + int(u*70); by = G - 10 - int(abs(math.sin(u*math.pi))*30)
+    if ci in (0, 1, 2, 3, 4, 6, 7):
+        d.ellipse((bx - 8, by - 8, bx + 8, by + 8), fill=(250, 250, 250), outline=(30, 30, 30), width=2); d.rectangle((bx - 3, by - 3, bx + 3, by + 3), fill=(30, 30, 30))
+    _std_place(cv, d, base, th, t, talking, jump, ci, ctx, a=16)
+
+def _quebra_mascot(cv, d, base, th, t, talking, jump, ci, ctx, md=None):
+    d.rectangle((0, G - 4, 270, G + 4), fill=(225, 230, 240))
+    for k in range(40):   # neve caindo
+        sx = (k*47 + int(t*30)) % 270; sy = (k*83 + int(t*45)) % (G - 6)
+        d.rectangle((sx, sy, sx + 2, sy + 2), fill=(255, 255, 255))
+    def tree(x, y):
+        d.polygon([(x, y), (x + 40, y), (x + 20, y - 40)], fill=(30, 120, 70)); d.polygon([(x + 4, y - 30), (x + 36, y - 30), (x + 20, y - 66)], fill=(40, 140, 80)); d.rectangle((x + 16, y, x + 24, y + 10), fill=(110, 70, 40))
+        d.rectangle((x + 18, y - 70, x + 22, y - 66), fill=(250, 220, 60))
+    if ci in (0, 7): tree(190, G - 20)
+    if ci == 1:   # teatro / data
+        d.rectangle((110, G - 140, 250, G - 100), fill=(235, 225, 190), outline=(150, 120, 60), width=2); d.text((124, G - 128), "MARIINSKY 1892", fill=(120, 30, 50))
+        for k in range(6): d.rectangle((116 + k*22, G - 100, 122 + k*22, G - 62), fill=(220, 210, 175))
+    if ci == 2:   # livro
+        d.rectangle((120, G - 130, 240, G - 80), fill=(150, 40, 50), outline=(250, 220, 90), width=2); d.rectangle((126, G - 124, 234, G - 86), fill=(245, 235, 210)); d.text((140, G - 112), "HOFFMANN 1816", fill=(90, 40, 40))
+    if ci == 3:   # bengala / prancheta + mao doente
+        d.rectangle((150, G - 130, 210, G - 70), fill=(245, 245, 240), outline=(120, 120, 120), width=2); d.rectangle((174, G - 118, 186, G - 82), fill=(205, 40, 50)); d.rectangle((162, G - 106, 198, G - 94), fill=(205, 40, 50))
+    if ci == 4:   # duas cortinas = programa duplo
+        d.rectangle((110, G - 150, 250, G - 80), fill=(60, 30, 60)); d.rectangle((110, G - 150, 140, G - 80), fill=(190, 30, 50)); d.rectangle((220, G - 150, 250, G - 80), fill=(190, 30, 50)); d.text((150, G - 120), "OPERA + BALE", fill=(250, 220, 90))
+    if ci == 5:   # celesta (teclado pequeno) com notas
+        d.rectangle((110, G - 100, 250, G - 70), fill=(110, 70, 40), outline=(60, 40, 20), width=2)
+        for k in range(10): d.rectangle((116 + k*13, G - 98, 124 + k*13, G - 76), fill=(250, 250, 245), outline=(100, 100, 100))
+        for k in range(3):
+            nx = 140 + k*36; ny = G - 150 - int(abs(math.sin(t*2 + k))*18)
+            d.ellipse((nx, ny, nx + 12, ny + 9), fill=(250, 220, 90)); d.rectangle((nx + 10, ny - 18, nx + 12, ny + 4), fill=(250, 220, 90))
+    if ci == 6:   # estrelas de critica negativas
+        for k in range(3):
+            d.text((130 + k*34, G - 130 + int(math.sin(t*3 + k)*4)), "X", fill=(205, 40, 50)); d.rectangle((126 + k*34, G - 134, 146 + k*34, G - 114), outline=(205, 40, 50), width=2)
+    _std_place(cv, d, base, th, t, talking, jump, ci, ctx, a=14)
+
+KINDS.update({
+ 'copa22': (wrap(_copa22_mascot), _mk(('FINAL DA COPA', '2022'), 'applause', 108)),
+ 'quebra': (wrap(_quebra_mascot), _mk(('QUEBRA-NOZES', '1892'), 'chime', 96)),
 })
